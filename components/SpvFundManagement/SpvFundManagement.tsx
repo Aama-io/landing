@@ -1,4 +1,4 @@
-import { LaunchFreeBanner } from '@/components/EmergingManagers/LaunchFreeBanner';
+import { LaunchBanner } from '@/components/EmergingManagers/LaunchBanner';
 import { useState } from 'react';
 import { Accordion, Badge, Button, Container, Paper, SegmentedControl, Tabs, ThemeIcon } from '@mantine/core';
 import {
@@ -262,7 +262,7 @@ export function SpvFundManagement() {
         </Container>
       </section>
 
-      <LaunchFreeBanner />
+      <LaunchBanner />
 
       {/* 2 · Why one box — interactive toggle */}
       <section className={`${s.section} ${s.sectionMuted}`}>

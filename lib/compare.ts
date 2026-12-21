@@ -84,7 +84,7 @@ export const COMPETITORS: Competitor[] = [
     aamaFitsWhen: [
       'You want the ledger, NAV, waterfall and LP statements on one data model.',
       'You need Singapore-first compliance and IFRS 9 / SFRS(I) 9 accounting built in.',
-      'You are an emerging manager who needs to start free or pay as you collect, not commit to a platform contract first.',
+      'You are an emerging manager who wants to launch with nothing paid upfront, not commit to a platform contract first.',
     ],
     accounting: 'Fund administration is offered; confirm whether you can operate the ledger yourself or whether accounting is delivered as a service.',
     onboarding: 'Juniper Square lists investor onboarding and AML/KYC; confirm the checks available for non-US investors.',
@@ -287,7 +287,7 @@ export const COMPETITORS: Competitor[] = [
     aamaFitsWhen: [
       'You are in Singapore or APAC and need local structures and practice as the default.',
       'You want to operate the books and portal yourself rather than buy a managed service.',
-      'You want a start that is free or pay-when-you-collect.',
+      'You want a launch with nothing paid upfront.',
     ],
     accounting: 'Fund accounting and tax are delivered as part of its administration service; confirm whether you can operate the ledger yourself.',
     onboarding: 'LP onboarding is part of SPVs, rolling funds and fund administration; confirm checks for non-US investors.',
@@ -315,7 +315,7 @@ export const AAMA = {
   structures: 'SPVs and syndicates, VC/PE funds, private credit and family offices, with Singapore VCC and MAS-aligned compliance monitoring.',
   reconciliation: 'Bank, broker and custodian management with reconciliation. AI suggests ledger mapping from statements; a person confirms and posts.',
   portal: 'White-labelled LP portal on your brand and domain: live positions, capital account statements, documents and one login across funds.',
-  pricing: 'Published for SPVs: single SPV USD 3,900, syndicate SPV 2% of the raise (min USD 3,500, cap USD 10,000), government and registry fees extra. Launch Free covers the LP portal for one fund up to 10 investors, through first close. Migration to Aama.io is free.',
+  pricing: 'Published for SPVs: single SPV USD 3,900, syndicate SPV 2% of the raise (min USD 3,500, cap USD 10,000), government and registry fees extra. First-time managers launching in Singapore can take the launch offer: formation, a licensed host manager, KYC and the LP portal for 1.5% of the raise (min USD 3,500, cap USD 10,000), taken at first close. Migration to Aama.io is free.',
 };
 
 // ── Alternatives pages ──────────────────────────────────────────────────────
@@ -373,7 +373,7 @@ export const ALTERNATIVES_HUB: AlternativesPage = {
     { q: 'Do you charge for migration?', a: 'No, we offer free migration to Aama.io. We agree the scope, timing and what data can be migrated with you in writing before any work starts, and the offer may change, so ask us for current terms.' },
     { q: 'How long does it take to get started?', a: 'New funds are typically operational within 2 weeks. Migrating an existing fund takes longer or shorter depending on its size and type, and we agree the timing with you before any work starts.' },
     { q: 'What do I need to move?', a: 'Typically the investor register, commitments and called capital, the opening trial balance, and the transaction history you want to keep. We agree the scope with you in writing first.' },
-    { q: 'Is there a free way to try the LP portal?', a: 'Launch Free covers the LP portal for one fund with up to 10 investors, through first close. Terms may change; see the pricing page.' },
+    { q: 'Can I launch without paying upfront?', a: 'Yes, for a first fund or SPV in Singapore. The launch offer covers formation, a licensed host manager, KYC and the LP portal, set up by our team, for 1.5% of the raise taken at first close. Government and legal fees are extra at cost. Terms may change; see the launch page.' },
   ],
 };
 
@@ -398,7 +398,7 @@ export const ALTERNATIVES: AlternativesPage[] = [
       { q: 'What is the best fund administration software in Singapore?', a: 'It depends on your size and structure. For mid-market and boutique managers and fund administrators who want MAS, VCC and IFRS 9 / SFRS(I) 9 handled by default, Aama.io is built for that. Larger managers may prefer broader suites.' },
       { q: 'What should an emerging manager look for in fund accounting software?', a: 'A genuine double-entry ledger, NAV and waterfalls on the same data, built-in reports your auditor accepts, and pricing that does not require a large fund to justify it.' },
       { q: 'Do I need an administrator or can I self-administer?', a: 'Many emerging managers self-administer on software until the fund grows. Others use an administrator. Aama.io works for both, including white-labelled use by boutique administrators.' },
-      { q: 'Can I start free?', a: 'Launch Free covers the Aama.io LP portal for one fund with up to 10 investors, through first close. It does not include fund accounting; SPVs and larger funds use pay-when-you-collect. Terms may change; see the pricing page.' },
+      { q: 'Can I start without paying upfront?', a: 'First-time managers launching a fund or SPV in Singapore can use the launch offer: formation, a licensed host manager, KYC and the Aama.io LP portal, set up by our team, for 1.5% of the raise taken at first close. It does not include fund accounting. Terms may change; see the launch page.' },
       { q: 'Do I need a licence to use fund administration software?', a: 'Software does not need a licence, but your fund management activity may. See our guide to fund management licensing in Singapore.' },
       { q: 'I use Investran or another established platform. Can I move to Aama.io?', a: 'Yes, as a scoped project, and migration is free. We have migrated more than 15 funds from legacy systems to our platform. We agree the scope, timing and what data can be migrated with you in writing before any work starts. New funds are typically operational within 2 weeks.' },
       { q: 'Does it support VCCs?', a: 'Yes. See the VCC fund management software page for structure details.' },

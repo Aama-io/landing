@@ -6,14 +6,14 @@ import { EmergingManagers, EM_FAQS } from '@/components/EmergingManagers/Emergin
 const SITE = 'https://aama.io';
 const URL = `${SITE}/emerging-managers`;
 const DESCRIPTION =
-  'Run your first fund or SPV on the aama.io LP portal, free through your first close. Larger funds and SPVs pay when they collect. Open worldwide.';
+  'Fund administration for emerging managers: launch a fund in Singapore in 3 weeks with formation, a licensed host manager, KYC and an LP portal. 1.5% of the raise.';
 
 export default function EmergingManagersPage() {
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
-      name: 'Launch Free for emerging fund managers',
+      name: 'Fund administration for emerging managers in Singapore',
       description: DESCRIPTION,
       url: URL,
       isPartOf: { '@type': 'WebSite', name: 'AAMA', url: SITE },
@@ -32,7 +32,7 @@ export default function EmergingManagersPage() {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
-        { '@type': 'ListItem', position: 2, name: 'Launch Free', item: URL },
+        { '@type': 'ListItem', position: 2, name: 'Emerging managers', item: URL },
       ],
     },
   ];
@@ -40,9 +40,9 @@ export default function EmergingManagersPage() {
   return (
     <>
       <SEO
-        title="Free LP Portal for Emerging Fund Managers | aama.io"
+        title="Start a Fund in Singapore: Emerging Manager Fund Administration | aama.io"
         description={DESCRIPTION}
-        keywords="emerging manager platform, free LP portal, free fund management software, fund management software free, first-time fund manager, SPV administration free, LP portal for emerging managers"
+        keywords="fund administration for emerging managers, how to start a fund in Singapore, emerging manager first fund, first-time fund manager Singapore, third-party fund manager Singapore, VCC fund administration, LP portal for fund managers"
         ogUrl={URL}
       />
       <Head>

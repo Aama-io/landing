@@ -1,82 +1,317 @@
-import Head from 'next/head';
-import { Container, Title, Text } from '@mantine/core';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
+import { Accordion, Container } from '@mantine/core';
+import { IconArrowRight, IconSearch, IconX, IconCornerDownRight } from '@tabler/icons-react';
 import { PageShell } from '@/components/ui/PageShell';
-import s from '@/components/ui/tool.module.css';
-import m from '../../styles/SolutionsNew.module.css';
+import { SEO } from '@/components/SEO/SEO';
+import { PageSchema } from '@/components/SEO/PageSchema';
+import { useAnalytics } from '@/components/Analytics/useAnalytics';
+import { FAQ_CATEGORIES, FAQ_JSON_LD_ITEMS, type FaqCategory } from '@/lib/faqs';
+import s from './faq.module.css';
 
-const SITE = 'https://aama.io';
+// One contextual next step per category: it names the situation the reader is in, says what
+// happens next and carries the audience into the contact form already selected.
+const CATEGORY_CTA: Record<string, { title: string; body: string; button: string; inquiry: string }> = {
+  platform: {
+    title: 'Not sure which product fits?',
+    body: 'Tell us what you run and we will point you to the right one, or tell you if aama.io is not the right fit.',
+    button: 'Talk to our team',
+    inquiry: 'vc-pe',
+  },
+  pricing: {
+    title: 'Want a number for your setup?',
+    body: 'Share your fund type and size and we will come back with the plan and fees that apply to you.',
+    button: 'Get a quote for my fund',
+    inquiry: 'vc-pe',
+  },
+  spv: {
+    title: 'Raising on a deal right now?',
+    body: 'Tell us the jurisdiction, the raise and the timeline and we will map the path to funding-ready.',
+    button: 'Plan my SPV',
+    inquiry: 'spv',
+  },
+  launch: {
+    title: 'Launching a first fund in Singapore?',
+    body: 'Formation, a licensed host manager, KYC and the LP portal, set up by our team. Nothing upfront to aama.io.',
+    button: 'Book a launch call',
+    inquiry: 'launch_free',
+  },
+  singapore: {
+    title: 'Structuring a VCC or a 13O / 13U fund?',
+    body: 'Bring your structure and we will show how sub-funds, books and incentive tracking work on the platform.',
+    button: 'Walk through my structure',
+    inquiry: 'vc-pe',
+  },
+  accounting: {
+    title: 'See your own numbers in the ledger.',
+    body: 'Send a sample of your waterfall terms or a month of invoices and we will show you the output.',
+    button: 'Book a working demo',
+    inquiry: 'vc-pe',
+  },
+  security: {
+    title: 'Running vendor due diligence?',
+    body: 'We will send the due-diligence pack and answer your security questionnaire.',
+    button: 'Request the pack',
+    inquiry: 'security',
+  },
+};
 
-const faqData = [
-  { question: "What is aama.io's fund administration software?", answer: 'aama.io is a comprehensive fund administration platform that automates NAV calculations, compliance reporting and investor administration. It automates operations for fund managers while giving investors transparency and a modern experience.' },
-  { question: 'How does the automated NAV calculation work?', answer: 'The platform uses structured data and real-time feeds to calculate NAV automatically, eliminating manual processes and reducing errors. The system reconciles continuously and provides an up-to-date view of each fund.' },
-  { question: 'What types of funds can use the software?', answer: 'The platform supports a range of structures including VCCs and sub-funds, private equity, venture, hedge and multi-asset funds. It is designed to be flexible across different investment strategies and asset classes.' },
-  { question: 'Is the platform aligned with Singapore (MAS) requirements?', answer: 'Yes. Compliance requirements are built into the platform core, with support for MAS guidelines, PDPA and SFA, plus tooling for 13O/13U tax-incentive tracking. The system helps you generate the reports regulators expect.' },
-  { question: 'What security measures are in place?', answer: 'We implement bank-grade encryption, multi-factor authentication, granular role-based access controls, regular security audits and continuous monitoring — meeting the data-protection standards expected of financial institutions.' },
-  { question: 'How do you handle compliance and reporting?', answer: 'The platform includes built-in compliance checks and automated reporting tools that adapt to various regulatory frameworks, with complete audit trails. We update compliance features as requirements evolve.' },
-  { question: 'Is there software that calculates IRR, TVPI, DPI and RVPI automatically?', answer: 'Yes — the platform calculates fund performance metrics automatically as part of ongoing fund accounting, and our free IRR, TVPI, DPI & RVPI Calculator (no sign-up) lets you run the same money-weighted returns and multiples on your own numbers before you commit to a platform.' },
-  { question: 'What tools track carry, distributions and re-investments?', answer: 'aama.io automates lead/GP carry calculation, deal-by-deal and whole-fund distribution waterfalls, and re-investment tracking as part of the core accounting engine — not a bolt-on spreadsheet. Our free Management Fee & Carry Modeler and Distribution Waterfall Calculator model the same mechanics before you sign up.' },
-  { question: 'Which waterfall modeling tools let me test multiple hurdle-rate scenarios?', answer: 'Our free Distribution Waterfall Calculator supports date-based preferred-return accrual and Bear/Base/Bull scenario testing against your own hurdle rate, carry and catch-up terms — with a shareable link for each scenario, no sign-up required.' },
-  { question: 'What software can manage carried interest administration for fund managers?', answer: 'aama.io calculates and administers carried interest — including GP catch-up and clawback exposure — as part of its fund-accounting core, with automated LP/GP statements. The free Carried Interest Tax Estimator and Fee & Carry Modeler let you model the economics first.' },
-  { question: 'How do fund managers centralize investor onboarding, reporting and portfolio administration as their fund count grows?', answer: 'The platform is multi-entity by design: KYC/AML onboarding, capital tracking, accounting and the investor portal all run from one dashboard across every fund or vehicle, so adding funds does not mean adding headcount or reconciling between separate tools.' },
-  { question: 'What fund accounting platforms support IFRS reporting?', answer: 'aama.io’s fund accounting engine is IFRS 9 / SFRS(I) 9 native — business-model and SPPI classification, amortised cost, fair value and expected-credit-loss staging are built into the general ledger, not layered on afterward.' },
-  { question: 'What systems automate LP distribution calculations?', answer: 'Distributions are calculated automatically from the same ledger that tracks capital calls and NAV, following your fund’s actual waterfall terms (American or European, preferred return, catch-up and carry) — with LP-ready statements generated alongside each distribution.' },
-  { question: 'How much does fund administration software cost for a small private fund?', answer: 'Pricing is transparent and scales with how you operate: fund-manager subscriptions start at USD 625/month (family offices) up to USD 5,000/month (PE/VC, private credit), accounting-only plans for administrators start at USD 1,500/month, and single-asset SPVs are a flat USD 3,900 per deal — see the full pricing page for details.' },
-  { question: 'What software automates interest accruals for private credit funds?', answer: 'aama.io’s private credit solution runs effective-interest amortisation, PIK and cash interest accruals, and expected-credit-loss staging under IFRS 9 / SFRS(I) 9 as part of ongoing fund accounting — purpose-built for direct-lending and credit funds rather than adapted from equity-fund tools.' },
-];
+function toSlug(hash: string) {
+  return decodeURIComponent(hash.replace(/^#/, ''));
+}
 
 export default function FAQPage() {
-  const title = 'Frequently Asked Questions | aama.io';
-  const description = 'Answers to common questions about aama.io — fund administration software, automated NAV, supported fund types, MAS compliance, security and reporting.';
-  const url = `${SITE}/faq`;
+  const { trackEvent } = useAnalytics();
+  const [query, setQuery] = useState('');
+  const [open, setOpen] = useState<string[]>([]);
+  const [active, setActive] = useState<string>(FAQ_CATEGORIES[0].id);
+  const searchTracked = useRef('');
 
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqData.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: { '@type': 'Answer', text: f.answer },
-    })),
+  const q = query.trim().toLowerCase();
+
+  const categories: FaqCategory[] = useMemo(() => {
+    if (!q) {return FAQ_CATEGORIES;}
+    return FAQ_CATEGORIES
+      .map((c) => ({
+        ...c,
+        items: c.items.filter(
+          (i) => i.q.toLowerCase().includes(q) || i.a.toLowerCase().includes(q) || i.links?.some((l) => l.label.toLowerCase().includes(q))
+        ),
+      }))
+      .filter((c) => c.items.length > 0);
+  }, [q]);
+
+  const resultCount = categories.reduce((n, c) => n + c.items.length, 0);
+
+  // Deep links: /faq#spv-cost opens and scrolls to that question.
+  useEffect(() => {
+    const openFromHash = () => {
+      const id = toSlug(window.location.hash);
+      if (!id) {return;}
+      const exists = FAQ_CATEGORIES.some((c) => c.items.some((i) => i.id === id));
+      if (!exists) {return;}
+      setOpen((prev) => (prev.includes(id) ? prev : [...prev, id]));
+      setTimeout(() => document.getElementById(`q-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 120);
+    };
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+    return () => window.removeEventListener('hashchange', openFromHash);
+  }, []);
+
+  // Highlight the category chip for the section in view.
+  useEffect(() => {
+    if (q) {return;}
+    const sections = FAQ_CATEGORIES.map((c) => document.getElementById(c.id)).filter(Boolean) as HTMLElement[];
+    const io = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) {setActive(visible[0].target.id);}
+      },
+      { rootMargin: '-120px 0px -65% 0px' }
+    );
+    sections.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, [q]);
+
+  // Track what people look for, once per distinct search that returned nothing or something.
+  useEffect(() => {
+    if (q.length < 3 || searchTracked.current === q) {return;}
+    const t = setTimeout(() => {
+      searchTracked.current = q;
+      trackEvent({ action: 'faq_search', category: 'faq', label: q, value: resultCount });
+    }, 800);
+    return () => clearTimeout(t);
+  }, [q, resultCount, trackEvent]);
+
+  const onToggle = (value: string[]) => {
+    const added = value.find((v) => !open.includes(v));
+    if (added) {trackEvent({ action: 'faq_open', category: 'faq', label: added });}
+    setOpen(value);
   };
+
+  const cta = (placement: string, inquiry: string) => () =>
+    trackEvent({ action: 'faq_cta_click', category: 'faq', label: `${placement}:${inquiry}` });
+
+  const contactHref = (inquiry: string, from: string) => `/contact?inquiryType=${encodeURIComponent(inquiry)}&from=faq-${from}`;
 
   return (
     <>
-      <Head>
-        <title>{title}</title>
-        <meta name="description" content={description} />
-        <meta name="robots" content="index, follow, max-image-preview:large" />
-        <link rel="canonical" href={url} />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={url} />
-        <meta property="og:title" content={title} />
-        <meta property="og:description" content={description} />
-        <meta property="og:image" content={`${SITE}/og-image.png`} />
-        <meta property="og:site_name" content="aama.io" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={title} />
-        <meta name="twitter:description" content={description} />
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      </Head>
+      <SEO
+        title="FAQ: Fund Administration Software, SPVs, VCC and Pricing | aama.io"
+        description="Answers on fund administration and fund accounting software in Singapore: pricing, SPV costs, VCC and 13O/13U, IFRS 9 / SFRS(I) 9, waterfalls, AI in the ledger, security and onboarding."
+        keywords="fund administration software FAQ, SPV cost Singapore, VCC fund administration, fund accounting IFRS 9 SFRS(I) 9, LP portal, distribution waterfall software, fund software pricing"
+      />
+      <PageSchema
+        type="WebPage"
+        name="Frequently asked questions"
+        description="Answers on aama.io fund administration, fund accounting and SPV administration software."
+        path="/faq"
+        faqs={FAQ_JSON_LD_ITEMS}
+      />
       <PageShell>
         <section className={s.hero}>
-          <div className={s.heroGlow} />
           <Container size="lg" className={s.heroInner}>
-            <span className={s.pill}>Help center</span>
-            <Title className={s.heroTitle}>Frequently asked <span className={s.accent}>questions</span></Title>
-            <Text className={s.heroDesc}>Everything you need to know about the aama.io platform — from NAV automation and supported fund types to MAS compliance and security.</Text>
+            <span className={s.eyebrow}>FAQ</span>
+            <h1 className={s.title}>Answers for fund managers, administrators and SPV leads</h1>
+            <p className={s.lede}>
+              Pricing, SPV costs, VCC and 13O / 13U, IFRS 9 accounting, waterfalls, AI in the ledger, security and onboarding. Every answer links to the page or free tool behind it.
+            </p>
+
+            <div className={s.search} role="search">
+              <IconSearch size={18} className={s.searchIcon} aria-hidden="true" />
+              <input
+                type="search"
+                className={s.searchInput}
+                placeholder="Search: SPV cost, 13O, waterfall, NAV…"
+                aria-label="Search the FAQ"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+              />
+              {query ? (
+                <button type="button" className={s.clear} onClick={() => setQuery('')} aria-label="Clear search">
+                  <IconX size={16} />
+                </button>
+              ) : null}
+            </div>
+            <div className={s.live} aria-live="polite">
+              {q ? `${resultCount} ${resultCount === 1 ? 'answer' : 'answers'} for “${query.trim()}”` : ''}
+            </div>
           </Container>
         </section>
 
-        <section className={m.section}>
-          <Container size="xl">
-            <div className={`${m.grid} ${m.cols2}`}>
-              {faqData.map((item) => (
-                <div key={item.question} className={m.card}>
-                  <div className={m.cardTitle} style={{ marginTop: 0 }}>{item.question}</div>
-                  <p className={m.cardDesc}>{item.answer}</p>
-                </div>
-              ))}
+        {!q ? (
+          <nav className={s.chips} aria-label="FAQ categories">
+            <Container size="lg">
+              <div className={s.chipRow}>
+                {FAQ_CATEGORIES.map((c) => (
+                  <a key={c.id} href={`#${c.id}`} className={s.chip} data-active={active === c.id || undefined}>
+                    {c.title}
+                  </a>
+                ))}
+              </div>
+            </Container>
+          </nav>
+        ) : null}
+
+        <section className={s.body}>
+          <Container size="md">
+            {categories.length === 0 ? (
+              <div className={s.empty}>
+                <h2 className={s.emptyTitle}>No answer for “{query.trim()}” yet</h2>
+                <p className={s.emptyBody}>Ask us directly and we will answer, usually the same business day. We add what people ask to this page.</p>
+                <Link
+                  href={contactHref('Other', 'empty')}
+                  className={s.btn}
+                  onClick={cta('empty', 'Other')}
+                >
+                  Ask our team <IconArrowRight size={16} />
+                </Link>
+              </div>
+            ) : (
+              categories.map((c) => {
+                const next = CATEGORY_CTA[c.id];
+                return (
+                  <section key={c.id} id={c.id} className={s.category} aria-labelledby={`h-${c.id}`}>
+                    <h2 id={`h-${c.id}`} className={s.catTitle}>{c.title}</h2>
+                    <p className={s.catBlurb}>{c.blurb}</p>
+
+                    <Accordion
+                      multiple
+                      value={open}
+                      onChange={onToggle}
+                      variant="separated"
+                      radius="md"
+                      chevronPosition="right"
+                      className={s.accordion}
+                    >
+                      {c.items.map((i) => (
+                        <Accordion.Item key={i.id} value={i.id} id={`q-${i.id}`}>
+                          <Accordion.Control>
+                            <span className={s.q}>{i.q}</span>
+                          </Accordion.Control>
+                          <Accordion.Panel>
+                            <p className={s.a}>{i.a}</p>
+                            {i.links?.length ? (
+                              <ul className={s.related} aria-label="Related">
+                                {i.links.map((l) => (
+                                  <li key={l.href + l.label}>
+                                    <Link
+                                      href={l.href}
+                                      className={s.relatedLink}
+                                      onClick={() => trackEvent({ action: 'faq_link_click', category: 'faq', label: l.href })}
+                                    >
+                                      <IconCornerDownRight size={14} aria-hidden="true" /> {l.label}
+                                    </Link>
+                                  </li>
+                                ))}
+                              </ul>
+                            ) : null}
+                            <a href={`#${i.id}`} className={s.permalink} onClick={() => trackEvent({ action: 'faq_permalink', category: 'faq', label: i.id })}>
+                              Link to this answer
+                            </a>
+                          </Accordion.Panel>
+                        </Accordion.Item>
+                      ))}
+                    </Accordion>
+
+                    {next && !q ? (
+                      <aside className={s.next}>
+                        <div>
+                          <div className={s.nextTitle}>{next.title}</div>
+                          <p className={s.nextBody}>{next.body}</p>
+                        </div>
+                        <Link
+                          href={contactHref(next.inquiry, c.id)}
+                          className={s.btn}
+                          onClick={cta(c.id, next.inquiry)}
+                        >
+                          {next.button} <IconArrowRight size={16} />
+                        </Link>
+                      </aside>
+                    ) : null}
+                  </section>
+                );
+              })
+            )}
+          </Container>
+        </section>
+
+        <section className={s.proof}>
+          <Container size="md">
+            <h2 className={s.proofTitle}>See it in production before you decide</h2>
+            <div className={s.proofGrid}>
+              <Link href="/case-studies/kumari-capital" className={s.proofCard} onClick={() => trackEvent({ action: 'faq_proof_click', category: 'faq', label: 'case_study' })}>
+                <span className={s.proofKicker}>Case study</span>
+                <span className={s.proofHead}>Kumari Capital: daily NAV across 15+ funds on the same operations team</span>
+                <span className={s.proofMore}>Read the case study <IconArrowRight size={15} /></span>
+              </Link>
+              <Link href="/tools" className={s.proofCard} onClick={() => trackEvent({ action: 'faq_proof_click', category: 'faq', label: 'tools' })}>
+                <span className={s.proofKicker}>Free tools, no sign-up</span>
+                <span className={s.proofHead}>Run your own waterfall, SPV cost or VCC estimate first</span>
+                <span className={s.proofMore}>Open the tools <IconArrowRight size={15} /></span>
+              </Link>
+              <Link href="/security" className={s.proofCard} onClick={() => trackEvent({ action: 'faq_proof_click', category: 'faq', label: 'security' })}>
+                <span className={s.proofKicker}>Due diligence</span>
+                <span className={s.proofHead}>Controls, audit trail and a due-diligence pack for your review</span>
+                <span className={s.proofMore}>See the security page <IconArrowRight size={15} /></span>
+              </Link>
+            </div>
+          </Container>
+        </section>
+
+        <section className={s.final}>
+          <Container size="md">
+            <div className={s.finalCard}>
+              <h2 className={s.finalTitle}>Still have a question?</h2>
+              <p className={s.finalBody}>
+                Tell us what you run and what you need to know. A person on our team replies, and if aama.io is not the right fit we will say so.
+              </p>
+              <div className={s.finalActions}>
+                <Link href={contactHref('Other', 'footer')} className={s.btn} onClick={cta('footer', 'Other')}>
+                  Contact our team <IconArrowRight size={16} />
+                </Link>
+                <Link href="/pricing" className={s.btnGhost} onClick={cta('footer', 'pricing')}>View pricing</Link>
+              </div>
             </div>
           </Container>
         </section>

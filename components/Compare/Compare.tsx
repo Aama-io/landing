@@ -99,7 +99,7 @@ function Cta({ title, text }: { title: string; text: string }) {
             <p className={s.inkText}>{text}</p>
             <div className={s.ctaRow}>
               <Button component={Link} href="/contact" size="md" rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
-              <Button component={Link} href="/emerging-managers" size="md" variant="default">Raising a first fund? Launch Free</Button>
+              <Button component={Link} href="/emerging-managers" size="md" variant="default">Launching a first fund? Live in 3 weeks</Button>
             </div>
           </div>
         </div>
@@ -128,7 +128,7 @@ function Disclaimer({ names, sources }: { names: string[]; sources?: { label: st
               <strong>Our perspective.</strong> Aama.io is a competitor. Statements about which product is a better fit for which buyer are our general view, not a statement of fact or a guarantee of results for your business.
             </li>
             <li>
-              <strong>Pricing.</strong> We do not quote other vendors’ pricing. Aama.io prices, offers (including Launch Free) and features are as of {REVIEWED}, may change or end without notice, and do not form a contract. Current terms are on our <Link href="/pricing">pricing page</Link> and in your agreement with us.
+              <strong>Pricing.</strong> We do not quote other vendors’ pricing. Aama.io prices, offers (including the launch offer) and features are as of {REVIEWED}, may change or end without notice, and do not form a contract. Current terms are on our <Link href="/pricing">pricing page</Link> and in your agreement with us.
             </li>
             <li>
               <strong>Not advice.</strong> {NOT_ADVICE} Take your own professional advice before you choose a platform, change administrators or restructure a fund.
@@ -160,7 +160,7 @@ const PRODUCT_LINKS = [
   { href: '/products/fund-accounting', label: 'Fund Accounting', blurb: 'Double-entry ledger, NAV, waterfalls and IFRS 9 / SFRS(I) 9 accounting.' },
   { href: '/products/fund-administration', label: 'Fund Administration & LP Portal', blurb: 'KYC onboarding, capital calls, distributions and a white-labelled portal.' },
   { href: '/products/spv-fund-management', label: 'SPV Fund Management', blurb: 'SPVs and syndicates from formation to distributions.' },
-  { href: '/emerging-managers', label: 'Launch Free', blurb: 'The LP portal free through first close, for emerging managers.' },
+  { href: '/emerging-managers', label: 'Emerging managers', blurb: 'Launch a first fund in Singapore in 3 weeks: formation, a licensed host manager, KYC and an LP portal, paid from the raise.' },
   { href: '/pricing', label: 'Pricing', blurb: 'Published SPV pricing and what is included.' },
   { href: '/tools', label: 'Free tools', blurb: 'Calculators and templates for fund accounting and SPV work.' },
 ];
@@ -210,7 +210,7 @@ export function AlternativesPageView({ p }: { p: AlternativesPage }) {
           <Checks items={vendor ? vendor.aamaFitsWhen : [
             'You want to run the books and the LP portal yourself, on one data model.',
             'You need Singapore and APAC regulation handled by default.',
-            'You want a free or pay-when-you-collect start rather than a platform contract.',
+            'You want a done-for-you launch paid from the raise, rather than a platform contract.',
           ]} />
           <p className={s.note}>We are a competitor, so this is our view. Other platforms suit other teams well; check what matters for your fund.</p>
         </Container>

@@ -1334,6 +1334,7 @@ As we continue through 2025, the gap between firms using modern technology and t
       <h3>3. Get the manager licensed</h3>
 
       <p>The fund manager must be authorised by MAS. Pure-play VC managers can use the lighter <strong>VCFM</strong> route; most others hold an <strong>Accredited/Institutional LFMC</strong>. The RFMC regime closed to new applicants in 2024, so plan around LFMC. Full detail in <a href="/blog/singapore-fund-administration-licence">Fund Administration Licensing in Singapore (2026)</a>, and map your regime with the <a href="/tools/mas-licensing-estimator">Licence Estimator</a>.</p>
+      <p>Not licensed yet? Many first-time managers launch under a <strong>licensed third-party (host) manager</strong> instead: the host holds the licence and acts as the fund’s manager, and you lead the strategy under an agreement with them. It can cut weeks or months off the timeline while you decide whether to apply for your own licence. Aama.io’s <a href="/emerging-managers">emerging manager launch</a> pairs formation with a licensed host manager from our partner network, KYC and an LP portal.</p>
 
       <h3>4. Apply for a tax incentive</h3>
 

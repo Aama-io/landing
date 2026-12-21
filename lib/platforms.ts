@@ -12,8 +12,8 @@ import type { DetailData, RelatedLink } from '@/components/ProductDetail/Product
 export const PLATFORMS: DetailData[] = [
   {
     slug: 'fund-administration',
-    name: 'Aama Fund',
-    shortName: 'Aama Fund',
+    name: 'Fund Administration',
+    shortName: 'Fund Administration',
     category: 'Operations & investor experience',
     icon: IconReportAnalytics,
     image: '/images/fund-investors.png',
@@ -57,8 +57,8 @@ export const PLATFORMS: DetailData[] = [
   },
   {
     slug: 'fund-accounting',
-    name: 'Aama Accounting',
-    shortName: 'Aama Accounting',
+    name: 'Fund Accounting',
+    shortName: 'Fund Accounting',
     category: 'Accounting',
     icon: IconReportMoney,
     image: '/images/fund-detail.png',
@@ -167,7 +167,7 @@ export const platformBySlug = (slug: string) => PLATFORMS.find((p) => p.slug ===
 // Fund Accounting is the lead product; SPV is a secondary offering and is listed last.
 export const SPV_PRODUCT_LINK: RelatedLink = {
   href: '/products/spv-fund-management',
-  label: 'Aama SPV',
+  label: 'SPV Administration',
   blurb: 'SPV operations, deal management, investor subscriptions, accounting and distributions.',
   icon: IconBox,
 };

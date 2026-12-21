@@ -25,7 +25,7 @@ import Cal, { getCalApi } from "@calcom/embed-react";
 // (lib/solutions.ts) plus "Fund Administrator", a service-provider persona
 // distinct from fund type. Replaces a generic list that didn't name any of them.
 const INQUIRY_TYPES = [
-  'Launch Free / LP portal',
+  'Launch a first fund (emerging manager)',
   'VC / PE Fund Manager',
   'Private Credit Fund Manager',
   'Family Office',
@@ -38,11 +38,14 @@ const INQUIRY_TYPES = [
 
 // Map URL ?inquiryType= values to Select labels for conversion tracking.
 const INQUIRY_QUERY_MAP: Record<string, string> = {
-  launch_free: 'Launch Free / LP portal',
+  launch_free: 'Launch a first fund (emerging manager)',
   security: 'Security / due diligence',
   partner: 'Partner enquiry',
   'fund-administrator': 'Fund Administrator',
   spv: 'SPV / Syndicate Lead',
+  'vc-pe': 'VC / PE Fund Manager',
+  'private-credit': 'Private Credit Fund Manager',
+  'family-office': 'Family Office',
 };
 
 // What the fund is raising or running. Optional, so it never blocks a submission, but it lets
@@ -98,7 +101,7 @@ export function ContactForm() {
     const mapped = INQUIRY_QUERY_MAP[raw] || (INQUIRY_TYPES.includes(raw) ? raw : null);
     if (mapped) {
       form.setFieldValue('inquiryType', mapped);
-      if (mapped === 'Launch Free / LP portal') {
+      if (mapped === 'Launch a first fund (emerging manager)') {
         trackEvent({
           action: 'launch_free_contact_land',
           category: 'launch_free',
@@ -136,7 +139,7 @@ export function ContactForm() {
         category: 'Contact',
         label: values.inquiryType,
       });
-      if (values.inquiryType === 'Launch Free / LP portal') {
+      if (values.inquiryType === 'Launch a first fund (emerging manager)') {
         trackEvent({
           action: 'launch_free_apply_submit',
           category: 'launch_free',

@@ -1,7 +1,7 @@
 import { Accordion, Button, Container, ThemeIcon } from '@mantine/core';
 import {
-  IconArrowRight, IconArrowUpRight, IconChartLine, IconCheck, IconCircleCheckFilled, IconFileText,
-  IconFlag, IconReportMoney, IconRocket, IconSend, IconShieldCheck, IconUserPlus,
+  IconArrowRight, IconBuildingBank, IconCalendarCheck, IconCheck, IconCircleCheckFilled, IconClockHour4,
+  IconFileImport, IconFlag, IconReportMoney, IconRocket, IconSend, IconShieldCheck, IconUserPlus,
 } from '@tabler/icons-react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
@@ -14,50 +14,58 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 const APPLY_HREF = '/contact?inquiryType=launch_free';
 
-// The LP portal as described on the product pages: onboarding, positions, capital calls,
-// statements and a document vault. Fund accounting is deliberately not in this list.
+// Launch offer: formation + a licensed host manager (from our partner network, not named on the
+// site) + investor KYC/AML + the aama.io LP portal, set up by our team, for one fee taken from the
+// raise. Keep the figures here in sync with LaunchBanner, lib/compare.ts and the pricing page.
+export const LAUNCH_FEE = {
+  rate: '1.5%',
+  min: 'USD 3,500',
+  cap: 'USD 10,000',
+} as const;
+
 const heroPoints = [
-  'Free through your first close, then pay for what you run',
-  'Up to 10 investors, your own entity not counted',
-  'No card required, open to fund managers worldwide',
+  'Formation, a licensed manager to host your fund, KYC and an LP portal',
+  `One fee: ${LAUNCH_FEE.rate} of your raise, taken at first close`,
+  'Our team sets it up: your LP portal is live within 48 hours',
 ];
 
 const offerRows = [
-  { label: 'Investors', value: 'Up to 10' },
-  { label: 'Capital calls', value: 'Included' },
-  { label: 'Document sharing', value: 'Included' },
-  { label: 'Fund accounting', value: 'Add when you raise' },
+  { label: 'Fund or SPV formation', value: 'Included' },
+  { label: 'Licensed host manager', value: 'Arranged' },
+  { label: 'Investor KYC/AML', value: 'Included' },
+  { label: 'LP portal', value: 'Set up for you' },
 ];
 
 const included = [
-  { icon: IconRocket, title: 'Fund set-up', body: 'Create your fund and its investor register in minutes.' },
-  { icon: IconUserPlus, title: 'Invite investors', body: 'Bring LPs into the aama.io portal with a single invite.' },
-  { icon: IconShieldCheck, title: 'KYC/AML onboarding', body: 'Collect investor identity and compliance details in one place.' },
-  { icon: IconReportMoney, title: 'Capital calls', body: 'Send capital calls. LPs pay your bank account and record the payment.' },
-  { icon: IconChartLine, title: 'Positions and statements', body: 'Investors see their positions and statements in the portal.' },
-  { icon: IconFileText, title: 'Document sharing', body: 'Share subscription documents, notices and reports through a secure vault.' },
+  { icon: IconBuildingBank, title: 'Formation in Singapore', body: 'We coordinate forming your fund or SPV, with the corporate secretary and counsel, so you are not managing the paperwork yourself.' },
+  { icon: IconShieldCheck, title: 'A licensed manager to host it', body: 'A licensed fund manager from our partner network hosts your fund, so you can launch before you hold a licence of your own.' },
+  { icon: IconUserPlus, title: 'Investor KYC/AML', body: 'Every LP is onboarded and screened in the aama.io portal, with the records kept against the fund.' },
+  { icon: IconReportMoney, title: 'Capital calls and payments', body: 'Send capital calls from the portal. LPs pay your fund’s bank account and the payment is recorded against their commitment.' },
+  { icon: IconFileImport, title: 'Set up by our team', body: 'Send us your investor spreadsheet. We import it, configure the fund and invite your LPs for you.' },
+  { icon: IconRocket, title: 'Run the fund, not just form it', body: 'Investor records, commitments and payments carry straight into fund accounting, NAV and IFRS 9 / SFRS(I) 9 reporting when you add them. No second system, no re-keying.' },
 ];
 
 const paths = [
   {
-    tag: 'First fund',
-    title: 'Free through your first close',
-    text: 'Up to 10 investors, and your own entity does not count towards the 10.',
+    tag: 'Done for you',
+    title: 'Live within 48 hours',
+    text: 'You do not have time to learn a new tool while you raise. You send us what you have, and we do the set-up.',
     points: [
-      'Fund set-up, investor invites and KYC/AML onboarding',
-      'Capital calls, payment tracking and document sharing',
-      'Mark your first close, then choose your plan',
+      'We import your investor spreadsheet',
+      'We configure the fund, its share classes and commitments',
+      'We invite your LPs and start their KYC/AML',
+      'Your LP portal is live within 48 hours of signing',
     ],
     primary: true,
   },
   {
-    tag: 'Larger funds, SPVs and syndicates',
-    title: 'Pay when you collect',
-    text: 'More than 10 investors, a bigger raise, or an SPV or syndicate? You never pay before the raise.',
+    tag: 'One price',
+    title: `${LAUNCH_FEE.rate} of your raise`,
+    text: `Minimum ${LAUNCH_FEE.min}, capped at ${LAUNCH_FEE.cap}. Taken from the capital you raise, at first close.`,
     points: [
-      'The same LP portal, with no fees until your first LP payment is recorded',
-      'The paid plan for your fund type, or your SPV fee, starts after that payment',
-      'You are told before anything is charged',
+      'Nothing is due to aama.io before you have raised',
+      'Formation, host-manager onboarding, KYC and the LP portal in one fee',
+      'Government fees and legal counsel are charged at cost, and quoted before you sign',
     ],
     primary: false,
   },
@@ -65,94 +73,77 @@ const paths = [
 
 const journey = [
   {
-    when: 'Step one',
-    title: 'Bring your fund or SPV, or form one with us',
-    body: 'Already formed? Set up your fund or SPV on aama.io. Not formed yet? We can help you form it. Government fees and third-party formation costs are extra and charged at cost.',
+    when: 'Day 1',
+    title: 'Tell us about your fund',
+    body: 'A 30-minute call on your strategy, your investors and whether you need a fund or an SPV. We confirm the structure and the costs, in writing, before you sign.',
   },
   {
-    when: 'Step two',
-    title: 'Raise your capital',
-    body: 'Invite investors into the aama.io portal, onboard them, send capital calls and share documents. LPs pay your fund’s bank account directly and record the payment.',
+    when: 'Within 48 hours',
+    title: 'Your LP portal is live',
+    body: 'We import your investor spreadsheet, configure the fund and invite your LPs. They start KYC/AML while the fund is being formed.',
+  },
+  {
+    when: 'Within 3 weeks',
+    title: 'Formed and hosted',
+    body: 'The fund or SPV is formed in Singapore and onboarded with a licensed host manager, ready to call capital.',
   },
   {
     when: 'First close',
-    title: 'Close your first round',
-    body: 'Investors see their positions, notices and documents in one place, without email attachments. Still free.',
-  },
-  {
-    when: 'Step three',
-    title: 'Run full operations',
-    body: 'Once you have raised, move to the plan for your fund type and run the whole fund on aama.io: fund accounting, NAV, waterfalls, IFRS 9 / SFRS(I) 9 and reporting.',
+    title: 'Close, and pay from the raise',
+    body: `LPs pay your fund’s bank account. At first close, our fee of ${LAUNCH_FEE.rate} of the raise is settled from the capital collected.`,
   },
 ];
 
-const comparison: { label: string; emerging: string; collect: string }[] = [
-  { label: 'Who it is for', emerging: 'First fund, up to 10 investors', collect: 'Larger funds, SPVs and syndicates' },
-  { label: 'Free until', emerging: 'Your first close is completed', collect: 'Your first LP payment is recorded' },
-  { label: 'Raising capital: LP portal, invites, capital calls, documents', emerging: 'Free', collect: 'Free until the first payment' },
-  { label: 'Investor portal', emerging: 'The aama.io portal', collect: 'The aama.io portal' },
-  { label: 'Running the fund: accounting, NAV, waterfalls, IFRS 9', emerging: 'Paid plans', collect: 'Paid plans' },
-  { label: 'White-label branding, API access', emerging: 'Paid plans', collect: 'Paid plans' },
-  { label: 'After the free period', emerging: 'Plan for your fund type', collect: 'Plan for your fund type, or your SPV fee' },
-  { label: 'Government and registry fees, legal formation, e-KYC checks', emerging: 'Extra, at cost', collect: 'Extra, at cost' },
+const comparison: { label: string; aama: string; alone: string }[] = [
+  { label: 'Forming the fund or SPV', aama: 'Coordinated for you', alone: 'You brief a corporate secretary and counsel' },
+  { label: 'A licensed manager', aama: 'Arranged from our partner network', alone: 'You approach managers one by one, or apply for a licence' },
+  { label: 'Investor KYC/AML', aama: 'In the portal, kept against the fund', alone: 'PDFs and email threads' },
+  { label: 'Investor records', aama: 'Imported from your spreadsheet, by us', alone: 'A spreadsheet you keep reconciling' },
+  { label: 'Capital calls and payments', aama: 'Sent and tracked in the LP portal', alone: 'Email, bank statements and manual ticks' },
+  { label: 'What you pay up front', aama: 'Nothing to aama.io', alone: 'Formation and set-up fees before you raise' },
+  { label: 'Time to launch', aama: 'About 3 weeks', alone: 'Often months' },
 ];
 
 export const EM_FAQS: { q: string; a: string }[] = [
   {
-    q: 'What does the free offer include?',
-    a: 'The aama.io LP portal: set up your fund, invite investors, onboard them with KYC/AML, send capital calls, track the payments LPs record, and share documents. Fund accounting is not included.',
+    q: 'What exactly do I get?',
+    a: 'Formation of your fund or SPV in Singapore, a licensed fund manager from our partner network to host it, investor KYC/AML, and the aama.io LP portal for capital calls, payments and documents. Our team sets it up for you: we import your investor spreadsheet, configure the fund and invite your LPs.',
   },
   {
-    q: 'Do I need a fund that is already formed?',
-    a: 'No. If your fund is already formed, you set it up on aama.io. If it is not, we can help you form it, and government fees and third-party formation costs are extra and charged at cost. Then you raise your capital on the LP portal.',
+    q: 'How much does it cost?',
+    a: `One fee of ${LAUNCH_FEE.rate} of the capital you raise, with a minimum of ${LAUNCH_FEE.min} and a cap of ${LAUNCH_FEE.cap}. It is taken from the raise at first close, so nothing is due to aama.io before then. Government and registry fees and legal counsel are charged at cost, and we quote them before you sign.`,
   },
   {
-    q: 'What happens once I have raised capital?',
-    a: 'You move to the plan for your fund type and run full fund operations on aama.io, including fund accounting, NAV, waterfalls and IFRS 9 / SFRS(I) 9 reporting.',
+    q: 'Why is it not free?',
+    a: 'Because we do real work for it: formation, finding a host manager, KYC and the set-up. Taking our fee from the raise means you pay nothing upfront, and we are paid when you succeed.',
   },
   {
-    q: 'Does it include fund accounting?',
-    a: 'No. The free offer covers the LP portal only. Fund accounting, including the ledger, NAV, waterfalls and IFRS 9 / SFRS(I) 9, is part of the paid plans, and you can add it when you are ready.',
+    q: 'What does a licensed host manager do?',
+    a: 'In Singapore, a fund needs a manager that holds the right licence or exemption. A host manager is a licensed fund manager that takes on that role for your fund, so you can launch before you have a licence of your own. You lead the strategy and your investor relationships under an agreement with the host manager, which sets out each party’s responsibilities. The host manager reviews and accepts each fund before onboarding it. Check the arrangement with your legal adviser.',
   },
   {
-    q: 'What does “pay when you collect” mean?',
-    a: 'You pay nothing until your first LP records a payment against a capital call. If no payment has been recorded 60 days after your first investor accepts an invite, the paid plan starts anyway.',
+    q: 'How fast is it really?',
+    a: 'Your LP portal is live within 48 hours of signing, with your investors imported and invited. Forming the fund or SPV and onboarding it with a host manager takes about 3 weeks, provided your documents and KYC come back promptly.',
   },
   {
-    q: 'How long is the Emerging Manager offer free?',
-    a: 'It is free through your first close, for one fund with up to 10 investors. Your own entity does not count towards the 10. After the first close you move to the plan for your fund type, and we tell you before anything is charged.',
+    q: 'Do I need to learn the software?',
+    a: 'No. Send us your investor spreadsheet and we do the set-up: importing investors, configuring the fund and sending the invites. You review it and press go.',
   },
   {
-    q: 'What counts as the first close?',
-    a: 'You mark it in the platform when you close the first round of commitments. If you have not marked a close within 90 days of your first recorded payment, the paid plan starts.',
+    q: 'Fund or SPV: which do I need?',
+    a: 'A single deal usually suits an SPV. A blind pool across several deals usually suits a fund, often a Singapore VCC. We go through it with you on the first call and confirm the structure in writing before you sign.',
   },
   {
     q: 'Does aama.io hold our money?',
-    a: 'No. LPs pay your fund’s bank account directly and record the payment in the platform. aama.io does not receive or move investor funds.',
+    a: 'No. LPs pay your fund’s bank account directly and the payment is recorded in the platform. aama.io does not receive or move investor funds.',
   },
   {
-    q: 'What happens if I add an 11th investor or a second fund?',
-    a: 'You move to the plan for your fund type. We tell you before anything is charged.',
+    q: 'What happens after first close?',
+    a: 'Your fund keeps running on aama.io. When you need fund accounting, NAV, waterfalls and IFRS 9 / SFRS(I) 9 reporting, you add them on the same records. See pricing for those plans.',
   },
   {
-    q: 'Is anything not free?',
-    a: 'Government and registry fees, and third-party costs such as legal formation and e-KYC checks, are extra and charged at cost. Fund accounting, white-label branding and API access are part of paid plans. Your investors use the aama.io portal.',
-  },
-  {
-    q: 'Will this offer last?',
-    a: 'No. Launch Free is a founding offer and we will close it without notice. Apply while it is open.',
-  },
-  {
-    q: 'Does Launch Free work for SPVs and syndicates?',
-    a: 'Yes. SPV founders, operators and syndicate leads use the pay-when-you-collect path: set up your SPV, invite your investors and call capital on the LP portal, and the SPV fee starts once your first LP payment is recorded, or 60 days after your first investor accepts an invite if no payment has been recorded by then. The free-through-first-close offer is for a first fund, so it does not apply to a single-deal SPV. Government fees and third-party formation costs are extra and charged at cost.',
-  },
-  {
-    q: 'Can I use Launch Free for debt funds or note programmes?',
-    a: 'Yes. The LP portal supports note issuance, including principal, interest, maturity and conversion terms, so promissory notes and convertible note can be raised and tracked alongside funds. Choose “Debt or note programme” as your fund type when you apply, and we will confirm how the free period applies to your structure. Whether and how you can offer notes to investors depends on your jurisdiction, so check with your legal adviser.',
-  },
-  {
-    q: 'Who is Launch Free for?',
-    a: 'First-time and emerging fund managers, SPV leads, syndicate leads and debt or note issuers, anywhere in the world. We review each application to make sure the platform fits your fund.',
+    q: 'I already have a formed fund and a manager. Is this for me?',
+    a: 'This offer is for managers launching a new fund or SPV in Singapore. If your vehicle is already running, our SPV and fund administration plans are a better fit. See the pricing page or talk to us.',
   },
 ];
 
@@ -172,22 +163,21 @@ export function EmergingManagers() {
         <div className={s.glowB} />
         <div className={s.layout}>
           <div className={`${s.content} heroEnter`}>
-            <span className={s.pill}><IconFlag size={14} /> Founding offer · Open worldwide</span>
+            <span className={s.pill}><IconFlag size={14} /> For first-time managers · Singapore</span>
             <h1 className={s.title}>
-              Your first close,{' '}
+              Launch your first fund in Singapore{' '}
               <span className={s.highlight}>
                 <span className={s.highlightMark} aria-hidden="true" />
-                <span className={s.highlightText}>on us.</span>
+                <span className={s.highlightText}>in 3 weeks.</span>
               </span>
             </h1>
             <p className={s.subtitle}>
-              Already have a fund or SPV, or want us to help you form one? Raise your capital on the aama.io LP portal:
-              invite investors, call capital and share documents, free through your first close. Once you have
-              raised, you run the whole fund on aama.io.
+              Fund or SPV formation, a licensed manager to host it, investor KYC and an LP portal, set up by our team.
+              One price, taken from your raise. Nothing upfront.
             </p>
             <div className={s.actions}>
               <Button component={Link} href={APPLY_HREF} size="md" radius="md" className={s.primary} rightSection={<IconArrowRight size={18} />} onClick={() => trackApply('hero')}>
-                Claim your founding spot
+                Book a launch call
               </Button>
               <Button component="a" href="#how" size="md" radius="md" variant="default" className={s.secondary}>
                 See how it works
@@ -209,16 +199,16 @@ export function EmergingManagers() {
               <div
                 className={s.offerCard}
                 role="img"
-                aria-label="Launch Free offer: zero platform fees until your first close, up to 10 investors, capital calls and document sharing included"
+                aria-label={`Launch offer: ${LAUNCH_FEE.rate} of your raise, taken at first close. Formation, a licensed host manager, investor KYC/AML and the LP portal included.`}
               >
                 <div className={s.cardHead}>
-                  <span className={s.cardTag}><span className={s.liveDot} />Launch Free</span>
-                  <span className={s.cardBadge}>Founding offer · Ends without notice</span>
+                  <span className={s.cardTag}><span className={s.liveDot} />Launch in 3 weeks</span>
+                  <span className={s.cardBadge}>Nothing upfront</span>
                 </div>
                 <div className={s.amountBlock}>
-                  <div className={s.amountLabel}>Platform fees until your first close</div>
-                  <div className={s.amountValue}>$0</div>
-                  <div className={s.amountMeta}>No card required</div>
+                  <div className={s.amountLabel}>One fee, taken from your raise</div>
+                  <div className={s.amountValue}>{LAUNCH_FEE.rate}</div>
+                  <div className={s.amountMeta}>Min {LAUNCH_FEE.min} · cap {LAUNCH_FEE.cap}</div>
                 </div>
                 <div className={s.cardRows}>
                   {offerRows.map((r) => (
@@ -230,7 +220,7 @@ export function EmergingManagers() {
                 </div>
                 <div className={s.cardFoot}>
                   <IconShieldCheck size={14} stroke={2} />
-                  Open to fund managers worldwide
+                  Government and legal fees at cost, quoted before you sign
                 </div>
               </div>
               <motion.div
@@ -239,10 +229,10 @@ export function EmergingManagers() {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.75, ease }}
               >
-                <span className={s.floatIcon}><IconArrowUpRight size={17} /></span>
+                <span className={s.floatIcon}><IconClockHour4 size={17} /></span>
                 <div>
-                  <span className={s.floatLabel}>After your first close</span>
-                  <span className={s.floatValue}>Run full operations</span>
+                  <span className={s.floatLabel}>LP portal live</span>
+                  <span className={s.floatValue}>Within 48 hours</span>
                 </div>
               </motion.div>
             </div>
@@ -254,11 +244,11 @@ export function EmergingManagers() {
         <Container size="xl">
           <div className={s.split}>
             <div className={s.splitIntro}>
-              <span className={s.eyebrow}>What you get free</span>
-              <h2 className={s.h2}>The full LP portal, from set-up to statements</h2>
+              <span className={s.eyebrow}>What you get</span>
+              <h2 className={s.h2}>Fund set-up and administration for emerging managers</h2>
               <p className={s.lead}>
-                Everything you need to run the investor side of your first fund. Fund accounting is a paid upgrade
-                when you are ready for it.
+                The parts a spreadsheet cannot give you: a formed vehicle, a licensed manager behind it, investors
+                onboarded properly, and records you keep running the fund on after first close.
               </p>
             </div>
             <ul className={s.rows}>
@@ -282,7 +272,7 @@ export function EmergingManagers() {
         <Container size="xl">
           <div className={s.leftHead}>
             <span className={s.eyebrow}>The offer</span>
-            <h2 className={s.h2}>Two ways in. You pay when the fund is working.</h2>
+            <h2 className={s.h2}>We do the set-up. You pay when you raise.</h2>
           </div>
           <div className={s.fork}>
             {paths.map((p, i) => (
@@ -306,8 +296,8 @@ export function EmergingManagers() {
       <section className={s.section} id="how">
         <Container size="xl">
           <SectionHeading
-            eyebrow="Your first fund"
-            title="Form it. Raise it. Then run it."
+            eyebrow="How it works"
+            title="From first call to first close"
           />
           <ol className={s.timeline}>
             {journey.map((st, i) => (
@@ -329,16 +319,15 @@ export function EmergingManagers() {
           <div className={s.whyCard}>
             <div className={s.whyGlow} />
             <div className={s.whyInner}>
-              <span className={s.whyEyebrow}>Why we are doing this</span>
-              <h2 className={s.whyTitle}>Every great fund starts with a first close.</h2>
+              <span className={s.whyEyebrow}>Why we price it this way</span>
+              <h2 className={s.whyTitle}>We get paid when you raise.</h2>
               <p className={s.whyBody}>
-                A first close can take well over a year, and first-time managers carry the most risk and the
-                least tooling. We would rather help you raise properly than ask you to pay before a single dollar
-                lands. We are opening this to the first funds who build on aama.io, and we will close it without
-                notice.
+                First-time managers carry the most risk and have the least time. Asking for fees before a single
+                dollar lands makes that worse. So we do the work up front, and take our fee from the raise at first
+                close.
               </p>
               <Button component={Link} href={APPLY_HREF} size="md" radius="md" className={s.primary} rightSection={<IconArrowRight size={18} />} onClick={() => trackApply('why_section')}>
-                Claim your founding spot
+                Book a launch call
               </Button>
             </div>
           </div>
@@ -348,22 +337,22 @@ export function EmergingManagers() {
       <section className={`${s.section} ${s.sectionMuted}`}>
         <Container size="lg">
           <SectionHeading
-            eyebrow="What is free"
-            title="No fine print you have to hunt for"
-            description="Here is exactly what costs nothing and what does not."
+            eyebrow="Compared"
+            title="Launching with aama.io, or on your own"
+            description="What changes when one team handles formation, hosting, KYC and the portal."
           />
           <Reveal delay={0.1}>
-            <div className={s.table} role="table" aria-label="Launch Free offers compared">
+            <div className={s.table} role="table" aria-label="Launching with aama.io compared with launching on your own">
               <div className={s.tableHead} role="row">
                 <span role="columnheader" />
-                <span role="columnheader">Emerging Manager</span>
-                <span role="columnheader">Pay when you collect</span>
+                <span role="columnheader">With aama.io</span>
+                <span role="columnheader">On your own</span>
               </div>
               {comparison.map((r) => (
                 <div key={r.label} className={s.tableRow} role="row">
                   <span className={s.rowLabel} role="rowheader">{r.label}</span>
-                  <span className={s.rowCell} role="cell"><span className={s.mobileLabel}>Emerging Manager</span>{r.emerging}</span>
-                  <span className={s.rowCell} role="cell"><span className={s.mobileLabel}>Pay when you collect</span>{r.collect}</span>
+                  <span className={s.rowCell} role="cell"><span className={s.mobileLabel}>With aama.io</span>{r.aama}</span>
+                  <span className={s.rowCell} role="cell"><span className={s.mobileLabel}>On your own</span>{r.alone}</span>
                 </div>
               ))}
             </div>
@@ -376,9 +365,11 @@ export function EmergingManagers() {
           <div className={s.faqSplit}>
             <div className={s.faqIntro}>
               <span className={s.eyebrow}>FAQ</span>
-              <h2 className={s.h2}>Questions before you apply</h2>
+              <h2 className={s.h2}>Questions before you launch</h2>
               <p className={s.lead}>
-                Need pricing for larger funds or fund accounting? See <Link href="/pricing">pricing</Link>.
+                New to this? Read <Link href="/blog/how-to-start-a-fund-singapore">how to start a fund in
+                Singapore</Link>. Already running a fund? See <Link href="/pricing">pricing</Link> for fund
+                administration and accounting plans.
               </p>
             </div>
             <Accordion variant="separated" radius="md" chevronPosition="right">
@@ -398,24 +389,24 @@ export function EmergingManagers() {
           <div className={s.ctaCard}>
             <div className={s.ctaGlow} />
             <div className={s.ctaCopy}>
-              <span className={s.ctaChip}>Founding offer</span>
-              <h2 className={s.ctaTitle}>Your first close, on us.</h2>
+              <span className={s.ctaChip}>Launch in 3 weeks</span>
+              <h2 className={s.ctaTitle}>Your first fund, live in 3 weeks.</h2>
               <p className={s.ctaDesc}>
-                The aama.io LP portal, free through your first close. This founding offer will end without notice, so
-                tell us about your fund while it is open.
+                Formation, a licensed host manager, KYC and an LP portal, set up by our team. {LAUNCH_FEE.rate} of your
+                raise, taken at first close.
               </p>
               <div className={s.ctaRow}>
                 <Button component={Link} href={APPLY_HREF} size="md" radius="md" className={s.primary} rightSection={<IconSend size={18} />} onClick={() => trackApply('footer_cta')}>
-                  Claim your founding spot
+                  Book a launch call
                 </Button>
                 <Button component={Link} href="/pricing" size="md" radius="md" variant="default" className={s.secondary}>
                   See pricing
                 </Button>
               </div>
               <ul className={s.ctaProof}>
-                <li><IconCheck size={15} stroke={2.6} /> No card required</li>
-                <li><IconCheck size={15} stroke={2.6} /> Up to 10 investors</li>
-                <li><IconCheck size={15} stroke={2.6} /> Open worldwide</li>
+                <li><IconCheck size={15} stroke={2.6} /> Nothing upfront</li>
+                <li><IconCalendarCheck size={15} stroke={2.6} /> Portal live in 48 hours</li>
+                <li><IconCheck size={15} stroke={2.6} /> Licensed host manager</li>
               </ul>
             </div>
           </div>

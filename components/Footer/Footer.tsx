@@ -38,7 +38,7 @@ const groups = [
       { label: 'Blog', href: '/blog' },
       { label: 'Case studies', href: '/case-studies/kumari-capital' },
       { label: 'Partners', href: '/partners' },
-      { label: 'Launch Free', href: '/emerging-managers' },
+      { label: 'For emerging managers', href: '/emerging-managers' },
       { label: 'Contact', href: '/contact' },
       { label: 'Book a demo', href: '/contact' },
     ],

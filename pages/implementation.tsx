@@ -10,7 +10,7 @@ const TRACKS = [
   {
     title: 'New fund or LP portal',
     time: 'About 2 weeks',
-    body: 'Greenfield funds and Launch Free LP portal setups. Configuration, investor invites and first capital-call workflow — not a full historical migration.',
+    body: 'Greenfield funds, LP portal set-ups and emerging manager launches (LP portal live within 48 hours). Configuration, investor invites and first capital-call workflow — not a full historical migration.',
     steps: [
       'Kick-off and fund / vehicle parameters',
       'Chart of accounts or portal configuration',

@@ -442,7 +442,7 @@ export function ProductDetail({
                   </div>
                 ))}
                 <Link href="/emerging-managers" className={s.ctaPanelLink}>
-                  Raising your first fund? See Launch Free <IconArrowRight size={14} />
+                  Launching your first fund? Live in 3 weeks <IconArrowRight size={14} />
                 </Link>
               </div>
             </div>

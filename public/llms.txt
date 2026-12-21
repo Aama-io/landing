@@ -10,6 +10,7 @@
 
 ## Solutions (by audience)
 
+- [Emerging managers: launch in Singapore](https://aama.io/emerging-managers): Fund set-up and administration for first-time managers. Formation of a fund or SPV in Singapore, a licensed third-party (host) fund manager from aama.io's partner network, investor KYC/AML and the LP portal, set up by the aama.io team (investor spreadsheet imported, fund configured, LPs invited; portal live within 48 hours, launch in about 3 weeks). One fee of 1.5% of the raise (min USD 3,500, cap USD 10,000), taken at first close; government and legal fees at cost.
 - [Solutions overview](https://aama.io/solutions): How Aama.io maps to each type of fund and team.
 - [VC / PE Firms](https://aama.io/solutions/vc-pe-firms): Multi-fund administration, waterfalls, carry and LP reporting.
 - [Private Credit](https://aama.io/solutions/private-credit): Direct-lending and credit fund accounting — amortised cost, ECL staging (IFRS 9 / SFRS(I) 9), PIK accruals and loan/facility tracking.
@@ -78,7 +79,7 @@
 - [The Side Letter Was Signed Months Ago. Why Is Month-End Still Wrong?](https://aama.io/blog/side-letters-fund-operations-pain-points): Why side-letter terms fail after closing, where fee/MFN/waterfall mistakes come from, and how Aama.io keeps per-investor economics in the books.
 - [Delaware SPV Formation and Administration: A Practical Guide for Deal Leads](https://aama.io/blog/delaware-spv-formation-and-administration): LLC vs LP, the formation sequence, annual tax, K-1s, non-US investor withholding and wind-down.
 - [Private Debt Notes: Running a Real Estate Note Raise From Fundraise to Accounting](https://aama.io/blog/private-debt-note-real-estate-fundraise-to-accounting): What a private debt note is, how the lifecycle runs on one platform for an Australian real estate project, and the accounting points to check — with an FAQ.
-- [FAQ](https://aama.io/faq): Common questions on the platform, NAV, security and compliance.
+- [FAQ](https://aama.io/faq): Answers on pricing, SPV costs, VCC and 13O/13U, IFRS 9 / SFRS(I) 9 accounting, waterfalls, AI in the ledger, security and onboarding, each linked to the product page or free tool behind it.
 
 ## About
 

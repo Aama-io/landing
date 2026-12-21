@@ -64,7 +64,7 @@ const DETAIL: Record<string, { kicker: string; body: string; points: string[]; f
     ],
     fit: [
       { label: 'SPV administration', href: '/products/spv-fund-management' },
-      { label: 'Launch Free offer', href: '/emerging-managers' },
+      { label: 'Emerging manager launch', href: '/emerging-managers' },
     ],
   },
   'fund-administrators': {
@@ -101,7 +101,7 @@ const STEPS = [
 const FAQS = [
   { q: 'Which solution should I start with?', a: 'Pick the one that matches how you work today. A fund administrator or corporate service provider starts with the Fund Accounting engine for its client funds. An established VC, PE or credit manager usually starts with Fund Accounting and Fund Administration together. A syndicate lead starts with SPVs & Syndicates.' },
   { q: 'We administer funds for other managers. Is there a plan for us?', a: 'Yes. Fund administrators and CSPs license the accounting engine priced by the number of client funds they run, with white-label client reporting and an optional investor portal. Your firm stays the administrator of record.' },
-  { q: 'Can I start with only the LP portal?', a: 'Yes. The LP portal is free through your first close for eligible emerging managers. Single-deal SPVs use the pay-when-you-collect path instead. You can add full accounting later when the vehicle needs it.' },
+  { q: 'Can I start with only the LP portal?', a: 'Yes. Start with the LP portal and add full accounting later when the vehicle needs it. Emerging managers launching a first fund in Singapore can also have us form it, arrange a licensed host manager and set up the portal, paid from the raise. Single-deal SPVs use the pay-when-you-collect path.' },
   { q: 'How does the platform handle regulatory requirements?', a: 'Reporting and accounting follow IFRS 9 / SFRS(I) 9, with Singapore items such as 13O / 13U and VCC structures supported. Regulatory obligations stay with the manager; the software gives you the records and reports to meet them.' },
   { q: 'Can I connect my existing systems?', a: 'Yes. Data can be imported and exported in common formats, and integrations with banks and other tools can be scoped with the team.' },
   { q: 'How is customer data protected?', a: 'Access is role-based and every change is recorded in an audit trail. See the security page for the due-diligence overview, or ask for the full pack during a demo.' },
@@ -275,13 +275,13 @@ export default function SolutionsPage() {
             <div className={s.ctaCard}>
               <div>
                 <h2 className={s.ctaTitle}>See it set up for your vehicle</h2>
-                <p className={s.ctaDesc}>Book a 30-minute walkthrough and we will show your fund type on the platform, or start free with the LP portal.</p>
+                <p className={s.ctaDesc}>Book a 30-minute walkthrough and we will show your fund type on the platform, or launch your first fund with us in 3 weeks.</p>
                 <div className={s.ctaRow}>
                   <Button component="a" href={DEMO} target="_blank" rel="noopener noreferrer" size="md" className={s.primary} leftSection={<IconCalendarEvent size={18} />}>
                     Book a demo
                   </Button>
                   <Button component={Link} href="/emerging-managers" size="md" variant="default" className={s.secondary}>
-                    Start free
+                    Launch your first fund
                   </Button>
                 </div>
               </div>

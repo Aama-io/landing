@@ -18,7 +18,7 @@ const TIMELINE = [
   {
     when: 'Today',
     title: 'From funds to SPVs, with free tools',
-    body: 'The same engine now runs SPVs and syndicates, an LP portal that is free through your first close, and a growing set of free fund tools for the whole industry.',
+    body: 'The same engine now runs SPVs and syndicates, a done-for-you fund launch for emerging managers that is paid from the raise, and a growing set of free fund tools for the whole industry.',
   },
 ];
 

@@ -35,7 +35,7 @@ const stats = [
 const flagships = [
   {
     eyebrow: 'Accounting',
-    title: 'Aama Accounting',
+    title: 'Fund Accounting',
     href: '/products/fund-accounting',
     description:
       'Ledger, NAV, fund economics, reconciliation, reporting and multi-entity accounting. Complete enough to run on its own.',
@@ -50,7 +50,7 @@ const flagships = [
   },
   {
     eyebrow: 'Fund administration',
-    title: 'Aama Fund',
+    title: 'Fund Administration',
     href: '/products/fund-administration',
     description:
       'Fund administration, LP management, capital calls, distributions and investor reporting. The LP portal is included.',
@@ -65,7 +65,7 @@ const flagships = [
   },
   {
     eyebrow: 'SPVs and syndicates',
-    title: 'Aama SPV',
+    title: 'SPV Administration',
     href: '/products/spv-fund-management',
     description:
       'SPV operations, deal management, investor subscriptions, accounting and distributions — on the same books as a fund.',
@@ -280,8 +280,8 @@ export function Product() {
               <span className={classes.accent}>operating infrastructure.</span>
             </Title>
             <Text className={classes.heroDesc}>
-              Three products on one platform: <strong>Aama Accounting</strong>, <strong>Aama Fund</strong> and{' '}
-              <strong>Aama SPV</strong>. Fund administration software, the accounting engine, and deal
+              Three products on one platform: <strong>Fund Accounting</strong>, <strong>Fund Administration</strong> and{' '}
+              <strong>SPV Administration</strong>. Fund administration software, the accounting engine, and deal
               vehicles — license one, or all three.
             </Text>
             <Group gap="md" justify="center" mt="xl">
@@ -341,7 +341,7 @@ export function Product() {
           <SectionHeading
             eyebrow="Fund administration software"
             title="Three products. License one, or all three."
-            description="Aama Accounting closes the books. Aama Fund runs LPs, calls and reporting. Aama SPV runs the deal. A manager who self-administers can run on Aama Accounting alone."
+            description="Fund Accounting closes the books. Fund Administration runs LPs, calls and reporting. SPV Administration runs the deal. A manager who self-administers can run on Fund Accounting alone."
           />
           <div className={classes.flagships}>
             {flagships.map((f, i) => (
@@ -387,7 +387,7 @@ export function Product() {
               </Text>
             </div>
             <Link href="/products/fund-administration" className={classes.industryLink}>
-              Included with Aama Fund <IconArrowRight size={15} />
+              Included with Fund Administration <IconArrowRight size={15} />
             </Link>
           </div>
           <div className={classes.infra}>
