@@ -198,18 +198,18 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
   {
     id: 'launch',
     title: 'Launching your first fund',
-    blurb: 'For emerging managers who want to be live in Singapore in about three weeks.',
+    blurb: 'For emerging managers who want to be live in Singapore in weeks, not months.',
     items: [
       {
         id: 'launch-offer',
-        q: 'What does the first-fund launch offer include?',
-        a: 'Formation of a fund or SPV in Singapore, a licensed fund manager from our partner network to host it, investor KYC/AML, and the aama.io LP portal, all set up by our team. We import your investor spreadsheet, configure the fund and invite your LPs. The portal is live within 48 hours and launch typically takes about three weeks.',
+        q: 'What does the first-fund launch offer include, and what is extra?',
+        a: 'Investor KYC/AML and the aama.io LP portal, set up by our team. Formation of a fund or SPV in Singapore and a licensed fund manager from our partner network to host it can be arranged through us, but they are separate costs, quoted before you sign. We import your investor spreadsheet, configure the fund and invite your LPs. The portal is live within 48 hours and launch takes weeks, not months. About three weeks is the best case and depends on how quickly your documents and KYC come back.',
         links: [{ label: 'Emerging managers', href: '/emerging-managers' }],
       },
       {
         id: 'launch-fee',
         q: 'What does the launch offer cost?',
-        a: 'One fee of 1.5% of your raise, with a minimum of USD 3,500 and a cap of USD 10,000, taken at first close. Nothing is payable to aama.io upfront. Government fees and legal fees are charged at cost.',
+        a: 'One fee of 1.5% of your raise, with a minimum of USD 3,500 and a cap of USD 10,000, taken at first close. Nothing is payable to aama.io upfront. Formation, the host manager, government fees and legal fees are separate costs, quoted before you sign.',
         links: [
           { label: 'See the offer', href: '/emerging-managers' },
           { label: 'How to start a fund in Singapore', href: '/blog/how-to-start-a-fund-singapore' },

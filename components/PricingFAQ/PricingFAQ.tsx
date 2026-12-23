@@ -77,7 +77,7 @@ export function PricingFAQ() {
                 <Text fw={700} mb={6}>Still have questions?</Text>
                 <Text size="sm">
                   Email <a href="mailto:contact@aama.io" className={classes.link}>contact@aama.io</a> or use
-                  our <a href="/contact" className={classes.link}>contact page</a>.
+                  our <a href="/contact?from=pricing-faq" className={classes.link}>contact page</a>. More answers are in the <a href="/faq" className={classes.link}>full FAQ</a>.
                 </Text>
               </Box>
             </Stack>

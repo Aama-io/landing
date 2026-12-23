@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import {
   Container,
   Paper,
@@ -64,6 +64,8 @@ export function ContactForm() {
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const { trackEvent } = useAnalytics();
+  const started = useRef(false);
+  const submitted = useRef(false);
 
   useEffect(() => {
     (async function() {
@@ -89,7 +91,7 @@ export function ContactForm() {
     validate: {
       name: (value: any) => (value.trim().length < 2 ? 'Name must be at least 2 characters' : null),
       email: (value: any) => (/^\S+@\S+$/.test(value) ? null : 'Invalid email'),
-      message: (value: any) => (value.trim().length < 10 ? 'Message must be at least 10 characters' : null),
+      message: (value: any) => (value.trim().length > 0 && value.trim().length < 10 ? 'Add a few more words, or leave this blank' : null),
       inquiryType: (value: any) => (!value ? 'Please select what best describes you' : null),
     },
   });
@@ -113,18 +115,45 @@ export function ContactForm() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Funnel tracking: first interaction, and abandonment if the visitor leaves after starting.
+  useEffect(() => {
+    const onChange = () => {
+      if (started.current) {return;}
+      started.current = true;
+      trackEvent({ action: 'form_start', category: 'Contact', label: 'contact_form' });
+    };
+    const onLeave = () => {
+      if (started.current && !submitted.current) {
+        trackEvent({ action: 'form_abandon', category: 'Contact', label: 'contact_form' });
+      }
+    };
+    const el = document.getElementById('contact-form-root');
+    el?.addEventListener('input', onChange);
+    window.addEventListener('pagehide', onLeave);
+    return () => {
+      el?.removeEventListener('input', onChange);
+      window.removeEventListener('pagehide', onLeave);
+    };
+  }, [trackEvent]);
+
   const handleSubmit = async (values: typeof form.values) => {
     try {
       setStatus(null);
       setErrorMessage(null);
       setSubmitting(true);
 
+      const params = new URLSearchParams(window.location.search);
+      const attribution = Object.fromEntries(
+        ['from', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']
+          .map((k) => [k, params.get(k) ?? ''])
+          .filter(([, v]) => v)
+      );
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(values),
+        body: JSON.stringify({ ...values, referrer: document.referrer || undefined, page: window.location.pathname, ...attribution }),
       });
 
       const data = await response.json();
@@ -147,6 +176,7 @@ export function ContactForm() {
         });
       }
 
+      submitted.current = true;
       setStatus('success');
       form.reset();
     } catch (error: any) {
@@ -194,7 +224,7 @@ export function ContactForm() {
           Have a question first? We'll get back to you within 24 hours.
         </Text>
 
-        <form onSubmit={form.onSubmit(handleSubmit)}>
+        <form id="contact-form-root" onSubmit={form.onSubmit(handleSubmit)}>
           <Stack>
             {status === 'success' && (
               <Notification icon={<IconCheck size={20} />} color="blue" title="Success!" onClose={() => setStatus(null)}>
@@ -261,10 +291,9 @@ export function ContactForm() {
             />
 
             <Textarea
-              label="Message"
-              placeholder="How can we help you?"
+              label="Message (optional)"
+              placeholder="Anything we should know before we talk?"
               minRows={4}
-              required
               {...form.getInputProps('message')}
             />
 

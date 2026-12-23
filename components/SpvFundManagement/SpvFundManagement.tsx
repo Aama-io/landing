@@ -221,7 +221,7 @@ export function SpvFundManagement() {
               reporting. Single- or multi-asset, live in days.
             </p>
             <div className={s.ctaRow}>
-              <Button component={Link} href="/contact" size="md" className={s.primary} rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
+              <Button component={Link} href="/contact?inquiryType=spv&from=spv-page" size="md" className={s.primary} rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
               <Button component={Link} href="/solutions/spv-syndicates" size="md" variant="default" className={s.secondary}>See the SPV solution</Button>
             </div>
             <div className={s.assurance}>
@@ -415,7 +415,7 @@ export function SpvFundManagement() {
               <span className={s.eyebrow}>FAQ</span>
               <h2 className={s.h2}>Questions, answered</h2>
               <p className={s.lead}>Still unsure how it fits your deal flow? Talk to the team.</p>
-              <Button component={Link} href="/contact" variant="default" radius="xl" rightSection={<IconArrowRight size={16} />}>
+              <Button component={Link} href="/contact?inquiryType=spv&from=spv-page" variant="default" radius="xl" rightSection={<IconArrowRight size={16} />}>
                 Contact us
               </Button>
             </div>

@@ -50,8 +50,8 @@ export function Audiences() {
                 Fund administrators first, then the managers you service
               </Title>
               <Text className={classes.lede}>
-                Singapore fund administrators and CSPs are who we sell to. The same platform also
-                runs the VC, credit, family-office and SPV vehicles those firms administer.
+                Singapore fund administrators and CSPs are our biggest fit. Fund managers and syndicate leads
+                run their own VC, credit, family-office and SPV vehicles on the same platform.
               </Text>
             </div>
             <Link href="/solutions" className={classes.allLink}>

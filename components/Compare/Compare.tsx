@@ -99,7 +99,7 @@ function Cta({ title, text }: { title: string; text: string }) {
             <p className={s.inkText}>{text}</p>
             <div className={s.ctaRow}>
               <Button component={Link} href="/contact" size="md" rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
-              <Button component={Link} href="/emerging-managers" size="md" variant="default">Launching a first fund? Live in 3 weeks</Button>
+              <Button component={Link} href="/emerging-managers" size="md" variant="default">Launching a first fund? Live in weeks, not months</Button>
             </div>
           </div>
         </div>
@@ -160,7 +160,7 @@ const PRODUCT_LINKS = [
   { href: '/products/fund-accounting', label: 'Fund Accounting', blurb: 'Double-entry ledger, NAV, waterfalls and IFRS 9 / SFRS(I) 9 accounting.' },
   { href: '/products/fund-administration', label: 'Fund Administration & LP Portal', blurb: 'KYC onboarding, capital calls, distributions and a white-labelled portal.' },
   { href: '/products/spv-fund-management', label: 'SPV Fund Management', blurb: 'SPVs and syndicates from formation to distributions.' },
-  { href: '/emerging-managers', label: 'Emerging managers', blurb: 'Launch a first fund in Singapore in 3 weeks: formation, a licensed host manager, KYC and an LP portal, paid from the raise.' },
+  { href: '/emerging-managers', label: 'Emerging managers', blurb: 'Launch a first fund in Singapore in weeks, not months: investor KYC and an LP portal for 1.5% of the raise, with formation and a licensed host manager quoted separately.' },
   { href: '/pricing', label: 'Pricing', blurb: 'Published SPV pricing and what is included.' },
   { href: '/tools', label: 'Free tools', blurb: 'Calculators and templates for fund accounting and SPV work.' },
 ];

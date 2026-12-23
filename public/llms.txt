@@ -10,7 +10,7 @@
 
 ## Solutions (by audience)
 
-- [Emerging managers: launch in Singapore](https://aama.io/emerging-managers): Fund set-up and administration for first-time managers. Formation of a fund or SPV in Singapore, a licensed third-party (host) fund manager from aama.io's partner network, investor KYC/AML and the LP portal, set up by the aama.io team (investor spreadsheet imported, fund configured, LPs invited; portal live within 48 hours, launch in about 3 weeks). One fee of 1.5% of the raise (min USD 3,500, cap USD 10,000), taken at first close; government and legal fees at cost.
+- [Emerging managers: launch in Singapore](https://aama.io/emerging-managers): Fund set-up and administration for first-time managers. Investor KYC/AML and the LP portal, set up by the aama.io team; formation of a fund or SPV in Singapore and a licensed third-party (host) fund manager from aama.io's partner network can be arranged but are separate costs, quoted before signing (investor spreadsheet imported, fund configured, LPs invited; portal live within 48 hours, launch in weeks, not months; about 3 weeks is the best case). One fee of 1.5% of the raise (min USD 3,500, cap USD 10,000), taken at first close; formation, host manager, government and legal fees are separate.
 - [Solutions overview](https://aama.io/solutions): How Aama.io maps to each type of fund and team.
 - [VC / PE Firms](https://aama.io/solutions/vc-pe-firms): Multi-fund administration, waterfalls, carry and LP reporting.
 - [Private Credit](https://aama.io/solutions/private-credit): Direct-lending and credit fund accounting — amortised cost, ECL staging (IFRS 9 / SFRS(I) 9), PIK accruals and loan/facility tracking.

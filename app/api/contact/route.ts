@@ -52,9 +52,25 @@ function clean(props: Record<string, string | undefined | null>) {
   );
 }
 
+/** Best-effort alert (Slack-compatible webhook) so a broken lead form is noticed, not silent. */
+async function alertLeadFailure(details: string) {
+  const url = process.env.LEAD_ALERT_WEBHOOK_URL;
+  if (!url) {return;}
+  try {
+    await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: `aama.io contact form failed to reach HubSpot: ${details}` }),
+    });
+  } catch {
+    // Alerting must never break the response.
+  }
+}
+
 export async function POST(request: Request) {
   const token = process.env.HUBSPOT_ACCESS_TOKEN;
   if (!token) {
+    await alertLeadFailure('HUBSPOT_ACCESS_TOKEN is missing');
     return NextResponse.json(
       { error: 'Server configuration error: HUBSPOT_ACCESS_TOKEN is missing' },
       { status: 500 }
@@ -66,10 +82,10 @@ export async function POST(request: Request) {
     // `aum` replaced the old `fundSize` dropdown + `investmentStrategy`/`phone` fields when
     // the form was shortened and re-segmented around actual audience type. `phone` and
     // `investmentStrategy` are read too, for backward compatibility with any older client.
-    const { name, email, company, phone, inquiryType, fundType, message, aum, fundSize, investmentStrategy } =
+    const { name, email, company, phone, inquiryType, fundType, message, aum, fundSize, investmentStrategy, from, referrer, page, utm_source, utm_medium, utm_campaign, utm_term, utm_content } =
       body ?? {};
 
-    if (!name || !email || !inquiryType || !message) {
+    if (!name || !email || !inquiryType) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
@@ -124,8 +140,14 @@ export async function POST(request: Request) {
       aum ? `Approximate AUM / fund size: ${aum}` : fundSize ? `Fund size: ${fundSize}` : null,
       investmentStrategy ? `Investment strategy: ${investmentStrategy}` : null,
       phone ? `Phone: ${phone}` : null,
+      from ? `Source: ${from}` : null,
+      page ? `Page: ${page}` : null,
+      referrer ? `Referrer: ${referrer}` : null,
+      [utm_source, utm_medium, utm_campaign, utm_term, utm_content].some(Boolean)
+        ? `UTM: source=${utm_source || '-'} medium=${utm_medium || '-'} campaign=${utm_campaign || '-'} term=${utm_term || '-'} content=${utm_content || '-'}`
+        : null,
       '',
-      message,
+      message || '(no message provided)',
     ]
       .filter((line) => line !== null)
       .join('\n');
@@ -161,7 +183,7 @@ export async function POST(request: Request) {
 
     // 3) Add a timeline note with the full message (non-fatal if it fails).
     try {
-      const noteBody = `<strong>New website enquiry on aama.io from ${name}: ${inquiryType}</strong><br/>${String(message).replace(
+      const noteBody = `<strong>New website enquiry on aama.io from ${name}: ${inquiryType}</strong><br/>${String(message || '(no message provided)').replace(
         /\n/g,
         '<br/>'
       )}`;
@@ -200,6 +222,7 @@ export async function POST(request: Request) {
     const details =
       (err.body as { message?: string } | undefined)?.message || err.message || 'Unknown error';
     console.error('HubSpot contact submission failed:', details);
+    await alertLeadFailure(details);
     return NextResponse.json({ error: 'Failed to submit your request', details }, { status: 500 });
   }
 }

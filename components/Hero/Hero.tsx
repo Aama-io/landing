@@ -9,6 +9,7 @@ import {
 } from '@tabler/icons-react';
 import { motion } from 'framer-motion';
 import { Button, Text, Title } from '@mantine/core';
+import { useAnalytics } from '@/components/Analytics/useAnalytics';
 import classes from './Hero.module.css';
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -67,6 +68,7 @@ function useCountUp(target: number, duration = 1600) {
 
 export function Hero() {
   const navRef = useCountUp(NAV_TARGET);
+  const { trackEvent } = useAnalytics();
 
   return (
     <section className={classes.root}>
@@ -85,8 +87,8 @@ export function Hero() {
           </Title>
 
           <Text className={classes.subtitle}>
-            Fund administrators, fund managers, and syndicate leads still split the work across
-            spreadsheets and separate tools. <span className={classes.highlight}>
+            PE, VC and SPV fund managers, syndicate leads, and the administrators who service them
+            still split the work across spreadsheets and separate tools. <span className={classes.highlight}>
               <span className={classes.highlightMark} aria-hidden="true" />
               <span className={classes.highlightText}>aama.io</span>
             </span> keeps NAV, capital calls, IFRS 9 accounting and the LP portal in one system.
@@ -101,16 +103,28 @@ export function Hero() {
               radius="md"
               className={classes.primary}
               rightSection={<IconArrowRight size={18} />}
+              onClick={() => trackEvent({ action: 'hero_demo_click', category: 'home', label: 'book_demo' })}
             >
               Book a demo
+            </Button>
+            <Button
+              component={Link}
+              href="/emerging-managers"
+              size="md"
+              radius="md"
+              variant="default"
+              className={classes.secondary}
+              onClick={() => trackEvent({ action: 'hero_launch_click', category: 'home', label: 'launch_offer' })}
+            >
+              Launch a fund or SPV in weeks
             </Button>
             <Button
               component={Link}
               href="/product"
               size="md"
               radius="md"
-              variant="default"
-              className={classes.secondary}
+              variant="subtle"
+              rightSection={<IconArrowRight size={16} />}
             >
               Explore the platform
             </Button>

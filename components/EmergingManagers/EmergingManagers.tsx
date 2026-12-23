@@ -14,9 +14,9 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 const APPLY_HREF = '/contact?inquiryType=launch_free';
 
-// Launch offer: formation + a licensed host manager (from our partner network, not named on the
-// site) + investor KYC/AML + the aama.io LP portal, set up by our team, for one fee taken from the
-// raise. Keep the figures here in sync with LaunchBanner, lib/compare.ts and the pricing page.
+// Launch offer: investor KYC/AML + the aama.io LP portal, set up by our team, for one fee taken from the
+// raise. Formation and a licensed host manager (from our partner network, not named on the site) can
+// be arranged through us but are SEPARATE costs, quoted before signing; never describe them as included. Keep the figures here in sync with LaunchBanner, lib/compare.ts and the pricing page.
 export const LAUNCH_FEE = {
   rate: '1.5%',
   min: 'USD 3,500',
@@ -24,21 +24,21 @@ export const LAUNCH_FEE = {
 } as const;
 
 const heroPoints = [
-  'Formation, a licensed manager to host your fund, KYC and an LP portal',
+  'Investor KYC and an LP portal, set up by our team',
   `One fee: ${LAUNCH_FEE.rate} of your raise, taken at first close`,
   'Our team sets it up: your LP portal is live within 48 hours',
 ];
 
 const offerRows = [
-  { label: 'Fund or SPV formation', value: 'Included' },
-  { label: 'Licensed host manager', value: 'Arranged' },
   { label: 'Investor KYC/AML', value: 'Included' },
   { label: 'LP portal', value: 'Set up for you' },
+  { label: 'Fund or SPV formation', value: 'Quoted separately' },
+  { label: 'Licensed host manager', value: 'Quoted separately' },
 ];
 
 const included = [
-  { icon: IconBuildingBank, title: 'Formation in Singapore', body: 'We coordinate forming your fund or SPV, with the corporate secretary and counsel, so you are not managing the paperwork yourself.' },
-  { icon: IconShieldCheck, title: 'A licensed manager to host it', body: 'A licensed fund manager from our partner network hosts your fund, so you can launch before you hold a licence of your own.' },
+  { icon: IconBuildingBank, title: 'Formation in Singapore (separate cost)', body: 'We can coordinate forming your fund or SPV with the corporate secretary and counsel, so you are not managing the paperwork yourself. Formation is charged separately and quoted before you sign.' },
+  { icon: IconShieldCheck, title: 'A licensed manager to host it (separate cost)', body: 'We can introduce a licensed fund manager from our partner network to host your fund, so you can launch before you hold a licence of your own. The host manager’s fees are separate and quoted before you sign.' },
   { icon: IconUserPlus, title: 'Investor KYC/AML', body: 'Every LP is onboarded and screened in the aama.io portal, with the records kept against the fund.' },
   { icon: IconReportMoney, title: 'Capital calls and payments', body: 'Send capital calls from the portal. LPs pay your fund’s bank account and the payment is recorded against their commitment.' },
   { icon: IconFileImport, title: 'Set up by our team', body: 'Send us your investor spreadsheet. We import it, configure the fund and invite your LPs for you.' },
@@ -64,8 +64,8 @@ const paths = [
     text: `Minimum ${LAUNCH_FEE.min}, capped at ${LAUNCH_FEE.cap}. Taken from the capital you raise, at first close.`,
     points: [
       'Nothing is due to aama.io before you have raised',
-      'Formation, host-manager onboarding, KYC and the LP portal in one fee',
-      'Government fees and legal counsel are charged at cost, and quoted before you sign',
+      'Investor KYC/AML and the LP portal, set up by our team, in one fee',
+      'Formation, a licensed host manager, government fees and legal counsel are separate costs, quoted before you sign',
     ],
     primary: false,
   },
@@ -83,7 +83,7 @@ const journey = [
     body: 'We import your investor spreadsheet, configure the fund and invite your LPs. They start KYC/AML while the fund is being formed.',
   },
   {
-    when: 'Within 3 weeks',
+    when: 'Within weeks',
     title: 'Formed and hosted',
     body: 'The fund or SPV is formed in Singapore and onboarded with a licensed host manager, ready to call capital.',
   },
@@ -95,27 +95,27 @@ const journey = [
 ];
 
 const comparison: { label: string; aama: string; alone: string }[] = [
-  { label: 'Forming the fund or SPV', aama: 'Coordinated for you', alone: 'You brief a corporate secretary and counsel' },
-  { label: 'A licensed manager', aama: 'Arranged from our partner network', alone: 'You approach managers one by one, or apply for a licence' },
+  { label: 'Forming the fund or SPV', aama: 'Coordinated for you, quoted separately', alone: 'You brief a corporate secretary and counsel' },
+  { label: 'A licensed manager', aama: 'Introduced from our partner network, quoted separately', alone: 'You approach managers one by one, or apply for a licence' },
   { label: 'Investor KYC/AML', aama: 'In the portal, kept against the fund', alone: 'PDFs and email threads' },
   { label: 'Investor records', aama: 'Imported from your spreadsheet, by us', alone: 'A spreadsheet you keep reconciling' },
   { label: 'Capital calls and payments', aama: 'Sent and tracked in the LP portal', alone: 'Email, bank statements and manual ticks' },
-  { label: 'What you pay up front', aama: 'Nothing to aama.io', alone: 'Formation and set-up fees before you raise' },
-  { label: 'Time to launch', aama: 'About 3 weeks', alone: 'Often months' },
+  { label: 'aama.io fee', aama: `${LAUNCH_FEE.rate} of the raise, at first close`, alone: 'Set-up fees before you raise' },
+  { label: 'Time to launch', aama: 'Weeks', alone: 'Often months' },
 ];
 
 export const EM_FAQS: { q: string; a: string }[] = [
   {
     q: 'What exactly do I get?',
-    a: 'Formation of your fund or SPV in Singapore, a licensed fund manager from our partner network to host it, investor KYC/AML, and the aama.io LP portal for capital calls, payments and documents. Our team sets it up for you: we import your investor spreadsheet, configure the fund and invite your LPs.',
+    a: 'Investor KYC/AML and the aama.io LP portal for capital calls, payments and documents, set up by our team: we import your investor spreadsheet, configure the fund and invite your LPs. Formation of your fund or SPV in Singapore and a licensed host manager from our partner network can be arranged through us, but they are separate costs, quoted before you sign.',
   },
   {
     q: 'How much does it cost?',
-    a: `One fee of ${LAUNCH_FEE.rate} of the capital you raise, with a minimum of ${LAUNCH_FEE.min} and a cap of ${LAUNCH_FEE.cap}. It is taken from the raise at first close, so nothing is due to aama.io before then. Government and registry fees and legal counsel are charged at cost, and we quote them before you sign.`,
+    a: `One fee of ${LAUNCH_FEE.rate} of the capital you raise, with a minimum of ${LAUNCH_FEE.min} and a cap of ${LAUNCH_FEE.cap}. It is taken from the raise at first close, so nothing is due to aama.io before then. Formation, the host manager, government and registry fees and legal counsel are separate costs, and we quote them before you sign.`,
   },
   {
     q: 'Why is it not free?',
-    a: 'Because we do real work for it: formation, finding a host manager, KYC and the set-up. Taking our fee from the raise means you pay nothing upfront, and we are paid when you succeed.',
+    a: 'Because we do real work for it: the investor KYC set-up, the LP portal configuration and onboarding your investors. Taking our fee from the raise means you pay nothing to aama.io before you raise, and we are paid when you succeed.',
   },
   {
     q: 'What does a licensed host manager do?',
@@ -123,7 +123,7 @@ export const EM_FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'How fast is it really?',
-    a: 'Your LP portal is live within 48 hours of signing, with your investors imported and invited. Forming the fund or SPV and onboarding it with a host manager takes about 3 weeks, provided your documents and KYC come back promptly.',
+    a: 'Your LP portal is live within 48 hours of signing, with your investors imported and invited. Forming the fund or SPV and onboarding it with a host manager takes weeks, not months. Three weeks is the best case, and the timeline depends on how quickly your documents and KYC come back.',
   },
   {
     q: 'Do I need to learn the software?',
@@ -168,12 +168,12 @@ export function EmergingManagers() {
               Launch your first fund in Singapore{' '}
               <span className={s.highlight}>
                 <span className={s.highlightMark} aria-hidden="true" />
-                <span className={s.highlightText}>in 3 weeks.</span>
+                <span className={s.highlightText}>in weeks, not months.</span>
               </span>
             </h1>
             <p className={s.subtitle}>
-              Fund or SPV formation, a licensed manager to host it, investor KYC and an LP portal, set up by our team.
-              One price, taken from your raise. Nothing upfront.
+              Investor KYC and an LP portal, set up by our team, for one fee taken from your raise.
+              We can also arrange formation and a licensed host manager, quoted separately.
             </p>
             <div className={s.actions}>
               <Button component={Link} href={APPLY_HREF} size="md" radius="md" className={s.primary} rightSection={<IconArrowRight size={18} />} onClick={() => trackApply('hero')}>
@@ -199,11 +199,11 @@ export function EmergingManagers() {
               <div
                 className={s.offerCard}
                 role="img"
-                aria-label={`Launch offer: ${LAUNCH_FEE.rate} of your raise, taken at first close. Formation, a licensed host manager, investor KYC/AML and the LP portal included.`}
+                aria-label={`Launch offer: ${LAUNCH_FEE.rate} of your raise, taken at first close. Investor KYC/AML and the LP portal included. Formation and a licensed host manager are quoted separately.`}
               >
                 <div className={s.cardHead}>
-                  <span className={s.cardTag}><span className={s.liveDot} />Launch in 3 weeks</span>
-                  <span className={s.cardBadge}>Nothing upfront</span>
+                  <span className={s.cardTag}><span className={s.liveDot} />Weeks, not months</span>
+                  <span className={s.cardBadge}>Fee from the raise</span>
                 </div>
                 <div className={s.amountBlock}>
                   <div className={s.amountLabel}>One fee, taken from your raise</div>
@@ -339,7 +339,7 @@ export function EmergingManagers() {
           <SectionHeading
             eyebrow="Compared"
             title="Launching with aama.io, or on your own"
-            description="What changes when one team handles formation, hosting, KYC and the portal."
+            description="What changes when one team handles formation, hosting, KYC and the portal. Formation and hosting are quoted separately."
           />
           <Reveal delay={0.1}>
             <div className={s.table} role="table" aria-label="Launching with aama.io compared with launching on your own">
@@ -389,11 +389,11 @@ export function EmergingManagers() {
           <div className={s.ctaCard}>
             <div className={s.ctaGlow} />
             <div className={s.ctaCopy}>
-              <span className={s.ctaChip}>Launch in 3 weeks</span>
-              <h2 className={s.ctaTitle}>Your first fund, live in 3 weeks.</h2>
+              <span className={s.ctaChip}>Weeks, not months</span>
+              <h2 className={s.ctaTitle}>Your first fund, live in weeks, not months.</h2>
               <p className={s.ctaDesc}>
-                Formation, a licensed host manager, KYC and an LP portal, set up by our team. {LAUNCH_FEE.rate} of your
-                raise, taken at first close.
+                Investor KYC and an LP portal, set up by our team, for {LAUNCH_FEE.rate} of your raise, taken at first
+                close. Formation and a licensed host manager are quoted separately.
               </p>
               <div className={s.ctaRow}>
                 <Button component={Link} href={APPLY_HREF} size="md" radius="md" className={s.primary} rightSection={<IconSend size={18} />} onClick={() => trackApply('footer_cta')}>
@@ -404,7 +404,7 @@ export function EmergingManagers() {
                 </Button>
               </div>
               <ul className={s.ctaProof}>
-                <li><IconCheck size={15} stroke={2.6} /> Nothing upfront</li>
+                <li><IconCheck size={15} stroke={2.6} /> Fee taken from the raise</li>
                 <li><IconCalendarCheck size={15} stroke={2.6} /> Portal live in 48 hours</li>
                 <li><IconCheck size={15} stroke={2.6} /> Licensed host manager</li>
               </ul>

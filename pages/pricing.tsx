@@ -1,3 +1,4 @@
+import { LaunchBanner } from '@/components/EmergingManagers/LaunchBanner';
 import Head from 'next/head';
 import { PageShell } from '@/components/ui/PageShell';
 import { PricingHero } from '../components/PricingHero/PricingHero';
@@ -75,6 +76,7 @@ export default function PricingPage() {
       </Head>
       <PageShell>
         <PricingHero />
+        <LaunchBanner />
         <PricingTables />
         <PricingSection />
         <PricingFAQ />

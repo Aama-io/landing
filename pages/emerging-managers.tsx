@@ -6,7 +6,7 @@ import { EmergingManagers, EM_FAQS } from '@/components/EmergingManagers/Emergin
 const SITE = 'https://aama.io';
 const URL = `${SITE}/emerging-managers`;
 const DESCRIPTION =
-  'Fund administration for emerging managers: launch a fund in Singapore in 3 weeks with formation, a licensed host manager, KYC and an LP portal. 1.5% of the raise.';
+  'Fund administration for emerging managers: launch a fund in Singapore in weeks, not months, with investor KYC and an LP portal for 1.5% of the raise. Formation and a licensed host manager are arranged separately.';
 
 export default function EmergingManagersPage() {
   const jsonLd = [

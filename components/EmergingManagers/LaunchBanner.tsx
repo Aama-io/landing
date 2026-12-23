@@ -11,7 +11,7 @@ export function LaunchBanner() {
   return (
     <div className={s.banner}>
       <span className={s.bannerText}>
-        <strong>Launch your first fund or SPV in Singapore in 3 weeks.</strong> Formation, a licensed host manager, KYC and an LP portal, set up by our team. {LAUNCH_FEE.rate} of your raise, nothing upfront.
+        <strong>Launch your first fund or SPV in Singapore in weeks, not months.</strong> Investor KYC and an LP portal, set up by our team, for {LAUNCH_FEE.rate} of your raise. Formation and a licensed host manager are quoted separately.
       </span>
       <Link
         href="/emerging-managers"

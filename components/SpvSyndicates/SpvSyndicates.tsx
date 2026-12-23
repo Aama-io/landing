@@ -101,7 +101,7 @@ export function SpvSyndicates() {
                 fund-accounting engine with NAV, a general ledger and IFRS-ready reporting.
               </Text>
               <div className={s.ctaRow}>
-                <Button component={Link} href="/contact" size="md" className={s.primary} rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
+                <Button component={Link} href="/contact?inquiryType=spv&from=spv-syndicates" size="md" className={s.primary} rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
                 <Button component={Link} href="/products/spv-fund-management" size="md" variant="default" className={s.secondary}>Explore the SPV platform</Button>
               </div>
               <div className={s.assurance}>
@@ -336,7 +336,7 @@ export function SpvSyndicates() {
                   distributions calculating on your own numbers, in one walkthrough.
                 </p>
                 <div className={s.ctaRow}>
-                  <Button component={Link} href="/contact" size="md" className={s.primary} rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
+                  <Button component={Link} href="/contact?inquiryType=spv&from=spv-syndicates" size="md" className={s.primary} rightSection={<IconArrowRight size={18} />}>Book a demo</Button>
                   <Button component={Link} href="/tools/spv-admin-cost-calculator" size="md" variant="default" className={s.ctaGhost}>Estimate your admin cost</Button>
                 </div>
                 <ul className={s.ctaProof}>

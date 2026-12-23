@@ -32,7 +32,7 @@ const CATEGORY_CTA: Record<string, { title: string; body: string; button: string
   },
   launch: {
     title: 'Launching a first fund in Singapore?',
-    body: 'Formation, a licensed host manager, KYC and the LP portal, set up by our team. Nothing upfront to aama.io.',
+    body: 'Investor KYC and the LP portal, set up by our team, for a fee taken from your raise. Formation and a licensed host manager are quoted separately.',
     button: 'Book a launch call',
     inquiry: 'launch_free',
   },

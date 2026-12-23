@@ -41,7 +41,7 @@ export const getServerSideProps: GetServerSideProps = async ({ res }) => {
     ...PLATFORMS.map((p) =>
       tag(`/products/${p.slug}`, p.slug === 'fund-accounting' ? '0.95' : '0.9', 'weekly')
     ),
-    tag('/products/spv-fund-management', '0.8', 'weekly'),
+    tag('/products/spv-fund-management', '0.9', 'weekly'),
     ...SOLUTIONS.map((sol) => tag(sol.href, '0.8', 'weekly')),
     tag('/alternatives', '0.8', 'monthly'),
     ...ALTERNATIVES.map((a) => tag(`/alternatives/${a.slug}`, '0.8', 'monthly')),

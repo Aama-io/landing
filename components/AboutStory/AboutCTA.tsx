@@ -8,7 +8,7 @@ const DEMO = 'https://cal.com/aamaio/30min';
 
 const PATHS = [
   { icon: IconCalendarEvent, title: 'Book a walkthrough', sub: '30 minutes with the team, on your fund type', href: DEMO, external: true },
-  { icon: IconRocket, title: 'Launch your first fund', sub: 'Live in 3 weeks, paid from your raise', href: '/emerging-managers' },
+  { icon: IconRocket, title: 'Launch your first fund', sub: 'Live in weeks, fee from your raise', href: '/emerging-managers' },
   { icon: IconTools, title: 'Try the free tools', sub: 'Waterfalls, IRR, SPV costs and more, no sign-up', href: '/tools' },
 ];
 
