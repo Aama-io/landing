@@ -10,7 +10,7 @@ const TRACKS = [
   {
     title: 'New fund or LP portal',
     time: 'About 2 weeks',
-    body: 'Greenfield funds, LP portal set-ups and emerging manager launches (LP portal live within 48 hours). Configuration, investor invites and first capital-call workflow — not a full historical migration.',
+    body: 'Greenfield funds, LP portal set-ups and emerging manager launches (LP portal live within 48 hours). Configuration, investor invites and first capital-call workflow, not a full historical migration.',
     steps: [
       'Kick-off and fund / vehicle parameters',
       'Chart of accounts or portal configuration',
@@ -64,7 +64,7 @@ const FAQS = [
   },
   {
     q: 'What is in the setup fee?',
-    a: 'Configuration, account setup, basic data migration and compliance workflow integration — fund dashboard, investor portal templates and essential reports. Larger migrations are scoped separately.',
+    a: 'Configuration, account setup, basic data migration and compliance workflow integration, fund dashboard, investor portal templates and essential reports. Larger migrations are scoped separately.',
   },
   {
     q: 'Do you migrate existing funds?',
@@ -99,7 +99,7 @@ export default function ImplementationPage() {
 
             <div className={classes.content}>
               <Text mb="xl">
-                aama.io is three products — Fund Accounting, Fund Administration &amp; LP Portal, and
+                aama.io is three products, Fund Accounting, Fund Administration &amp; LP Portal, and
                 SPV Fund Management. Implementation length depends on which product you start with
                 and whether you are configuring a new vehicle or migrating history.
               </Text>

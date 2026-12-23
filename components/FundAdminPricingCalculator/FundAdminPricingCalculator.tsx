@@ -70,7 +70,7 @@ export function FundAdminPricingCalculator() {
             Estimate Studio, Practice or Firm from the number of client funds you run.
             Figures match the Fund Administrators tab on the{' '}
             <Link href="/pricing">pricing page</Link>. Portal add-on on Studio/Practice is
-            indicative — confirm on a call.
+            indicative, confirm on a call.
           </Text>
         </div>
 
@@ -99,7 +99,7 @@ export function FundAdminPricingCalculator() {
               description={
                 model.tier.portalIncluded
                   ? 'Included on Firm'
-                  : 'Add-on on Studio & Practice — priced on request'
+                  : 'Add-on on Studio & Practice, priced on request'
               }
             />
 

@@ -55,7 +55,7 @@ export default function SubscriptionRedemptionJE() {
       ];
       if (m.feeAmt > 0) lines.push({ account: 'Subscription / entry fee income', credit: m.feeAmt });
       return [{
-        ref: 'JE-1', date: dealDate, heading: 'Subscription — units issued',
+        ref: 'JE-1', date: dealDate, heading: 'Subscription: units issued',
         narrative: `issue of ${m.units.toLocaleString('en-US', { maximumFractionDigits: 4 })} units at the dealing NAV of ${fmtMoney(currency, m.navN)} per unit.`,
         lines,
       }];
@@ -66,7 +66,7 @@ export default function SubscriptionRedemptionJE() {
     ];
     if (m.feeAmt > 0) lines.push({ account: 'Redemption / exit fee income', credit: m.feeAmt });
     return [{
-      ref: 'JE-1', date: dealDate, heading: 'Redemption — units cancelled',
+      ref: 'JE-1', date: dealDate, heading: 'Redemption: units cancelled',
       narrative: `cancellation of ${m.units.toLocaleString('en-US', { maximumFractionDigits: 4 })} units at the dealing NAV of ${fmtMoney(currency, m.navN)} per unit.`,
       lines,
     }];
@@ -78,7 +78,7 @@ export default function SubscriptionRedemptionJE() {
     const win = window.open('', '_blank', 'width=820,height=1040');
     if (!win) { setErrMsg('Please allow pop-ups to download the PDF.'); setStatus('error'); return; }
     win.document.write(
-      `<!doctype html><html><head><meta charset="utf-8"><title>${isSub ? 'Subscription' : 'Redemption'} journal entry — ${fund}</title>` +
+      `<!doctype html><html><head><meta charset="utf-8"><title>${isSub ? 'Subscription' : 'Redemption'} journal entry, ${fund}</title>` +
       `<style>@page{margin:16mm;} body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}</style></head>` +
       `<body>${node.outerHTML}</body></html>`
     );
@@ -102,7 +102,7 @@ export default function SubscriptionRedemptionJE() {
       if (!res.ok) throw new Error();
       setStatus('done');
     } catch {
-      setStatus('error'); setErrMsg('Couldn’t reach the server — you can still download the PDF above.');
+      setStatus('error'); setErrMsg('Couldn’t reach the server, you can still download the PDF above.');
     }
   }
 
@@ -115,7 +115,7 @@ export default function SubscriptionRedemptionJE() {
           <Title className={s.heroTitle}>Subscription &amp; redemption <span className={s.accent}>JE generator</span></Title>
           <Text className={s.heroDesc}>
             Price units at the dealing NAV, apply entry or exit fees, and generate the subscription or redemption journal
-            entry — with the unit count and impact on net assets attributable to unitholders.
+            entry, with the unit count and impact on net assets attributable to unitholders.
           </Text>
         </Container>
       </section>
@@ -171,7 +171,7 @@ export default function SubscriptionRedemptionJE() {
                 <JournalEntryDoc
                   innerRef={docRef}
                   entity={fund} subtitle={`${investor} · ${isSub ? 'Subscription' : 'Redemption'}`}
-                  title={`Journal entry — ${isSub ? 'subscription (units issued)' : 'redemption (units cancelled)'}`}
+                  title={`Journal entry, ${isSub ? 'subscription (units issued)' : 'redemption (units cancelled)'}`}
                   currency={currency} entries={entries}
                   footnote="Open-ended unit pricing at the dealing NAV. Net assets attributable to unitholders is presented as a liability under IAS 32 where units are puttable."
                 />
@@ -214,7 +214,7 @@ export default function SubscriptionRedemptionJE() {
               </div>
 
               <Text className={s.disclaimer}>
-                Illustrative entry for operational convenience only — not accounting or tax advice. Unit pricing, equalisation
+                Illustrative entry for operational convenience only, not accounting or tax advice. Unit pricing, equalisation
                 and the equity-vs-liability presentation of unitholders’ interests depend on your fund’s constitution and
                 accounting policies; have your auditor review before posting. Built by aama.io.
               </Text>

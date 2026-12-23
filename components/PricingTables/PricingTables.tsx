@@ -32,7 +32,7 @@ const spvPlans: Plan[] = [
     setupLabel: 'Annual admin:',
     subtitle: '',
     offer: { tag: 'Founding offer · first-time founders', text: 'Pay when you collect. The SPV fee starts once your first LP payment is recorded, or 60 days after your first investor accepts an invite if no payment has been recorded by then.' },
-    description: 'A single-asset deal SPV — one lead, one round',
+    description: 'A single-asset deal SPV, one lead, one round',
     perks: [
       { feature: 'SPV formation & ACRA registration', included: true },
       { feature: 'Legal docs & subscription agreements', included: true },
@@ -61,7 +61,7 @@ const spvPlans: Plan[] = [
     description: 'Raise from many investors, priced per deal',
     perks: [
       { feature: 'Everything in Single SPV', included: true },
-      { feature: '2% deal fee, capped — no surprises', included: true },
+      { feature: '2% deal fee, capped, no surprises', included: true },
       { feature: 'Unlimited investors per deal', included: true },
       { feature: 'Reusable investor base across deals', included: true },
       { feature: 'Automated capital calls & reminders', included: true },
@@ -106,7 +106,7 @@ const fundAdminPlans: Plan[] = [
     price: { monthly: 'USD 1,500', yearly: 'USD 18,000' },
     setupFee: 'USD 2,000 – 3,000',
     subtitle: '',
-    description: 'Boutique fund admins — up to 5 client funds',
+    description: 'Boutique fund admins, up to 5 client funds',
     perks: [
       { feature: 'Fund accounting engine (double-entry GL)', included: true },
       { feature: 'IFRS 9 / SFRS(I) 9 accounting', included: true },
@@ -128,7 +128,7 @@ const fundAdminPlans: Plan[] = [
     price: { monthly: 'USD 3,500', yearly: 'USD 42,000' },
     setupFee: 'USD 4,000 – 6,000',
     subtitle: '',
-    description: 'Growing admin firms — up to 20 client funds',
+    description: 'Growing admin firms, up to 20 client funds',
     perks: [
       { feature: 'Everything in Studio', included: true },
       { feature: 'Up to 20 client funds', included: true },
@@ -148,7 +148,7 @@ const fundAdminPlans: Plan[] = [
     price: { monthly: 'USD 6,500', yearly: 'USD 78,000' },
     setupFee: 'USD 8,000+',
     subtitle: '',
-    description: 'Established fund admins — unlimited funds',
+    description: 'Established fund admins, unlimited funds',
     perks: [
       { feature: 'Everything in Practice', included: true },
       { feature: 'Unlimited client funds', included: true },

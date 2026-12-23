@@ -7,8 +7,8 @@ import { toolsForPersona } from '@/lib/tools';
 const SITE = 'https://aama.io';
 
 export default function FounderToolsPage() {
-  const title = 'Fund Tools for Founders & GPs — Launch a VCC in Singapore | aama.io';
-  const description = 'Free tools for first-time fund founders and GPs: VCC structure comparison, MAS licensing pathways, setup-cost estimates, waterfalls and carried-interest modelling — everything to structure your fund before first close. No sign-up.';
+  const title = 'Fund Tools for Founders & GPs, Launch a VCC in Singapore | aama.io';
+  const description = 'Free tools for first-time fund founders and GPs: VCC structure comparison, MAS licensing pathways, setup-cost estimates, waterfalls and carried-interest modelling, everything to structure your fund before first close. No sign-up.';
   const url = `${SITE}/tools/founder`;
   const tools = toolsForPersona('founder');
 

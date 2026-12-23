@@ -87,7 +87,7 @@ export function FeeCarryModeler() {
           <span className={s.pill}>Free tool · Fund economics</span>
           <Title className={s.heroTitle}>Management fee & <span className={s.accent}>carry modeler</span></Title>
           <Text className={s.heroDesc}>
-            Model total GP economics over a fund’s life — management fees with a step-down, carried interest over the
+            Model total GP economics over a fund’s life, management fees with a step-down, carried interest over the
             hurdle, and the net-to-LP after the fee and carry drag.
           </Text>
         </Container>
@@ -137,7 +137,7 @@ export function FeeCarryModeler() {
               </div>
 
               <div className={s.chartCard}>
-                <div className={s.chartTitle}>Where the gross proceeds go — {fmtM(m.grossProceeds)}</div>
+                <div className={s.chartTitle}>Where the gross proceeds go, {fmtM(m.grossProceeds)}</div>
                 <div style={{ display: 'flex', height: 30, borderRadius: 8, overflow: 'hidden', margin: '8px 0 14px' }}>
                   {split.map((seg) => (
                     <div key={seg.label} title={`${seg.label}: ${fmtM(seg.val)}`} style={{ width: `${(seg.val / splitTotal) * 100}%`, background: seg.c, minWidth: seg.val > 0 ? 2 : 0 }} />
@@ -160,8 +160,8 @@ export function FeeCarryModeler() {
                 <table className={s.table}>
                   <tbody>
                     <tr><td className={s.tdLabel}>Committed capital</td><td className={s.num}>{fmtM(fundSize)}</td></tr>
-                    <tr><td className={s.tdLabel}>Mgmt fees — investment period ({invPeriod}y @ {mgmtFee}%)</td><td className={s.num}>{fmtM(m.feesInv)}</td></tr>
-                    <tr><td className={s.tdLabel}>Mgmt fees — post-investment ({m.postYears}y @ {stepDown}%)</td><td className={s.num}>{fmtM(m.feesPost)}</td></tr>
+                    <tr><td className={s.tdLabel}>Mgmt fees, investment period ({invPeriod}y @ {mgmtFee}%)</td><td className={s.num}>{fmtM(m.feesInv)}</td></tr>
+                    <tr><td className={s.tdLabel}>Mgmt fees, post-investment ({m.postYears}y @ {stepDown}%)</td><td className={s.num}>{fmtM(m.feesPost)}</td></tr>
                     <tr className={s.subtotalRow}><td>Total management fees</td><td className={s.num}>{fmtM(m.totalFees)}</td></tr>
                     <tr><td className={s.tdLabel}>Capital deployed to investments</td><td className={s.num}>{fmtM(m.deployed)}</td></tr>
                     <tr><td className={s.tdLabel}>Gross proceeds ({grossMoic.toFixed(1)}× on deployed)</td><td className={s.num}>{fmtM(m.grossProceeds)}</td></tr>
@@ -175,7 +175,7 @@ export function FeeCarryModeler() {
               </div>
 
               <Text className={s.disclaimer}>
-                Simplified model — fees on committed capital with a flat step-down, full GP catch-up, single pref accrual over
+                Simplified model, fees on committed capital with a flat step-down, full GP catch-up, single pref accrual over
                 fund life, and full deployment assumed. Real funds vary by fee basis, recycling and timing. Educational only. Built by aama.io.
               </Text>
             </div>

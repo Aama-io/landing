@@ -153,7 +153,7 @@ export async function POST(request: Request) {
       .join('\n');
 
     const dealProps = clean({
-      dealname: `${trimmedName}${company ? ` – ${company}` : ''} — ${inquiryType}`,
+      dealname: `${trimmedName}${company ? ` – ${company}` : ''}, ${inquiryType}`,
       pipeline: process.env.HUBSPOT_DEAL_PIPELINE || 'default',
       dealstage: process.env.HUBSPOT_DEAL_STAGE || 'appointmentscheduled',
       description,

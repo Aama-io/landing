@@ -48,7 +48,7 @@ export const SPV_JURISDICTIONS: Record<SpvJurisdictionKey, SpvJurisdictionData> 
     agentAnnual: [2200, 3800],
     filingAnnual: [500, 1200],
     auditAnnual: [4000, 9000],
-    taxNote: 'Cayman charges no corporate income, capital gains or withholding tax on the SPV — the cost sits entirely in formation and administration fees, not tax.',
+    taxNote: 'Cayman charges no corporate income, capital gains or withholding tax on the SPV, the cost sits entirely in formation and administration fees, not tax.',
   },
   bvi: {
     label: 'BVI (Business Company)',
@@ -76,7 +76,7 @@ export const SPV_JURISDICTIONS: Record<SpvJurisdictionKey, SpvJurisdictionData> 
     agentAnnual: [150, 400],
     filingAnnual: [1800, 4300],
     auditAnnual: [3000, 7000],
-    taxNote: 'A Delaware LLC is a pass-through by default — the entity pays no federal income tax, but non-US owners still trigger annual US information-return filings (e.g. Form 5472).',
+    taxNote: 'A Delaware LLC is a pass-through by default, the entity pays no federal income tax, but non-US owners still trigger annual US information-return filings (e.g. Form 5472).',
   },
 };
 

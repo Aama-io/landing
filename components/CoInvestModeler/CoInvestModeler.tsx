@@ -136,7 +136,7 @@ export function CoInvestModeler() {
                 ))}
               </div>
 
-              <div className={s.sectionLabel}>Net return — fund route vs co-investment</div>
+              <div className={s.sectionLabel}>Net return: fund route vs co-investment</div>
               <div className={s.tableCard}>
                 <table className={s.table}>
                   <thead><tr><th>Per ${amount}M invested</th><th className={s.num}>Via main fund</th><th className={s.num} data-active>Co-investment</th></tr></thead>
@@ -158,12 +158,12 @@ export function CoInvestModeler() {
                 <IconArrowsSplit2 size={18} className={s.noteIcon} />
                 <div>
                   <strong>The co-invest premium:</strong>
-                  <span className={s.noteMuted}> on this deal, going direct saves {fmtM(m.fund.fees - m.co.fees)} in fees and {fmtM(m.fund.carryAmt - m.co.carryAmt)} in carry — worth +{Math.round(m.upliftIrrBps)} bps of net IRR. That fee-light economics is why LPs prize co-invest allocation rights.</span>
+                  <span className={s.noteMuted}> on this deal, going direct saves {fmtM(m.fund.fees - m.co.fees)} in fees and {fmtM(m.fund.carryAmt - m.co.carryAmt)} in carry, worth +{Math.round(m.upliftIrrBps)} bps of net IRR. That fee-light economics is why LPs prize co-invest allocation rights.</span>
                 </div>
               </div>
 
               <Text className={s.disclaimer}>
-                Single-deal model with simple fee accrual over the hold and a full GP catch-up — co-invest terms, timing and
+                Single-deal model with simple fee accrual over the hold and a full GP catch-up, co-invest terms, timing and
                 deal selection differ in practice. Educational only, not advice. Built by aama.io.
               </Text>
             </div>

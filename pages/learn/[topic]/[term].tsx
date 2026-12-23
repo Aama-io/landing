@@ -130,7 +130,7 @@ export default function LearnTermPage({ term, topic, relatedTerms, relatedTools,
 
               <Box id="direct-answer" className={classes.answer}>{term.directAnswer}</Box>
 
-              <Alert variant="light" color="yellow" icon={<IconAlertCircle size={18} />} title="Sourced information — it can change">
+              <Alert variant="light" color="yellow" icon={<IconAlertCircle size={18} />} title="Sourced information, it can change">
                 <Text size="sm" lh={1.6}>
                   This page is compiled from public sources (listed at the bottom) and last reviewed on{' '}
                   {fmtDate(term.lastReviewed)}. Regulations, thresholds, fees and market practice change, so it may not

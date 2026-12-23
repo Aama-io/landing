@@ -18,12 +18,12 @@ export function PricingHero() {
             Institutional-grade at <span className={s.accent}>startup-friendly pricing</span>
           </Title>
           <Text className={s.heroDesc}>
-            Institutional-grade fund administration software at startup-friendly pricing — designed to help Singaporean fund
+            Institutional-grade fund administration software at startup-friendly pricing, designed to help Singaporean fund
             managers scale, stay compliant and delight investors.
           </Text>
           <Group justify="center" gap={28} mt={28}>
-            <span style={item}><IconCircleCheck size={18} style={{ color: 'var(--mantine-color-blue-6)' }} /><span><strong style={{ color: 'var(--text-strong)' }}>SaaS subscription</strong> — monthly or yearly</span></span>
-            <span style={item}><IconCircleCheck size={18} style={{ color: 'var(--mantine-color-blue-6)' }} /><span><strong style={{ color: 'var(--text-strong)' }}>All-inclusive</strong> — support &amp; maintenance</span></span>
+            <span style={item}><IconCircleCheck size={18} style={{ color: 'var(--mantine-color-blue-6)' }} /><span><strong style={{ color: 'var(--text-strong)' }}>SaaS subscription</strong>, monthly or yearly</span></span>
+            <span style={item}><IconCircleCheck size={18} style={{ color: 'var(--mantine-color-blue-6)' }} /><span><strong style={{ color: 'var(--text-strong)' }}>All-inclusive</strong>, support &amp; maintenance</span></span>
           </Group>
         </motion.div>
       </Container>

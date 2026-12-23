@@ -197,13 +197,13 @@ export function ContactForm() {
 
   return (
     <Container size="md" py="xl">
-      {/* Primary path — what "Book a demo" actually promises, front and center */}
+      {/* Primary path, what "Book a demo" actually promises, front and center */}
       <Paper radius="lg" p="xl" withBorder className={classes.schedulerCard} id="schedule">
         <Title order={2} ta="center" className={classes.formTitle}>
           Book a 30-minute demo
         </Title>
         <Text c="dimmed" size="sm" ta="center" mb="lg">
-          Pick a time that works — we'll walk through the platform on your own structure.
+          Pick a time that works, we'll walk through the platform on your own structure.
         </Text>
         <Box className={classes.calBox}>
           <Cal
@@ -215,7 +215,7 @@ export function ContactForm() {
 
       <Divider my="xl" label="OR" labelPosition="center" />
 
-      {/* Secondary path — for anyone not ready to book yet */}
+      {/* Secondary path, for anyone not ready to book yet */}
       <Paper radius="lg" p="xl" withBorder className={classes.form}>
         <Title order={2} ta="center" className={classes.formTitle} style={{ fontSize: 'inherit' }}>
           Send us a message instead

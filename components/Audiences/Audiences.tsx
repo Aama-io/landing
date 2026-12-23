@@ -5,7 +5,7 @@ import { SOLUTIONS } from '@/lib/solutions';
 import { Reveal } from '../ui/Reveal';
 import classes from './Audiences.module.css';
 
-// Homepage-only detail layered onto the shared SOLUTIONS data (lib/solutions.ts) —
+// Homepage-only detail layered onto the shared SOLUTIONS data (lib/solutions.ts),
 // kept local so the Header's nav dropdown, which uses the same array, is untouched.
 const DETAIL: Record<string, { kicker: string; capabilities: string[] }> = {
   'fund-administrators': {

@@ -15,7 +15,7 @@ type LogoProps = {
  * balance lines and a rising teal balance dot) paired with a neutral ink
  * wordmark whose dot echoes the mark's accent.
  *
- * The mark is sized and centered to span both lines as one matched unit —
+ * The mark is sized and centered to span both lines as one matched unit,
  * a badge standing beside the full wordmark+tagline block, not just the
  * wordmark — so it carries the same visual weight it did as a single line.
  */

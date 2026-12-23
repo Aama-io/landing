@@ -14,7 +14,7 @@ const PURPOSES = [
   'Follow-on investment',
   'Management fees',
   'Fund operating expenses',
-  'Mixed — see note below',
+  'Mixed, see note below',
 ];
 
 // ── Document styling (inline so the printed copy is fully self-contained) ──
@@ -105,7 +105,7 @@ export default function DrawdownNotice() {
     const win = window.open('', '_blank', 'width=820,height=1040');
     if (!win) { setErrMsg('Please allow pop-ups to download the PDF.'); setStatus('error'); return; }
     win.document.write(
-      `<!doctype html><html><head><meta charset="utf-8"><title>Capital Call Notice ${callNo} — ${fundName}</title>` +
+      `<!doctype html><html><head><meta charset="utf-8"><title>Capital Call Notice ${callNo}, ${fundName}</title>` +
       `<style>@page{margin:16mm;} body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}</style></head>` +
       `<body>${node.outerHTML}</body></html>`
     );
@@ -133,7 +133,7 @@ export default function DrawdownNotice() {
       setStatus('done');
     } catch {
       setStatus('error');
-      setErrMsg('Couldn’t reach the server — you can still download the PDF above.');
+      setErrMsg('Couldn’t reach the server, you can still download the PDF above.');
     }
   }
 
@@ -148,7 +148,7 @@ export default function DrawdownNotice() {
           </Title>
           <Text className={classes.heroDesc}>
             Produce a clean, professional capital call notice for your LPs in seconds. Fill in the details, preview it
-            live, and download a print-ready PDF — or have a copy emailed to you.
+            live, and download a print-ready PDF, or have a copy emailed to you.
           </Text>
         </Container>
       </section>
@@ -202,11 +202,11 @@ export default function DrawdownNotice() {
                 </Button>
               </div>
               <Text size="xs" c="dimmed" mb="sm">
-                For privacy, notice details (investor and bank information) are never saved to the URL — share the downloaded PDF or have it emailed instead.
+                For privacy, notice details (investor and bank information) are never saved to the URL, share the downloaded PDF or have it emailed instead.
               </Text>
 
               <div className={classes.previewWrap}>
-                {/* Self-contained, inline-styled notice — prints exactly as shown */}
+                {/* Self-contained, inline-styled notice, prints exactly as shown */}
                 <div ref={noticeRef} style={doc.paper}>
                   <h1 style={doc.fundName}>{fundName || 'Fund Name'}</h1>
                   <p style={doc.manager}>Acting by its manager, {manager || 'Manager Name'}</p>
@@ -298,7 +298,7 @@ export default function DrawdownNotice() {
               </div>
 
               <Text className={classes.disclaimer}>
-                Template for operational convenience only — not legal advice. Capital call terms, notice periods and default
+                Template for operational convenience only, not legal advice. Capital call terms, notice periods and default
                 provisions are governed by your fund’s constitutive documents; have counsel review before issuing. Built by aama.io.
               </Text>
             </div>

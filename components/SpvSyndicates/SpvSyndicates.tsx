@@ -22,19 +22,19 @@ const audiences = [
 ];
 
 const steps = [
-  { n: '01', icon: IconRocket, title: 'Spin up the vehicle', desc: 'Templated SPV or syndicate setup with subscription documents, share classes and an automated cap table — live in days.' },
+  { n: '01', icon: IconRocket, title: 'Spin up the vehicle', desc: 'Templated SPV or syndicate setup with subscription documents, share classes and an automated cap table, live in days.' },
   { n: '02', icon: IconUserCheck, title: 'Onboard members', desc: 'Invite members and collect commitments with built-in KYC/AML, accreditation checks and e-signatures.' },
   { n: '03', icon: IconReportMoney, title: 'Run the deal', desc: 'Track capital, automate lead carry and deal fees, and model deal-by-deal distribution waterfalls to the cent.' },
-  { n: '04', icon: IconReportAnalytics, title: 'Account & report', desc: 'NAV, a full general ledger and IFRS-ready statements — plus member capital accounts, statements and tax packs.' },
+  { n: '04', icon: IconReportAnalytics, title: 'Account & report', desc: 'NAV, a full general ledger and IFRS-ready statements, plus member capital accounts, statements and tax packs.' },
 ];
 
 const pillars = [
-  { icon: IconLayoutDashboard, title: 'Vehicle formation & cap table', desc: 'Stand up an SPV or syndicate — single- or multi-asset — and manage ownership from day one.', items: ['Launch in days, not weeks', 'Automated cap table & ownership ledger', 'Multiple share classes & side letters'] },
+  { icon: IconLayoutDashboard, title: 'Vehicle formation & cap table', desc: 'Stand up an SPV or syndicate, single- or multi-asset, and manage ownership from day one.', items: ['Launch in days, not weeks', 'Automated cap table & ownership ledger', 'Multiple share classes & side letters'] },
   { icon: IconShieldCheck, title: 'Member KYC & onboarding', desc: 'Bring members in with compliance built into every step.', items: ['KYC/AML with e-signatures', 'Accreditation & eligibility checks', 'Commitment & funding tracking'] },
   { icon: IconFileText, title: 'Documents & data room', desc: 'Every agreement, notice and statement in one secure place.', items: ['Subscription & side-letter docs', 'Deal-level document vault', 'Secure member messaging'] },
   { icon: IconWallet, title: 'Capital & payments', desc: 'Move money in and out without the spreadsheet chase.', items: ['Capital collection & tracking', 'Distributions & payout instructions', 'Reconciliation with bank accounts'] },
   { icon: IconUsersGroup, title: 'Investor portal', desc: 'A white-labeled portal that gives members a real-time view.', items: ['Real-time positions & statements', 'Deal updates & notices', 'Tax and year-end packs'] },
-  { icon: IconReportMoney, title: 'Economics & accounting', desc: 'The differentiator — a real fund-accounting engine, not a spreadsheet.', items: ['Lead carry & deal-fee automation', 'NAV, general ledger & IFRS statements', 'Deal-by-deal distribution waterfalls'] },
+  { icon: IconReportMoney, title: 'Economics & accounting', desc: 'The differentiator, a real fund-accounting engine, not a spreadsheet.', items: ['Lead carry & deal-fee automation', 'NAV, general ledger & IFRS statements', 'Deal-by-deal distribution waterfalls'] },
 ];
 
 const accountingTools = [
@@ -53,16 +53,16 @@ const useCases = [
 const furtherReading = [
   { href: '/blog/singapore-spv-formation-and-administration', icon: IconFileText, label: 'Singapore SPV Formation and Administration', desc: 'Pte Ltd vs VCC, resident director, ACRA annual return and company tax' },
   { href: '/blog/delaware-spv-formation-and-administration', icon: IconFileText, label: 'Delaware SPV Formation and Administration', desc: 'LLC vs LP, annual tax, K-1s and non-US investor withholding' },
-  { href: '/blog/true-syndicates-vs-invite-links', icon: IconUsersGroup, label: 'True Syndicates vs Invite Links', desc: 'Roster, roles, allocations — not just catalog visibility' },
+  { href: '/blog/true-syndicates-vs-invite-links', icon: IconUsersGroup, label: 'True Syndicates vs Invite Links', desc: 'Roster, roles, allocations: not just catalog visibility' },
   { href: '/blog/continuation-vehicles-spv-admin', icon: IconArrowsExchange, label: 'Continuation Vehicles for Emerging Managers', desc: 'Linked CVs, roll/sell elections, same SPV admin stack' },
   { href: '/blog/spv-administration-problems', icon: IconFileText, label: '7 SPV Administration Problems Every Manager Hits', desc: 'Late K-1s, unverifiable holdings, fee confusion and more' },
   { href: '/blog/how-to-fix-spv-administration', icon: IconReportAnalytics, label: 'How to Fix SPV Administration', desc: 'A practical playbook, one problem at a time' },
 ];
 
 const definitions = [
-  { href: '/learn/singapore-fund-structures/singapore-spv', label: 'Singapore SPV', desc: 'A private company for one deal — not a VCC, and not a Delaware LLC' },
+  { href: '/learn/singapore-fund-structures/singapore-spv', label: 'Singapore SPV', desc: 'A private company for one deal: not a VCC, and not a Delaware LLC' },
   { href: '/learn/fund-operations/delaware-spv', label: 'Delaware SPV', desc: 'An LLC or LP, partnership tax, and a K-1 for every investor' },
-  { href: '/learn/fund-operations/syndicate', label: 'Syndicate', desc: 'A lead, a roster and allocations — not an invite link' },
+  { href: '/learn/fund-operations/syndicate', label: 'Syndicate', desc: 'A lead, a roster and allocations: not an invite link' },
   { href: '/learn/fund-operations/capital-call', label: 'Capital call', desc: 'How drawdown notices and funding deadlines work' },
   { href: '/learn/fund-operations/continuation-vehicle', label: 'Continuation vehicle', desc: 'Roll vs sell elections on a new vehicle' },
   { href: '/learn/fund-operations/side-letter', label: 'Side letter', desc: 'Member-specific terms and what they do to the fee and waterfall' },
@@ -74,10 +74,10 @@ const readingTools = [
 ];
 
 export const faqs = [
-  { q: 'Is an SPV always a single-asset fund?', a: 'Most are — one deal, a lead and a group of members — but aama.io also supports multi-asset SPVs, where a vehicle holds several positions. Either way, you get the same accounting engine, investor portal and compliance, scaled to the vehicle you actually run.' },
+  { q: 'Is an SPV always a single-asset fund?', a: 'Most are, one deal, a lead and a group of members, but aama.io also supports multi-asset SPVs, where a vehicle holds several positions. Either way, you get the same accounting engine, investor portal and compliance, scaled to the vehicle you actually run.' },
   { q: 'How quickly can I launch an SPV or syndicate?', a: 'Most vehicles can be stood up in a few days, whether they hold one asset or several. Templated setup, subscription documents and e-signature onboarding let you open a vehicle, invite members and start collecting commitments without building anything from scratch.' },
   { q: 'Can the platform handle lead carry and deal fees?', a: 'Yes. Configure carried interest, management or one-off deal fees and a hurdle per vehicle. The system calculates the lead’s carry and member distributions on a deal-by-deal basis and produces statements automatically.' },
-  { q: 'Do members get their own portal?', a: 'Every member gets a white-labeled portal with real-time positions, capital account statements, documents and deal updates — the same investor experience your fund LPs receive.' },
+  { q: 'Do members get their own portal?', a: 'Every member gets a white-labeled portal with real-time positions, capital account statements, documents and deal updates, the same investor experience your fund LPs receive.' },
   { q: 'Can I run many SPVs at once?', a: 'Yes. The platform is multi-entity by design, so serial dealmakers can manage dozens of SPVs and syndicates from one dashboard with consolidated cap tables, accounting and reporting across every vehicle.' },
 ];
 
@@ -139,7 +139,7 @@ export function SpvSyndicates() {
           <SectionHeading
             eyebrow="Who it's for"
             title="Built for the people running deals"
-            description="Syndicate leads, emerging managers and co-investors use aama.io to run deal vehicles — single- or multi-asset — with the rigour of a fund and a fraction of the overhead."
+            description="Syndicate leads, emerging managers and co-investors use aama.io to run deal vehicles, single- or multi-asset, with the rigour of a fund and a fraction of the overhead."
           />
           <div className={s.audGrid}>
             {audiences.map((a, i) => (
@@ -158,7 +158,7 @@ export function SpvSyndicates() {
       {/* How it works */}
       <section className={s.section}>
         <Container size="xl">
-          <SectionHeading eyebrow="How it works" title="From a handshake to a closed deal" description="Four steps from opening a vehicle to accounting for it — most leads get from setup to first commitment in days." />
+          <SectionHeading eyebrow="How it works" title="From a handshake to a closed deal" description="Four steps from opening a vehicle to accounting for it, most leads get from setup to first commitment in days." />
           <div className={s.steps}>
             {steps.map((st, i) => (
               <Reveal key={st.n} delay={(i % 4) * 0.06}>
@@ -179,7 +179,7 @@ export function SpvSyndicates() {
       {/* Capability pillars */}
       <section className={`${s.section} ${s.sectionMuted}`}>
         <Container size="xl">
-          <SectionHeading eyebrow="Everything in one place" title="The full SPV stack — plus the accounting" description="Formation, compliance, documents, payments and an investor portal — and, unlike a pure SPV administrator, a real fund-accounting engine underneath." />
+          <SectionHeading eyebrow="Everything in one place" title="The full SPV stack, plus the accounting" description="Formation, compliance, documents, payments and an investor portal, and, unlike a pure SPV administrator, a real fund-accounting engine underneath." />
           <div className={s.pillarGrid}>
             {pillars.map((p, i) => (
               <Reveal key={p.title} delay={(i % 3) * 0.07}>
@@ -207,8 +207,8 @@ export function SpvSyndicates() {
               <span className={s.acctEyebrow}>Why aama.io</span>
               <h2 className={s.acctTitle}>A real fund-accounting engine, not a spreadsheet</h2>
               <p className={s.acctDesc}>
-                Most SPV platforms stop at formation and admin. aama.io runs the books too — the same multi-instrument
-                accounting that powers multi-asset funds, scaled to your vehicle — single-deal or multi-asset. NAV, a general ledger,
+                Most SPV platforms stop at formation and admin. aama.io runs the books too, the same multi-instrument
+                accounting that powers multi-asset funds, scaled to your vehicle, single-deal or multi-asset. NAV, a general ledger,
                 IFRS-ready statements and automated fee, carry and waterfall logic.
               </p>
               <Link href="/tools" className={s.acctLink}>Try our free fund-accounting tools <IconArrowRight size={16} /></Link>

@@ -8,7 +8,7 @@ export default function TermsOfUse() {
     <>
       <SEO
         title="Terms of Use | aama.io"
-        description="aama.io's Terms of Use — the platform is developed by Uxqode Pte Ltd to enable compliant fund managers to launch and manage funds while meeting regulatory requirements."
+        description="aama.io's Terms of Use, the platform is developed by Uxqode Pte Ltd to enable compliant fund managers to launch and manage funds while meeting regulatory requirements."
         keywords="software terms, fund administration software, Singapore laws, aama terms, Uxqode, user agreement"
       />
       <PageShell>

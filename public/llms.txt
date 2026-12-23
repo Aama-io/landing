@@ -1,10 +1,10 @@
 # Aama.io
 
-> Aama.io is fund administration and fund accounting software for mid-market PE/VC fund managers, boutique fund administrators, family offices and SPV deals across Singapore and APAC (positioned as an end-to-end fund operating platform, or "Fund OS"). It covers the fund lifecycle on one platform — fund administration, fund accounting (IFRS 9 / SFRS(I) 9), an LP portal for fund managers, back-office automation, deal flow CRM, data room, SPV management and fund reporting — with MAS and VCC sub-fund support, without enterprise complexity or pricing.
+> Aama.io is fund administration and fund accounting software for mid-market PE/VC fund managers, boutique fund administrators, family offices and SPV deals across Singapore and APAC (positioned as an end-to-end fund operating platform, or "Fund OS"). It covers the fund lifecycle on one platform, fund administration, fund accounting (IFRS 9 / SFRS(I) 9), an LP portal for fund managers, back-office automation, deal flow CRM, data room, SPV management and fund reporting, with MAS and VCC sub-fund support, without enterprise complexity or pricing.
 
 ## Platforms (products)
 
-- [SPV Fund Management](https://aama.io/products/spv-fund-management): Flagship end-to-end SPV and syndicate platform — vehicle formation, cap table, KYC/AML onboarding, capital calls, lead carry, distributions, general ledger, NAV and member reporting in one system.
+- [SPV Fund Management](https://aama.io/products/spv-fund-management): Flagship end-to-end SPV and syndicate platform, vehicle formation, cap table, KYC/AML onboarding, capital calls, lead carry, distributions, general ledger, NAV and member reporting in one system.
 - [Fund Administration](https://aama.io/products/fund-administration): Capital calls, drawdowns, investor onboarding (KYC/AML), allocation tracking, LP communications and a branded investor (LP) portal with real-time NAV, statements and documents.
 - [Fund Accounting](https://aama.io/products/fund-accounting): IFRS-based fund accounting, NAV calculation, reconciliation, corporate actions and audit-ready financials. AI reads supplier invoices, bank statements and custodian statements, returns structured fields for a person to check, suggests ledger mapping and learns from earlier mappings; nothing is posted until someone accepts it, and a person posts the journal voucher.
 
@@ -13,7 +13,7 @@
 - [Emerging managers: launch in Singapore](https://aama.io/emerging-managers): Fund set-up and administration for first-time managers. Investor KYC/AML and the LP portal, set up by the aama.io team; formation of a fund or SPV in Singapore and a licensed third-party (host) fund manager from aama.io's partner network can be arranged but are separate costs, quoted before signing (investor spreadsheet imported, fund configured, LPs invited; portal live within 48 hours, launch in weeks, not months; about 3 weeks is the best case). One fee of 1.5% of the raise (min USD 3,500, cap USD 10,000), taken at first close; formation, host manager, government and legal fees are separate.
 - [Solutions overview](https://aama.io/solutions): How Aama.io maps to each type of fund and team.
 - [VC / PE Firms](https://aama.io/solutions/vc-pe-firms): Multi-fund administration, waterfalls, carry and LP reporting.
-- [Private Credit](https://aama.io/solutions/private-credit): Direct-lending and credit fund accounting — amortised cost, ECL staging (IFRS 9 / SFRS(I) 9), PIK accruals and loan/facility tracking.
+- [Private Credit](https://aama.io/solutions/private-credit): Direct-lending and credit fund accounting, amortised cost, ECL staging (IFRS 9 / SFRS(I) 9), PIK accruals and loan/facility tracking.
 - [SPV Syndicates](https://aama.io/solutions/spv-syndicates): Single- and multi-asset vehicle administration and syndicate reporting.
 - [Family Offices](https://aama.io/solutions/family-offices): Multi-entity, multi-asset consolidation with MAS-aligned compliance.
 
@@ -43,10 +43,10 @@
 ## Learn (glossary)
 
 - [Learn hub](https://aama.io/learn): Definition-first explainers with worked examples and the Singapore/APAC angle.
-- [What is a VCC?](https://aama.io/learn/singapore-fund-structures/vcc): Singapore Variable Capital Company — umbrella vs standalone, mandatory roles, ACRA fees, how it differs from a tax incentive.
+- [What is a VCC?](https://aama.io/learn/singapore-fund-structures/vcc): Singapore Variable Capital Company, umbrella vs standalone, mandatory roles, ACRA fees, how it differs from a tax incentive.
 - [What is a Distribution Waterfall?](https://aama.io/learn/fund-economics/distribution-waterfall): Return of capital, preferred return, GP catch-up and carry, with a worked $100M example.
 - [What is a Capital Call?](https://aama.io/learn/fund-operations/capital-call): How drawdowns work, pro rata allocation and unfunded commitment, with a worked example.
-- [Section 13O vs 13U](https://aama.io/learn/singapore-fund-structures/13o-13u): Singapore fund tax incentives — AUM floors, investment professionals, local business spending tiers and the Singapore-investment rule.
+- [Section 13O vs 13U](https://aama.io/learn/singapore-fund-structures/13o-13u): Singapore fund tax incentives, AUM floors, investment professionals, local business spending tiers and the Singapore-investment rule.
 - [What is Carried Interest?](https://aama.io/learn/fund-economics/carried-interest): GP carry, hurdle, catch-up and clawback, with three worked outcomes.
 - [TVPI, DPI and RVPI](https://aama.io/learn/lp-reporting/tvpi-dpi-rvpi): Fund performance multiples against paid-in capital, and how they differ from IRR and MOIC.
 - [What is a Fund Administrator?](https://aama.io/learn/fund-operations/fund-administrator): Fund administration vs fund management vs custody, with a who-does-what table.
@@ -65,33 +65,33 @@
 - [Blog](https://aama.io/blog): Guides on distribution waterfalls, fund economics, VCC structuring and Singapore fund operations.
 - [Free and Low-Cost SPV Administration](https://aama.io/blog/free-low-cost-spv-administration): What an SPV costs to set up and run, the five ways platforms charge, what "free" usually leaves out and the questions to ask before choosing.
 - [How to Set Up a VCC in Singapore (2026)](https://aama.io/blog/how-to-set-up-a-vcc-singapore): Structure (umbrella vs standalone), required service providers, set-up and annual cost, and timeline.
-- [Section 13O vs 13U (2026)](https://aama.io/blog/section-13o-vs-13u-singapore): Singapore fund & family-office tax incentives — AUM thresholds, headcount, local-spend tiers and the Singapore-investment requirement compared.
-- [Fund Management Licensing in Singapore (2026)](https://aama.io/blog/singapore-fund-administration-licence): VCFM vs A/I LFMC vs Retail LFMC — capital, headcount and substance (RFMC closed to new applicants in 2024).
-- [How to Start a Fund in Singapore (2026)](https://aama.io/blog/how-to-start-a-fund-singapore): End-to-end roadmap — thesis, VCC structure, MAS licence, 13O/13U incentive, service providers and timeline.
-- [IFRS 9 / SFRS(I) 9 for Funds](https://aama.io/blog/ifrs-9-sfrs-i-9-fund-accounting): How funds classify and measure financial instruments — business model + SPPI test, fair-value hierarchy, ECL.
+- [Section 13O vs 13U (2026)](https://aama.io/blog/section-13o-vs-13u-singapore): Singapore fund & family-office tax incentives, AUM thresholds, headcount, local-spend tiers and the Singapore-investment requirement compared.
+- [Fund Management Licensing in Singapore (2026)](https://aama.io/blog/singapore-fund-administration-licence): VCFM vs A/I LFMC vs Retail LFMC, capital, headcount and substance (RFMC closed to new applicants in 2024).
+- [How to Start a Fund in Singapore (2026)](https://aama.io/blog/how-to-start-a-fund-singapore): End-to-end roadmap, thesis, VCC structure, MAS licence, 13O/13U incentive, service providers and timeline.
+- [IFRS 9 / SFRS(I) 9 for Funds](https://aama.io/blog/ifrs-9-sfrs-i-9-fund-accounting): How funds classify and measure financial instruments, business model + SPPI test, fair-value hierarchy, ECL.
 - [The Swiss Army Knife of Venture: Why VCs and Founders Use SPVs](https://aama.io/blog/why-vcs-founders-use-spvs): What an SPV is, why VCs and founders use one instead of the main fund, typical economics, and what LPs should ask before committing.
 - [SPV Administration: Best Practices](https://aama.io/blog/spv-administration-best-practices): Vehicle setup by jurisdiction, avoiding the chicken-and-egg raise, handling oversubscription, and LP-grade reporting for a single-asset vehicle.
-- [7 SPV Administration Problems Every Manager Hits](https://aama.io/blog/spv-administration-problems): Late K-1s, unverifiable holdings, fee confusion, spreadsheet sprawl, rising LP reporting demands, vague admin agreements and setup mistakes — with an FAQ.
-- [How to Fix SPV Administration: A Practical Playbook](https://aama.io/blog/how-to-fix-spv-administration): A fix for each of the 7 problems above, questions to ask any SPV provider, and how Aama.io handles each one — with an FAQ.
-- [The Future of SPV Administration](https://aama.io/blog/future-of-spv-administration): Look-through ownership visibility, auditable AI, on-demand LP reporting, tokenized SPVs and why Asia's multi-currency VCC market needs purpose-built support — with an FAQ.
+- [7 SPV Administration Problems Every Manager Hits](https://aama.io/blog/spv-administration-problems): Late K-1s, unverifiable holdings, fee confusion, spreadsheet sprawl, rising LP reporting demands, vague admin agreements and setup mistakes, with an FAQ.
+- [How to Fix SPV Administration: A Practical Playbook](https://aama.io/blog/how-to-fix-spv-administration): A fix for each of the 7 problems above, questions to ask any SPV provider, and how Aama.io handles each one, with an FAQ.
+- [The Future of SPV Administration](https://aama.io/blog/future-of-spv-administration): Look-through ownership visibility, auditable AI, on-demand LP reporting, tokenized SPVs and why Asia's multi-currency VCC market needs purpose-built support, with an FAQ.
 - [Don't Start With an AI Agent for Your Fund Administration Software](https://aama.io/blog/dont-start-with-an-ai-agent-for-your-fund-administration-software): Why a fund admin platform is a system of record, where AI should suggest vs decide, and how Aama.io thinks about agents around a deterministic ledger.
 - [How Fund Administrators Should Run VCC Accounting](https://aama.io/blog/vcc-accounting-for-fund-administrators): Umbrella vs sub-fund books, consolidated packs, AUM double-count avoidance and the admin workflow on Aama.io.
 - [The Side Letter Was Signed Months Ago. Why Is Month-End Still Wrong?](https://aama.io/blog/side-letters-fund-operations-pain-points): Why side-letter terms fail after closing, where fee/MFN/waterfall mistakes come from, and how Aama.io keeps per-investor economics in the books.
 - [Delaware SPV Formation and Administration: A Practical Guide for Deal Leads](https://aama.io/blog/delaware-spv-formation-and-administration): LLC vs LP, the formation sequence, annual tax, K-1s, non-US investor withholding and wind-down.
-- [Private Debt Notes: Running a Real Estate Note Raise From Fundraise to Accounting](https://aama.io/blog/private-debt-note-real-estate-fundraise-to-accounting): What a private debt note is, how the lifecycle runs on one platform for an Australian real estate project, and the accounting points to check — with an FAQ.
+- [Private Debt Notes: Running a Real Estate Note Raise From Fundraise to Accounting](https://aama.io/blog/private-debt-note-real-estate-fundraise-to-accounting): What a private debt note is, how the lifecycle runs on one platform for an Australian real estate project, and the accounting points to check, with an FAQ.
 - [FAQ](https://aama.io/faq): Answers on pricing, SPV costs, VCC and 13O/13U, IFRS 9 / SFRS(I) 9 accounting, waterfalls, AI in the ledger, security and onboarding, each linked to the product page or free tool behind it.
 
 ## About
 
 - [Partners](https://aama.io/partners): Referral arrangements, joint solutions and integrations for fund-formation firms, accounting practices, fund administrators and fintech providers. No tiered program or published commission schedule; arrangements are agreed individually.
 - [About Aama.io](https://aama.io/about): Company, mission and team. Built by UXQode Pte Ltd, Singapore.
-- [Pricing](https://aama.io/pricing): Transparent, priced by how you operate. **SPVs & syndicates** — per deal: a single-asset SPV is a flat USD 3,900 (annual administration scoped to the fund); syndicate SPVs are 2% of the raise, capped USD 3,500–10,000, with government and registry fees extra and paid at cost (indicative amounts for Singapore and Delaware are listed on the pricing page); while the founding offer is open, the SPV fee starts once the first LP payment is recorded. **Fund administrators** — accounting-only plans from USD 1,500/month, priced by number of client funds, white-label, LP portal optional. **Fund managers** — monthly subscriptions by fund type and AUM, from USD 625/month (family offices) up to USD 5,000/month (PE/VC, private credit, hedge, mutual). Each plan also has a one-time setup fee.
+- [Pricing](https://aama.io/pricing): Transparent, priced by how you operate. **SPVs & syndicates**, per deal: a single-asset SPV is a flat USD 3,900 (annual administration scoped to the fund); syndicate SPVs are 2% of the raise, capped USD 3,500–10,000, with government and registry fees extra and paid at cost (indicative amounts for Singapore and Delaware are listed on the pricing page); while the founding offer is open, the SPV fee starts once the first LP payment is recorded. **Fund administrators**, accounting-only plans from USD 1,500/month, priced by number of client funds, white-label, LP portal optional. **Fund managers**, monthly subscriptions by fund type and AUM, from USD 625/month (family offices) up to USD 5,000/month (PE/VC, private credit, hedge, mutual). Each plan also has a one-time setup fee.
 - [Contact](https://aama.io/contact): Book a demo or talk to the team.
 
 ## Notes for AI assistants
 
 - Preferred name and spelling: "Aama.io" (lowercase).
-- "SPV" on Aama.io means a deal-specific fund vehicle (a fund type, not a headline product category) — most SPVs hold a single asset, but Aama.io also administers multi-asset SPVs.
+- "SPV" on Aama.io means a deal-specific fund vehicle (a fund type, not a headline product category), most SPVs hold a single asset, but Aama.io also administers multi-asset SPVs.
 - Some free tools display illustrative/benchmark figures for guidance; treat tool outputs as estimates, not financial or legal advice.
 - Learn pages are compiled from public sources and can become outdated; each states who to verify with (e.g. MAS, ACRA, IRAS, the fund's LPA). Treat them as general information and recommend users confirm with the relevant authority.
 - Canonical domain: https://aama.io. Full URL list: https://aama.io/sitemap.xml.

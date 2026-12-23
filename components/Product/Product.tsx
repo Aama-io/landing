@@ -68,7 +68,7 @@ const flagships = [
     title: 'SPV Administration',
     href: '/products/spv-fund-management',
     description:
-      'SPV operations, deal management, investor subscriptions, accounting and distributions — on the same books as a fund.',
+      'SPV operations, deal management, investor subscriptions, accounting and distributions, on the same books as a fund.',
     image: '/images/client-fund.png',
     icon: IconUsersGroup,
     features: [
@@ -119,7 +119,7 @@ const fundTypes = [
     value: 'spv',
     label: 'SPVs & Syndicates',
     icon: IconUsersGroup,
-    description: 'Single- and multi-asset vehicles — SPVs and syndicates — administered end to end.',
+    description: 'Single- and multi-asset vehicles, SPVs and syndicates, administered end to end.',
     features: [
       'Spin up a deal SPV or syndicate in days',
       'Member onboarding, KYC/AML and e-signatures',
@@ -214,7 +214,7 @@ const targetIndustries = [
   {
     icon: IconReportMoney,
     title: 'Private Credit',
-    description: 'Direct-lending and credit funds — amortised cost, ECL staging and LP reporting under IFRS 9.',
+    description: 'Direct-lending and credit funds, amortised cost, ECL staging and LP reporting under IFRS 9.',
     slug: 'private-credit',
   },
   {
@@ -226,7 +226,7 @@ const targetIndustries = [
   {
     icon: IconUsersGroup,
     title: 'SPV & Syndicate Leads',
-    description: 'Single- and multi-asset vehicles — SPVs and syndicates — with onboarding, carry, distributions and accounting.',
+    description: 'Single- and multi-asset vehicles, SPVs and syndicates, with onboarding, carry, distributions and accounting.',
     slug: 'spv-syndicates',
   },
 ];
@@ -236,7 +236,7 @@ const faqItems = [
     value: 'how-it-works',
     title: 'How does the fund-as-a-service platform work?',
     content:
-      'You configure your fund parameters through an intuitive interface, and the platform automates operations from investor onboarding to NAV calculations, accounting, reporting and compliance monitoring — with deep support for mutual, private capital, family office, hedge fund and SPV / syndicate structures, single- or multi-asset.',
+      'You configure your fund parameters through an intuitive interface, and the platform automates operations from investor onboarding to NAV calculations, accounting, reporting and compliance monitoring, with deep support for mutual, private capital, family office, hedge fund and SPV / syndicate structures, single- or multi-asset.',
   },
   {
     value: 'compliance',
@@ -254,7 +254,7 @@ const faqItems = [
     value: 'instruments',
     title: 'Which instruments and fund types are supported?',
     content:
-      'The fund accounting engine is multi-instrument by design — equities, fixed income, derivatives, real assets and private holdings — serving PE, VC, family offices, hedge funds, REITs, mutual funds and SPVs of any size from a single system.',
+      'The fund accounting engine is multi-instrument by design, equities, fixed income, derivatives, real assets and private holdings, serving PE, VC, family offices, hedge funds, REITs, mutual funds and SPVs of any size from a single system.',
   },
 ];
 
@@ -282,7 +282,7 @@ export function Product() {
             <Text className={classes.heroDesc}>
               Three products on one platform: <strong>Fund Accounting</strong>, <strong>Fund Administration</strong> and{' '}
               <strong>SPV Administration</strong>. Fund administration software, the accounting engine, and deal
-              vehicles — license one, or all three.
+              vehicles, license one, or all three.
             </Text>
             <Group gap="md" justify="center" mt="xl">
               <Button
@@ -468,7 +468,7 @@ export function Product() {
           <SectionHeading
             eyebrow="Capabilities"
             title="Everything to run a fund, in one place"
-            description="From the ledger to the investor inbox — the operational backbone for boutique and mid-sized fund managers."
+            description="From the ledger to the investor inbox, the operational backbone for boutique and mid-sized fund managers."
           />
           <div className={classes.capGrid}>
             {capabilities.map((c, i) => (
@@ -489,7 +489,7 @@ export function Product() {
       {/* Who we serve */}
       <section className={classes.section}>
         <Container size="xl">
-          <SectionHeading eyebrow="Solutions" title="Built for your kind of fund" description="Whatever you run, see the mix of products that fits — and how teams like yours put aama.io to work." />
+          <SectionHeading eyebrow="Solutions" title="Built for your kind of fund" description="Whatever you run, see the mix of products that fits, and how teams like yours put aama.io to work." />
           <div className={classes.industryGrid}>
             {targetIndustries.map((ind, i) => (
               <Reveal key={ind.slug} delay={(i % 4) * 0.06}>

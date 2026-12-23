@@ -206,7 +206,7 @@ export function SpvFundManagement() {
 
   return (
     <>
-      {/* 1 · Hero — split, with the stacked module card */}
+      {/* 1 · Hero, split, with the stacked module card */}
       <section className={s.hero}>
         <div className={s.heroGlow} />
         <Container size="xl" className={s.heroInner}>
@@ -264,7 +264,7 @@ export function SpvFundManagement() {
 
       <LaunchBanner />
 
-      {/* 2 · Why one box — interactive toggle */}
+      {/* 2 · Why one box, interactive toggle */}
       <section className={`${s.section} ${s.sectionMuted}`}>
         <Container size="lg">
           <div className={s.whySplit}>
@@ -314,7 +314,7 @@ export function SpvFundManagement() {
         </Container>
       </section>
 
-      {/* 3 · Lifecycle — vertical tabs */}
+      {/* 3 · Lifecycle, vertical tabs */}
       <section className={s.section}>
         <Container size="xl">
           <SectionHeading
@@ -364,7 +364,7 @@ export function SpvFundManagement() {
         </Container>
       </section>
 
-      {/* 4 · Inside the box — diagram */}
+      {/* 4 · Inside the box, diagram */}
       <section className={`${s.section} ${s.sectionMuted}`}>
         <Container size="xl">
           <SectionHeading
@@ -407,7 +407,7 @@ export function SpvFundManagement() {
       {/* 5 · Book a demo */}
       <ToolDemoCal />
 
-      {/* 6 · FAQ — sticky intro beside the accordion */}
+      {/* 6 · FAQ, sticky intro beside the accordion */}
       <section className={s.section}>
         <Container size="lg">
           <div className={s.faqSplit}>
@@ -431,7 +431,7 @@ export function SpvFundManagement() {
         </Container>
       </section>
 
-      {/* 7 · Go deeper — pill tabs over link cards */}
+      {/* 7 · Go deeper, pill tabs over link cards */}
       <section className={`${s.section} ${s.sectionMuted}`}>
         <Container size="xl">
           <SectionHeading

@@ -329,7 +329,7 @@ export default function WaterfallCalculator() {
       </div>
 
       <div className={classes.card}>
-        <div className={classes.cardLabel}>Proceeds split — {fmt(result.proceeds)}</div>
+        <div className={classes.cardLabel}>Proceeds split: {fmt(result.proceeds)}</div>
         <div className={classes.splitTrack}>
           <div style={{ width: `${barW(result.lpReceived)}%`, background: COL.lp }} />
           <div style={{ width: `${barW(result.gpReceived)}%`, background: COL.gp }} />
@@ -404,7 +404,7 @@ export default function WaterfallCalculator() {
   const scBarData = scenarios.map((s) => { const r = scenarioCalc(s); return { name: s.name, LP: +(r.lpReceived / 1e6).toFixed(2), GP: +(r.gpReceived / 1e6).toFixed(2) }; });
   const scenariosTab = (
     <>
-      <div className={classes.sectionLabel}>Bear / Base / Bull — side by side</div>
+      <div className={classes.sectionLabel}>Bear / Base / Bull: side by side</div>
       <div className={classes.card} style={{ padding: 0, overflow: 'hidden' }}>
         <table className={classes.table}>
           <thead><tr><th style={{ textAlign: 'left' }} />{scenarios.map((s) => <th key={s.name} style={{ color: s.color }}>{s.name}</th>)}</tr></thead>
@@ -455,7 +455,7 @@ export default function WaterfallCalculator() {
   // ── IRR tab ──
   const irrTab = (
     <>
-      <div className={classes.sectionLabel}>IRR vs. MOIC — gross / LP net / GP</div>
+      <div className={classes.sectionLabel}>IRR vs. MOIC: gross / LP net / GP</div>
       <div className={classes.card}>
         <div className={classes.cardLabel}>{years.toFixed(1)}yr hold · {terms.preferredReturn}% hurdle · {terms.promote}% promote · {terms.catchupRate}% catch-up</div>
         <ResponsiveContainer width="100%" height={300}>
@@ -490,7 +490,7 @@ export default function WaterfallCalculator() {
       </div>
 
       <div className={classes.card} style={{ marginTop: 16 }}>
-        <div className={classes.cardLabel}>IRR sensitivity — vary hold period</div>
+        <div className={classes.cardLabel}>IRR sensitivity: vary hold period</div>
         <ResponsiveContainer width="100%" height={200}>
           <LineChart data={[2, 3, 4, 5, 6, 7, 8, 9, 10].map((yr) => {
             const r = aggWaterfall({ totalInvested: totalInvested * 1e6, gpCommitPct, proceeds: proceeds * 1e6, preferredReturn: terms.preferredReturn, promote: terms.promote, catchupRate: terms.catchupRate, years: yr, compounding: terms.compounding });
@@ -513,7 +513,7 @@ export default function WaterfallCalculator() {
   const hasClawback = clawback > 0;
   const clawbackTab = (
     <>
-      <div className={classes.sectionLabel}>GP clawback analysis — whole-fund reconciliation</div>
+      <div className={classes.sectionLabel}>GP clawback analysis: whole-fund reconciliation</div>
       <div className={classes.card} style={{ borderColor: hasClawback ? '#f6c9c0' : '#bfe6cd' }}>
         <div className={classes.clawHead}>
           <span className={classes.clawIcon} data-on={hasClawback ? 'warn' : 'ok'}>{hasClawback ? <IconAlertTriangle size={20} /> : <IconCircleCheck size={20} />}</span>
@@ -570,8 +570,8 @@ export default function WaterfallCalculator() {
           <span className={classes.pill}>Free tool · PE / VC / Credit</span>
           <Title className={classes.heroTitle}>Waterfall <span className={classes.accent}>distribution calculator</span></Title>
           <Text className={classes.heroDesc}>
-            Model a European-style LP/GP waterfall across multiple investor groups — return of capital, a date-accrued
-            preferred return, GP catch-up and carry split — with per-group payouts, IRR curves, scenarios and a
+            Model a European-style LP/GP waterfall across multiple investor groups, return of capital, a date-accrued
+            preferred return, GP catch-up and carry split, with per-group payouts, IRR curves, scenarios and a
             whole-fund clawback check.
           </Text>
         </Container>
@@ -588,7 +588,7 @@ export default function WaterfallCalculator() {
               <div className={classes.panel}>{panels[tab]}</div>
             </div>
           </div>
-          <Text className={classes.disclaimer}>Illustrative model for educational purposes — not investment advice. Built by aama.io · Singapore VCC &amp; MAS-aligned fund platform.</Text>
+          <Text className={classes.disclaimer}>Illustrative model for educational purposes, not investment advice. Built by aama.io · Singapore VCC &amp; MAS-aligned fund platform.</Text>
         </Container>
       </section>
     </>

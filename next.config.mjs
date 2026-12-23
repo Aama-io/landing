@@ -47,6 +47,13 @@ export default withBundleAnalyzer({
         destination: '/solutions',
         permanent: false,
       })),
+      // Blockchain / tokenization posts were retired (not a product we offer); send readers
+      // and any inbound links to the closest live pages.
+      { source: '/blog/understanding-blockchain-fund-administration', destination: '/products/fund-administration', permanent: true },
+      { source: '/blog/role-of-smart-contracts-in-fund-administration', destination: '/products/fund-administration', permanent: true },
+      { source: '/blog/regulatory-considerations-blockchain-funds', destination: '/blog/singapore-fund-administration-licence', permanent: true },
+      { source: '/blog/tokenization-real-world-assets', destination: '/blog', permanent: true },
+      { source: '/blog/esg-investing-blockchain-era', destination: '/blog', permanent: true },
       // Search Console showed a real impression on this exact malformed slug —
       // reads like an AI assistant mangling the post title ("...Why VCs and
       // Founders Use SPVs") into a duplicated "vcs...spvs" URL when citing it.

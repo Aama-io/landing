@@ -13,9 +13,9 @@ const DIMENSIONS: { label: string; v: Record<SpvJurisdictionKey, string> }[] = [
   {
     label: 'Formation speed',
     v: {
-      singapore: '3–7 days — ACRA approval is often same-day',
+      singapore: '3–7 days, ACRA approval is often same-day',
       cayman: '3–5 days via a registered agent',
-      bvi: '2–4 days — usually the fastest to incorporate',
+      bvi: '2–4 days, usually the fastest to incorporate',
       delaware: 'Same day to 2 days via a formation agent',
     },
   },
@@ -23,8 +23,8 @@ const DIMENSIONS: { label: string; v: Record<SpvJurisdictionKey, string> }[] = [
     label: 'Typical setup cost',
     v: {
       singapore: 'Lowest of the four for a simple, single-asset SPV',
-      cayman: 'Mid-to-high — government and agent fees add up',
-      bvi: 'Mid — cheaper than Cayman for a similar structure',
+      cayman: 'Mid-to-high, government and agent fees add up',
+      bvi: 'Mid, cheaper than Cayman for a similar structure',
       delaware: 'Lowest state fees, offset by US tax return costs',
     },
   },
@@ -34,7 +34,7 @@ const DIMENSIONS: { label: string; v: Record<SpvJurisdictionKey, string> }[] = [
       singapore: '17% corporate tax, often minimal on a pure holding SPV',
       cayman: 'Zero corporate, capital gains or withholding tax',
       bvi: 'Zero corporate, capital gains or withholding tax',
-      delaware: 'Pass-through — no entity tax, but annual US information returns for foreign owners',
+      delaware: 'Pass-through, no entity tax, but annual US information returns for foreign owners',
     },
   },
   {
@@ -50,8 +50,8 @@ const DIMENSIONS: { label: string; v: Record<SpvJurisdictionKey, string> }[] = [
     label: 'Ease of opening a bank account',
     v: {
       singapore: 'Straightforward with an established local bank presence',
-      cayman: 'Slower — offshore KYC is heavier',
-      bvi: 'Slower — similar offshore KYC burden to Cayman',
+      cayman: 'Slower, offshore KYC is heavier',
+      bvi: 'Slower, similar offshore KYC burden to Cayman',
       delaware: 'Fast via fintech providers if directors/members are US-based',
     },
   },
@@ -115,7 +115,7 @@ export function SpvJurisdictionComparator() {
 
     if (usInvestors) {
       scores.delaware += 3.5; scores.singapore -= 0.5; scores.cayman -= 0.5;
-      pros.push({ dir: 'delaware', text: 'Your investor base is mostly US taxable individuals — Delaware\'s pass-through LLC and familiar K-1 reporting fit best.' });
+      pros.push({ dir: 'delaware', text: 'Your investor base is mostly US taxable individuals, Delaware\'s pass-through LLC and familiar K-1 reporting fit best.' });
     } else {
       scores.delaware -= 1;
       pros.push({ dir: 'cayman', text: 'Without a US taxable investor base, Cayman avoids US entity-level exposure and K-1 complexity entirely.' });
@@ -123,7 +123,7 @@ export function SpvJurisdictionComparator() {
 
     if (institutionalLPs) {
       scores.cayman += 3; scores.bvi += 1; scores.delaware -= 0.5;
-      pros.push({ dir: 'cayman', text: 'Institutional and tax-exempt LPs are most comfortable investing through a Cayman exempted company — the market-standard SPV wrapper for that base.' });
+      pros.push({ dir: 'cayman', text: 'Institutional and tax-exempt LPs are most comfortable investing through a Cayman exempted company, the market-standard SPV wrapper for that base.' });
     }
 
     if (asiaBanking) {
@@ -172,7 +172,7 @@ export function SpvJurisdictionComparator() {
             SPV jurisdiction <span className={classes.accent}>comparator</span>
           </Title>
           <Text className={classes.heroDesc}>
-            Singapore, Cayman, BVI or Delaware — answer a few questions about your investors and priorities, and see
+            Singapore, Cayman, BVI or Delaware, answer a few questions about your investors and priorities, and see
             which jurisdiction fits your single-deal SPV, with a full side-by-side comparison.
           </Text>
         </Container>
@@ -266,7 +266,7 @@ export function SpvJurisdictionComparator() {
           </div>
 
           <Text className={classes.disclaimer}>
-            Educational guidance, not legal or tax advice — confirm structuring with your fund counsel before forming
+            Educational guidance, not legal or tax advice, confirm structuring with your fund counsel before forming
             an SPV in any jurisdiction. Built by aama.io.
           </Text>
         </Container>

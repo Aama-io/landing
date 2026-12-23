@@ -82,8 +82,8 @@ export default function WaterfallAmEu() {
 
   const kpis = [
     { icon: IconScale, label: 'Fund MOIC', val: `${m.fundMoic.toFixed(2)}×`, sub: `${fmtMs(m.totalProceeds)} on ${fmtMs(m.totalCap)}` },
-    { icon: IconTrendingUp, label: 'GP carry — American', val: fmtM(m.amGP), sub: 'deal-by-deal' },
-    { icon: IconUsers, label: 'GP carry — European', val: fmtM(m.euGP), sub: 'whole-fund' },
+    { icon: IconTrendingUp, label: 'GP carry: American', val: fmtM(m.amGP), sub: 'deal-by-deal' },
+    { icon: IconUsers, label: 'GP carry: European', val: fmtM(m.euGP), sub: 'whole-fund' },
     { icon: IconCoinOff, label: 'Clawback exposure', val: fmtM(m.clawback), sub: 'American − European' },
   ];
 
@@ -95,7 +95,7 @@ export default function WaterfallAmEu() {
           <span className={s.pill}>Free tool · PE/VC waterfalls</span>
           <Title className={s.heroTitle}>American vs European <span className={s.accent}>waterfall comparator</span></Title>
           <Text className={s.heroDesc}>
-            Same deals, same terms — two carry structures. See how much more a GP earns deal-by-deal (American) versus
+            Same deals, same terms, two carry structures. See how much more a GP earns deal-by-deal (American) versus
             whole-fund (European), and exactly how much clawback exposure that creates for LPs.
           </Text>
         </Container>
@@ -141,7 +141,7 @@ export default function WaterfallAmEu() {
               </div>
 
               <div className={s.chartCard}>
-                <div className={s.chartTitle}>GP carry & LP proceeds — American vs European</div>
+                <div className={s.chartTitle}>GP carry & LP proceeds, American vs European</div>
                 <ResponsiveContainer width="100%" height={280}>
                   <BarChart data={chartData} barCategoryGap="28%">
                     <CartesianGrid stroke={COL.grid} vertical={false} />
@@ -199,12 +199,12 @@ export default function WaterfallAmEu() {
                 <IconScale size={18} className={s.noteIcon} />
                 <div>
                   <strong>Why they differ:</strong>
-                  <span className={s.noteMuted}> American (deal-by-deal) pays the GP carry on every winning deal as it exits, so losing deals never reduce carry already taken — the GP earns {fmtM(m.clawback)} more here. European (whole-fund) nets all deals first, so LPs keep that amount. A clawback provision is what bridges the gap at fund end.</span>
+                  <span className={s.noteMuted}> American (deal-by-deal) pays the GP carry on every winning deal as it exits, so losing deals never reduce carry already taken, the GP earns {fmtM(m.clawback)} more here. European (whole-fund) nets all deals first, so LPs keep that amount. A clawback provision is what bridges the gap at fund end.</span>
                 </div>
               </div>
 
               <Text className={s.disclaimer}>
-                Simplified model with a full GP catch-up and a single hold period applied across deals — real waterfalls vary by
+                Simplified model with a full GP catch-up and a single hold period applied across deals, real waterfalls vary by
                 cashflow timing, tiered hurdles and catch-up terms. Educational only, not advice. Built by aama.io.
               </Text>
             </div>

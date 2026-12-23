@@ -40,13 +40,13 @@ const comparisonData: { category: string; features: Feature[] }[] = [
         feature: 'SPV & syndicate administration',
         tooltip: 'Per-deal SPV formation, investor onboarding and administration',
         aama: { value: 'Native, per-deal setup', status: 'yes' },
-        traditional: { value: 'Rarely built in — usually needs a separate SPV administrator', status: 'no' },
+        traditional: { value: 'Rarely built in, usually needs a separate SPV administrator', status: 'no' },
       },
       {
         feature: 'VCC sub-fund support (Singapore)',
         tooltip: 'Native support for Singapore Variable Capital Company sub-fund structures',
         aama: { value: 'Native support', status: 'yes' },
-        traditional: { value: 'Varies by provider — often needs custom configuration', status: 'limited' },
+        traditional: { value: 'Varies by provider, often needs custom configuration', status: 'limited' },
       },
       {
         feature: 'IFRS 9 / SFRS(I) 9 accounting',
@@ -81,7 +81,7 @@ const comparisonData: { category: string; features: Feature[] }[] = [
       },
       {
         feature: 'Pricing model',
-        aama: { value: 'Published — see plans above', status: 'yes' },
+        aama: { value: 'Published, see plans above', status: 'yes' },
         traditional: { value: 'Custom-quoted, rarely published', status: 'limited' },
       },
       {
@@ -136,7 +136,7 @@ export function PricingSection() {
             </Title>
           </Group>
           <Text ta="center" c="dimmed" maw={720} mx="auto">
-            A general comparison against the category of enterprise fund administration platforms —
+            A general comparison against the category of enterprise fund administration platforms,
             not any specific vendor. Providers vary widely; confirm current features and pricing
             directly with anyone else you&apos;re evaluating. aama.io&apos;s own pricing is fully published above.
           </Text>
@@ -196,7 +196,7 @@ export function PricingSection() {
 
           <Group mt="md" justify="center" p="md">
             <Text size="sm" ta="center" c="dimmed" maw={640}>
-              &ldquo;Traditional enterprise platforms&rdquo; describes a category, not a specific product —
+              &ldquo;Traditional enterprise platforms&rdquo; describes a category, not a specific product,
               individual vendors differ, and some may match aama.io on some rows above.
             </Text>
           </Group>

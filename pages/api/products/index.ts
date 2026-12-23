@@ -52,7 +52,7 @@ export const products: ProductData[] = [
     title: 'Mutual Fund Administration Software',
     shortTitle: 'Mutual Fund Managers',
     description: 'Complete fund administration and administration solution for Singapore-regulated mutual funds with MAS-compliant operations.',
-    heroDescription: 'Run your mutual fund operations on one comprehensive software platform. Built specifically for Singapore fund managers, our solution automates daily NAV calculations, supports MAS-aligned reporting workflows, and automates investor reporting — all from a single, integrated platform.',
+    heroDescription: 'Run your mutual fund operations on one comprehensive software platform. Built specifically for Singapore fund managers, our solution automates daily NAV calculations, supports MAS-aligned reporting workflows, and automates investor reporting, all from a single, integrated platform.',
     icon: 'IconBuildingBank',
     image: '/fund-types/mutual-fund.jpg',
     category: 'Fund Administration',
@@ -97,7 +97,7 @@ export const products: ProductData[] = [
     benefits: [
       {
         title: 'Reduce Operational Costs',
-        description: 'Reduce manual work through automation of repetitive processes and elimination of redundant systems — savings vary by fund size and starting process.',
+        description: 'Reduce manual work through automation of repetitive processes and elimination of redundant systems, savings vary by fund size and starting process.',
         icon: 'IconCurrencyDollar'
       },
       {
@@ -655,8 +655,8 @@ export const products: ProductData[] = [
     slug: 'spv-syndicates',
     title: 'SPV & Syndicate Administration Software',
     shortTitle: 'SPVs & Syndicates',
-    description: 'End-to-end administration for single-deal SPVs and investor syndicates — member onboarding, cap table, lead carry, distributions and reporting in one place.',
-    heroDescription: 'Run single-deal vehicles and syndicates the same way you run a fund — without the overhead. Spin up an SPV in days, onboard members with built-in KYC/AML, automate lead carry and deal fees, and keep every investor updated through a white-labeled portal.',
+    description: 'End-to-end administration for single-deal SPVs and investor syndicates, member onboarding, cap table, lead carry, distributions and reporting in one place.',
+    heroDescription: 'Run single-deal vehicles and syndicates the same way you run a fund, without the overhead. Spin up an SPV in days, onboard members with built-in KYC/AML, automate lead carry and deal fees, and keep every investor updated through a white-labeled portal.',
     icon: 'IconUsers',
     image: '/fund-types/vc.jpg',
     category: 'Private Capital',
@@ -701,7 +701,7 @@ export const products: ProductData[] = [
     benefits: [
       {
         title: 'Launch Deals Faster',
-        description: 'Spin up a new SPV or syndicate in days, not weeks — with templated setup, documents and onboarding flows.',
+        description: 'Spin up a new SPV or syndicate in days, not weeks, with templated setup, documents and onboarding flows.',
         icon: 'IconActivity'
       },
       {
@@ -748,7 +748,7 @@ export const products: ProductData[] = [
       },
       {
         title: 'Multi-Asset SPVs',
-        description: 'Hold several positions in one vehicle — a lighter-weight fund structure for a lead who wants breadth without standing up a full fund.',
+        description: 'Hold several positions in one vehicle, a lighter-weight fund structure for a lead who wants breadth without standing up a full fund.',
         metrics: [
           { label: 'Positions', value: 'No fixed limit' },
           { label: 'Accounting Engine', value: 'Same as full funds' }
@@ -762,7 +762,7 @@ export const products: ProductData[] = [
       },
       {
         title: 'Lead Carry & Deal Fees',
-        description: 'Configure carry, administration or deal fees and hurdles per vehicle — calculated and distributed automatically.'
+        description: 'Configure carry, administration or deal fees and hurdles per vehicle, calculated and distributed automatically.'
       },
       {
         title: 'Deal-by-Deal Waterfalls',
@@ -792,7 +792,7 @@ export const products: ProductData[] = [
       },
       {
         question: 'Do syndicate members get their own portal?',
-        answer: 'Every member gets access to a white-labeled portal with real-time positions, capital account statements, documents and deal updates — the same investor experience your fund LPs receive.'
+        answer: 'Every member gets access to a white-labeled portal with real-time positions, capital account statements, documents and deal updates, the same investor experience your fund LPs receive.'
       },
       {
         question: 'How do you handle KYC/AML for syndicate members?',
@@ -804,7 +804,7 @@ export const products: ProductData[] = [
       },
       {
         question: 'Is an SPV always a single-deal fund?',
-        answer: 'Most are — one deal, one lead, one group of members — but the platform also supports multi-asset SPVs, where a vehicle holds several positions. Either way, you get the same fund accounting engine, investor portal, distribution waterfalls and reporting, scaled to the vehicle you actually run.'
+        answer: 'Most are, one deal, one lead, one group of members, but the platform also supports multi-asset SPVs, where a vehicle holds several positions. Either way, you get the same fund accounting engine, investor portal, distribution waterfalls and reporting, scaled to the vehicle you actually run.'
       }
     ],
     relatedProducts: ['vc-pe-firms', 'mutual-fund-managers', 'financial-institutions']
@@ -815,7 +815,7 @@ export const products: ProductData[] = [
     title: 'Family Office Software',
     shortTitle: 'Family Offices',
     description: 'Consolidated multi-entity, multi-asset administration & accounting for family offices, with Singapore Section 13O/13U compliance tracking built in.',
-    heroDescription: 'Bring every entity, asset class and account into one system. aama.io gives family offices consolidated administration, fund accounting and bespoke reporting — across direct investments, funds, real assets and cash — plus the Section 13O/13U compliance tracking Singapore family offices need to keep their tax exemption.',
+    heroDescription: 'Bring every entity, asset class and account into one system. aama.io gives family offices consolidated administration, fund accounting and bespoke reporting, across direct investments, funds, real assets and cash, plus the Section 13O/13U compliance tracking Singapore family offices need to keep their tax exemption.',
     icon: 'IconBriefcase',
     image: '/images/family-office-blog.png',
     category: 'Private Wealth',
@@ -865,7 +865,7 @@ export const products: ProductData[] = [
           'UBO register with a 2-business-day ACRA change-notification countdown',
           'VCC umbrella and sub-fund accounting with no cross-sub-fund posting',
           'One-click annual scheme-renewal compliance pack (CDR, LBS, AUM test history)',
-          'Configurable MAS thresholds — not hardcoded, since scheme rules are revised periodically'
+          'Configurable MAS thresholds, not hardcoded, since scheme rules are revised periodically'
         ]
       }
     ],
@@ -899,7 +899,7 @@ export const products: ProductData[] = [
     useCases: [
       {
         title: 'Single family offices',
-        description: 'Run the family balance sheet end to end — administration, accounting and reporting in one system.',
+        description: 'Run the family balance sheet end to end, administration, accounting and reporting in one system.',
         metrics: [
           { label: 'Entities', value: 'Unlimited' },
           { label: 'Asset classes', value: 'All' }
@@ -945,7 +945,7 @@ export const products: ProductData[] = [
     faq: [
       {
         question: 'What does the family office solution cover?',
-        answer: 'Consolidated multi-entity administration, fund accounting, capital tracking and bespoke reporting across direct investments, funds, real assets and cash — for single and multi-family offices.'
+        answer: 'Consolidated multi-entity administration, fund accounting, capital tracking and bespoke reporting across direct investments, funds, real assets and cash, for single and multi-family offices.'
       },
       {
         question: 'Can it consolidate multiple entities and currencies?',
@@ -953,7 +953,7 @@ export const products: ProductData[] = [
       },
       {
         question: 'Does it handle direct investments as well as funds?',
-        answer: 'Yes — direct deals, co-investments, fund commitments, real assets and cash are all tracked side by side with full look-through.'
+        answer: 'Yes. Direct deals, co-investments, fund commitments, real assets and cash are all tracked side by side with full look-through.'
       },
       {
         question: 'Is the family data kept private?',
@@ -961,7 +961,7 @@ export const products: ProductData[] = [
       },
       {
         question: 'Can multi-family offices use it?',
-        answer: 'Yes — segregated data per family, white-labeled principal portals and consolidated reporting make it well suited to multi-family offices.'
+        answer: 'Yes. Segregated data per family, white-labeled principal portals and consolidated reporting make it well suited to multi-family offices.'
       },
       {
         question: 'Does the platform track the Section 13O/13U Capital Deployment Requirement (CDR)?',
@@ -969,15 +969,15 @@ export const products: ProductData[] = [
       },
       {
         question: 'How does Local Business Spending (LBS) tracking work?',
-        answer: 'Qualifying expense categories — IP/staff salaries and CPF, office rental, legal/accounting/audit/fund-admin fees, local infrastructure and technology, SGX exchange fees — sit alongside standard P&L categorization on the chart of accounts, with a running annual total against the applicable 13O or 13U threshold.'
+        answer: 'Qualifying expense categories, IP/staff salaries and CPF, office rental, legal/accounting/audit/fund-admin fees, local infrastructure and technology, SGX exchange fees, sit alongside standard P&L categorization on the chart of accounts, with a running annual total against the applicable 13O or 13U threshold.'
       },
       {
         question: 'How do you handle the 2-business-day UBO/ACRA reporting SLA?',
-        answer: 'Any edit to the UBO register starts a 2-business-day countdown with escalating reminders, visible on a compliance task dashboard, and an ACRA filing log that records what was filed, when and by whom — evidencing the SLA was met.'
+        answer: 'Any edit to the UBO register starts a 2-business-day countdown with escalating reminders, visible on a compliance task dashboard, and an ACRA filing log that records what was filed, when and by whom, evidencing the SLA was met.'
       },
       {
         question: 'How does VCC sub-fund accounting stay segregated?',
-        answer: 'Each sub-fund gets its own ledger, trial balance and financial statements, with validation that blocks any transaction or journal entry from referencing more than one sub-fund — plus an umbrella-level roll-up view clearly labeled as non-legal-consolidation.'
+        answer: 'Each sub-fund gets its own ledger, trial balance and financial statements, with validation that blocks any transaction or journal entry from referencing more than one sub-fund, plus an umbrella-level roll-up view clearly labeled as non-legal-consolidation.'
       },
       {
         question: 'Can I generate a renewal pack for the MAS scheme audit?',
@@ -991,8 +991,8 @@ export const products: ProductData[] = [
     slug: 'private-credit',
     title: 'Private Credit Fund Administration Software',
     shortTitle: 'Private Credit',
-    description: 'Fund administration & accounting for private credit and direct-lending funds — amortised cost, ECL staging (IFRS 9), PIK accruals and LP reporting.',
-    heroDescription: 'Credit funds break tools built for equity. aama.io runs the accounting direct lending actually requires — effective-interest amortisation, expected-credit-loss staging, PIK and cash interest, revolver drawdowns and fee income — alongside capital calls, distributions and investor reporting, for mid-market credit managers across Singapore and APAC.',
+    description: 'Fund administration & accounting for private credit and direct-lending funds, amortised cost, ECL staging (IFRS 9), PIK accruals and LP reporting.',
+    heroDescription: 'Credit funds break tools built for equity. aama.io runs the accounting direct lending actually requires, effective-interest amortisation, expected-credit-loss staging, PIK and cash interest, revolver drawdowns and fee income, alongside capital calls, distributions and investor reporting, for mid-market credit managers across Singapore and APAC.',
     icon: 'IconReportMoney',
     image: '/fund-types/reit.jpg',
     category: 'Private Credit',
@@ -1037,7 +1037,7 @@ export const products: ProductData[] = [
     benefits: [
       {
         title: 'Accounting that fits credit',
-        description: 'Effective-interest, ECL and PIK handled natively under IFRS 9 / SFRS(I) 9 — not forced through an equity-fund ledger.',
+        description: 'Effective-interest, ECL and PIK handled natively under IFRS 9 / SFRS(I) 9, not forced through an equity-fund ledger.',
         icon: 'IconReportMoney'
       },
       {
@@ -1047,7 +1047,7 @@ export const products: ProductData[] = [
       },
       {
         title: 'One platform, end to end',
-        description: 'Loan administration, accounting and the LP portal share one data model — no reconciliation between systems.',
+        description: 'Loan administration, accounting and the LP portal share one data model, no reconciliation between systems.',
         icon: 'IconActivity'
       },
       {
@@ -1251,7 +1251,7 @@ export const products: ProductData[] = [
       },
       {
         title: 'Administrator pricing',
-        description: 'Studio, Practice and Firm plans priced by client-fund count — see the admin pricing calculator.',
+        description: 'Studio, Practice and Firm plans priced by client-fund count, see the admin pricing calculator.',
       },
     ],
     faq: [

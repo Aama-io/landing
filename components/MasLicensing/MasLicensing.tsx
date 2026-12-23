@@ -9,7 +9,7 @@ import s from '@/components/ui/tool.module.css';
 type Regime = 'efo' | 'rfmc' | 'ailfmc' | 'retail';
 
 const REGIMES: Record<Regime, { name: string; tag: string; capital: string; aumCap: string; investorCap: string; retail: string; appFee: string; annual: string; setup: string }> = {
-  efo: { name: 'Single Family Office (EFO)', tag: 'Licensing-exempt', capital: 'No min. regulatory capital', aumCap: 'None — own family assets only', investorCap: 'Related parties only', retail: 'No', appFee: 'None (exemption)', annual: 'None', setup: '1–3 months' },
+  efo: { name: 'Single Family Office (EFO)', tag: 'Licensing-exempt', capital: 'No min. regulatory capital', aumCap: 'None, own family assets only', investorCap: 'Related parties only', retail: 'No', appFee: 'None (exemption)', annual: 'None', setup: '1–3 months' },
   rfmc: { name: 'RFMC', tag: 'Being phased out', capital: 'S$250k base capital', aumCap: 'S$250M', investorCap: 'Up to 30 qualified investors', retail: 'No', appFee: '~S$1,000', annual: '~S$4,000', setup: '4–6 months' },
   ailfmc: { name: 'A/I LFMC (CMS licence)', tag: 'Standard route', capital: 'S$250k base capital', aumCap: 'No cap', investorCap: 'Accredited & institutional', retail: 'No', appFee: '~S$1,000', annual: '~S$4,000', setup: '4–8 months' },
   retail: { name: 'Retail LFMC (CMS licence)', tag: 'Retail-permitted', capital: 'S$500k–1M base capital', aumCap: 'No cap', investorCap: 'Incl. retail investors', retail: 'Yes', appFee: '~S$1,000', annual: '~S$4,000', setup: '6–12 months' },
@@ -36,7 +36,7 @@ export function MasLicensing() {
   const { rec, reasons, rfmcWouldFit } = useMemo(() => {
     const reasons: string[] = [];
     if (clients === 'family') {
-      reasons.push('You manage only your own family’s assets — no external client money, so a fund management licence isn’t required.');
+      reasons.push('You manage only your own family’s assets, no external client money, so a fund management licence isn’t required.');
       reasons.push('You can still apply for the 13O / 13U tax incentive as a Single Family Office.');
       return { rec: 'efo' as Regime, reasons, rfmcWouldFit: false };
     }
@@ -48,9 +48,9 @@ export function MasLicensing() {
     const rfmcWouldFit = aum <= 250 && qInvestors <= 30;
     reasons.push('You serve external accredited / institutional investors, so a CMS licence applies.');
     if (rfmcWouldFit) {
-      reasons.push(`Your AUM (S$${aum}M) and investor count (${qInvestors}) historically fit the RFMC regime — but MAS is phasing RFMC out, so new managers should apply as an A/I LFMC.`);
+      reasons.push(`Your AUM (S$${aum}M) and investor count (${qInvestors}) historically fit the RFMC regime, but MAS is phasing RFMC out, so new managers should apply as an A/I LFMC.`);
     } else {
-      reasons.push(`Above the RFMC limits (S$250M AUM / 30 investors), the A/I LFMC licence is the fit — it has no AUM or investor cap.`);
+      reasons.push(`Above the RFMC limits (S$250M AUM / 30 investors), the A/I LFMC licence is the fit, it has no AUM or investor cap.`);
     }
     return { rec: 'ailfmc' as Regime, reasons, rfmcWouldFit };
   }, [clients, investors, aum, qInvestors]);
@@ -63,8 +63,8 @@ export function MasLicensing() {
           <span className={s.pill}>Free tool · Singapore MAS</span>
           <Title className={s.heroTitle}>MAS fund management <span className={s.accent}>licence estimator</span></Title>
           <Text className={s.heroDesc}>
-            Find which Singapore fund management regime fits — Single Family Office exemption, RFMC, or a CMS licence
-            (A/I or Retail LFMC) — based on who you manage money for and your AUM, with indicative capital and fees.
+            Find which Singapore fund management regime fits, Single Family Office exemption, RFMC, or a CMS licence
+            (A/I or Retail LFMC), based on who you manage money for and your AUM, with indicative capital and fees.
           </Text>
         </Container>
       </section>
@@ -114,7 +114,7 @@ export function MasLicensing() {
 
               {rfmcWouldFit && (
                 <div className={s.warn} style={{ marginTop: 16 }}>
-                  <IconAlertTriangle size={15} /> RFMC matches your size, but MAS has announced the RFMC regime is being withdrawn — confirm the current transition timeline before relying on it.
+                  <IconAlertTriangle size={15} /> RFMC matches your size, but MAS has announced the RFMC regime is being withdrawn, confirm the current transition timeline before relying on it.
                 </div>
               )}
 
@@ -143,13 +143,13 @@ export function MasLicensing() {
               <div className={s.noteCard}>
                 <IconInfoCircle size={18} className={s.noteIcon} />
                 <div>
-                  <strong>Indicative figures — verify before relying on them.</strong>
-                  <span className={s.noteMuted}> Capital requirements, MAS application/annual fees, and the RFMC regime status change over time. This is a directional guide, not legal or regulatory advice — confirm the current rules with MAS or your compliance adviser. EFO/RFMC/A/I LFMC selection also depends on factors (e.g. fund structure, related-party tests) not captured here.</span>
+                  <strong>Indicative figures, verify before relying on them.</strong>
+                  <span className={s.noteMuted}> Capital requirements, MAS application/annual fees, and the RFMC regime status change over time. This is a directional guide, not legal or regulatory advice, confirm the current rules with MAS or your compliance adviser. EFO/RFMC/A/I LFMC selection also depends on factors (e.g. fund structure, related-party tests) not captured here.</span>
                 </div>
               </div>
 
               <Text className={s.disclaimer}>
-                Educational tool for Singapore fund managers — not legal, regulatory or tax advice. Built by aama.io.
+                Educational tool for Singapore fund managers, not legal, regulatory or tax advice. Built by aama.io.
               </Text>
             </div>
           </div>

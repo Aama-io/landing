@@ -44,7 +44,7 @@ export function SpvCostEstimator() {
 
     const setupRows: { k: string; r: Range }[] = [
       { k: `${jur.label} incorporation & registered agent`, r: jur.incorpFee },
-      { k: 'Legal drafting — subscription & constitutional docs', r: scaleRange(jur.legalBase, cx) },
+      { k: 'Legal drafting, subscription & constitutional docs', r: scaleRange(jur.legalBase, cx) },
       { k: newBank ? 'Bank account opening support (new relationship)' : 'Bank account opening support (existing relationship)', r: bankRow },
     ];
 
@@ -216,7 +216,7 @@ export function SpvCostEstimator() {
               </div>
 
               <Text className={classes.disclaimer}>
-                Indicative market ranges for planning only — not a quote, and not legal, tax or financial advice. Actual fees
+                Indicative market ranges for planning only, not a quote, and not legal, tax or financial advice. Actual fees
                 vary by service provider, deal complexity and negotiation. Validate every figure with your counsel and
                 registered agent. Built by aama.io.
               </Text>

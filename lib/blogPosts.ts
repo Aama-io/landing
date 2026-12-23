@@ -23,48 +23,27 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     id: '1',
-    title: 'IFRS-Compliant Fund Administration: The Cornerstone of Modern Financial Operations',
+    title: 'IFRS-Compliant Fund Administration: What Your Ledger Has to Get Right',
     slug: 'ifrs-compliant-fund-administration',
-    excerpt: 'Discover how our IFRS-based accounting software provides the foundation for accurate, transparent, and regulatory-compliant fund administration.',
+    excerpt: 'A fund\'s accounts are only as good as the ledger behind them. Here is what IFRS-based fund accounting needs from your administration software, and where manual processes usually slip.',
     content: `
-      <p>In today's complex financial landscape, compliance with International Financial Reporting Standards (IFRS) isn't just a regulatory requirement—it's a competitive advantage. At AAMA, we've built our fund administration software with IFRS compliance as a core principle, ensuring your financial operations meet global standards while delivering exceptional efficiency.</p>
-      
-      <h3>The Power of IFRS-Based Accounting</h3>
-      
-      <p>Our software integrates IFRS principles throughout every function, delivering significant benefits:</p>
-      
+      <p>Fund accounts have to follow IFRS, or SFRS(I) in Singapore, and auditors will ask how every number was reached. If the ledger cannot show that, the work moves back into spreadsheets at year-end.</p>
+
+      <h3>What the ledger has to handle</h3>
       <ul>
-        <li><strong>Regulatory Compliance:</strong> Stay aligned with international reporting standards and satisfy regulatory requirements with confidence.</li>
-        <li><strong>Transparent Reporting:</strong> Provide stakeholders with clear, standardized financial information that builds trust and facilitates informed decision-making.</li>
-        <li><strong>Global Consistency:</strong> Maintain uniform financial practices across different jurisdictions, simplifying cross-border operations and investments.</li>
-        <li><strong>Accurate Valuation:</strong> Implement consistent asset valuation methodologies that reflect true economic value, enhancing investor confidence.</li>
+        <li><strong>Classification and measurement:</strong> each holding needs a business model and an SPPI assessment, which decides whether it sits at amortised cost or fair value. See our guide to <a href="/learn/fund-accounting/ifrs-9-sfrs-i-9">IFRS 9 / SFRS(I) 9 for funds</a>.</li>
+        <li><strong>Fair value:</strong> valuations need a level in the fair value hierarchy and a record of the inputs used.</li>
+        <li><strong>Corporate actions:</strong> splits, dividends and rights issues change positions and cost. They should post once, from one record, not be retyped.</li>
+        <li><strong>Reconciliation:</strong> holdings against the custodian and cash against the bank, with differences visible rather than buried.</li>
+        <li><strong>An audit trail:</strong> who posted what, when, and from which source document.</li>
       </ul>
-      
-      <h3>Relational Database: The Foundation of Accuracy</h3>
-      
-      <p>At the core of Our software lies a structured relational database architecture specifically designed for financial administration:</p>
-      
-      <ol>
-        <li><strong>Error Minimization:</strong> Our structured data model prevents common accounting errors through built-in validation rules and consistency checks.</li>
-        <li><strong>Data Integrity:</strong> Relationships between financial records are maintained automatically, ensuring coherence across your entire financial ecosystem.</li>
-        <li><strong>Audit Trails:</strong> Comprehensive tracking of all transactions and changes creates a verifiable history that simplifies auditing processes.</li>
-        <li><strong>Real-time Processing:</strong> Financial data is processed instantly across all related records, providing an up-to-date view of your fund's financial position.</li>
-      </ol>
-      
-      <h3>Automated Efficiency: Beyond Manual Processes</h3>
-      
-      <p>Our software transforms time-consuming tasks into automated processes:</p>
-      
-      <ul>
-        <li><strong>Automated Report Generation:</strong> Monthly reports and financial statements are generated with a single click, saving hours of manual compilation.</li>
-        <li><strong>Notifications System:</strong> Stay informed with automated alerts for critical events such as corporate announcements, IPOs, and regulatory deadlines.</li>
-        <li><strong>Reconciliation Automation:</strong> Automatic holding and bank reconciliation eliminates tedious manual checks while improving accuracy.</li>
-        <li><strong>Corporate Action Processing:</strong> From book closure dates to AGM announcements, our system automatically tracks and values corporate actions.</li>
-      </ul>
-      
-      <p>A mid-sized investment fund recently reported that implementing our IFRS-compliant software reduced their month-end closing process from five days to just one, while simultaneously improving reporting accuracy and detail. This efficiency gain allowed their financial team to shift focus from data processing to strategic analysis and decision support.</p>
-      
-      <p>By choosing our fund administration software, you're not just adopting a software solution—you're embracing a financial infrastructure built for accuracy, compliance, and efficiency in today's demanding investment environment.</p>
+
+      <h3>Where manual processes slip</h3>
+      <p>The usual failures are small: a corporate action keyed twice, a valuation that is updated in one file and not the other, a bank line mapped to the wrong account. Each is easy to fix once found. The cost is the time spent finding it during close.</p>
+
+      <h3>How Fund Accounting on aama.io approaches it</h3>
+      <p>The double-entry ledger, NAV, reconciliations and corporate actions share one data model, so a posting changes every report that depends on it. AI helps with the typing by reading invoices, bank statements and custodian statements, but it only suggests. A person confirms the mapping and posts the journal voucher.</p>
+      <p>If you want to see how that would look for your fund, <a href="/contact?from=blog-ifrs">talk to our team</a> or read about <a href="/products/fund-accounting">Fund Accounting</a>.</p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -72,63 +51,33 @@ export const blogPosts: BlogPost[] = [
     coverImage: '/fund-types/mutual-fund.jpg',
     publishedDate: '2024-03-25',
     readTime: '6 min',
-    categories: ['IFRS Compliance', 'Fund Administration', 'Financial Reporting']
+    categories: ['IFRS Compliance', 'Fund Administration', 'Financial Reporting'],
+    faqs: [
+      { q: 'What does IFRS-compliant fund accounting mean?', a: 'It means the fund\'s financial statements classify, measure and disclose its investments under IFRS (or SFRS(I) in Singapore), usually IFRS 9 for financial instruments and IFRS 13 for fair value, with records that an auditor can trace.' },
+      { q: 'Does Fund Accounting post entries automatically?', a: 'No. AI can read documents and suggest ledger mappings, but nothing is posted until a person accepts it and posts the journal voucher.' },
+    ]
   },
   {
     id: '2',
-    title: '24/7 Investment Access: Revolutionizing the Investor Experience',
+    title: 'What Investors Should Be Able to See Without Emailing You',
     slug: '24-7-investment-access',
-    excerpt: 'Learn how our investor portal delivers round-the-clock investment capabilities with automated processing, enhanced compliance, and mobile-first accessibility.',
+    excerpt: 'Investors ask the same few questions every quarter: what is my position, what do I owe, where is my statement. An LP portal answers them without a request to your team.',
     content: `
-      <p>The traditional boundaries of investment administration are disappearing. Today's investors expect the same 24/7 accessibility and a smooth user experience they enjoy in other digital services. AAMA's investor portal software has been designed from the ground up to meet these expectations while maintaining the highest standards of security and compliance.</p>
-      
-      <h3>Continuous Investment Access</h3>
-      
-      <p>Our software breaks the constraints of traditional trading hours:</p>
-      
+      <p>Most investor emails ask for something the manager already has: a statement, a capital call notice, a copy of a document. Each one takes a few minutes, and there are many of them around every close.</p>
+
+      <h3>What an LP portal should cover</h3>
       <ul>
-        <li><strong>Same-Day NAV Application:</strong> Our system allocates units based on the same day's closing NAV, eliminating arbitrage opportunities while providing fair pricing for all transactions.</li>
-        <li><strong>24/7 Lumpsum Investment:</strong> Investors can submit applications at any time, with our system automatically processing them during the next appropriate window.</li>
-        <li><strong>Automated Rollover:</strong> Residual amounts from investments are automatically added to the next payment, optimizing investment efficiency.</li>
-        <li><strong>Standing Instructions:</strong> Investors can set up automatic recurring payments directly through the software, simplifying the investment process.</li>
+        <li><strong>Positions and NAV:</strong> commitment, called capital, distributions and current value, per investor.</li>
+        <li><strong>Capital calls:</strong> the notice, the amount, the due date and the payment status.</li>
+        <li><strong>Statements and documents:</strong> available when needed, with access limited to the right investor.</li>
+        <li><strong>Onboarding:</strong> KYC/AML forms and documents collected in one place instead of across email threads.</li>
       </ul>
-      
-      <h3>Enhanced Security and Compliance</h3>
-      
-      <p>Security and regulatory compliance form the foundation of our investor portal:</p>
-      
-      <ol>
-        <li><strong>Detailed KYC Process:</strong> Our thorough verification protocols improve compliance while protecting against fraud and unauthorized access.</li>
-        <li><strong>Security controls:</strong> Encryption, role-based access and audit trails; independent penetration testing is available under NDA for due diligence.</li>
-        <li><strong>Auto-Saving Forms:</strong> Incomplete forms are automatically saved, preventing data loss while allowing for thorough completion of compliance documentation.</li>
-        <li><strong>Audit Trails:</strong> Comprehensive logging of all system activities ensures transparency and accountability.</li>
-      </ol>
-      
-      <h3>Mobile-First Investment Experience</h3>
-      
-      <p>Modern investors demand mobile accessibility without compromising functionality:</p>
-      
-      <ul>
-        <li><strong>Complete Native Mobile Application:</strong> Our dedicated mobile app provides the full functionality of the desktop software, including payment processing.</li>
-        <li><strong>Interactive Dashboard:</strong> An intuitive, data-rich interface gives investors immediate insight into their portfolio performance.</li>
-        <li><strong>Personalized Communication:</strong> Tailored notifications and emails keep investors informed about their specific investments and relevant market events.</li>
-        <li><strong>Client Ticketing System:</strong> Integrated support functionality allows investors to resolve issues efficiently without leaving the software.</li>
-      </ul>
-      
-      <h3>Operational Excellence for Fund Managers</h3>
-      
-      <p>Behind the smooth investor experience lies a full administration engine:</p>
-      
-      <ul>
-        <li><strong>Bulk Upload and Auto Reconciliation:</strong> Cut manual back-office work with automated data processing and matching.</li>
-        <li><strong>Distribution Center Administration:</strong> Enable controlled access for distribution partners with appropriate limitations and customized reporting.</li>
-        <li><strong>Advanced Reporting:</strong> Generate comprehensive reports that reduce operational overhead and provide actionable insights.</li>
-        <li><strong>Automatic Dividend Calculations:</strong> The system handles complex dividend calculations automatically based on relevant data and policies.</li>
-      </ul>
-      
-      <p>One of our clients, a rapidly growing mutual fund with over 50,000 investors, reported a 45% increase in investor satisfaction scores after implementing our portal. Additionally, their operational team was able to handle a 200% growth in transaction volume without adding staff, thanks to the automated processing capabilities.</p>
-      
-      <p>By adopting AAMA's investor portal, you're not just upgrading your technology—you're transforming the entire investment experience for both your clients and your operational team.</p>
+
+      <h3>Why it matters to the manager</h3>
+      <p>Fewer routine requests means more time for the conversations that need you. It also gives investors one consistent source, which reduces the chance of two people quoting different numbers.</p>
+
+      <h3>What to check before choosing one</h3>
+      <p>Ask whether the portal reads from the same records as the fund's accounts. A portal fed by a separate spreadsheet only moves the reconciliation problem. On aama.io, the LP portal is part of <a href="/products/fund-administration">Fund Administration</a> and uses the same data as Fund Accounting.</p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -136,49 +85,32 @@ export const blogPosts: BlogPost[] = [
     coverImage: '/fund-types/reit.jpg',
     publishedDate: '2024-03-28',
     readTime: '7 min',
-    categories: ['Investor Portal', 'Mobile Investing', 'Client Experience']
+    categories: ['Investor Portal', 'Mobile Investing', 'Client Experience'],
+    faqs: [
+      { q: 'Do investors need to log in to see their statements?', a: 'Yes. Each investor sees only their own positions, calls and documents after signing in to the portal.' },
+      { q: 'Can fund administrators white-label the portal?', a: 'Yes. Fund administrators can brand the portal for their clients.' },
+    ]
   },
   {
     id: '3',
-    title: 'Automating Fund Operations with AAMA Fund Administration Platform',
+    title: 'Where Fund Operations Time Actually Goes (and What to Automate)',
     slug: 'streamlining-fund-operations',
-    excerpt: 'Discover how our integrated fund administration software is helping fund managers reduce operational overhead and focus on investment decisions.',
+    excerpt: 'Fund teams rarely lose time on the hard judgement calls. They lose it on re-keying, chasing and reconciling. Here is where to look first.',
     content: `
-      <p>In the competitive world of fund administration, operational efficiency can be the difference between success and mediocrity. AAMA's Fund Administration Platform is designed specifically to address the operational challenges that fund managers face daily.</p>
-      
-      <h3>The Operational Challenge</h3>
-      
-      <p>Fund managers today are dealing with increasingly complex operational requirements:</p>
-      
+      <p>If your fund team feels busy but behind, the time is usually going to repetitive work, not to decisions. Mapping it out is the quickest way to decide what to fix.</p>
+
+      <h3>Three places time disappears</h3>
       <ul>
-        <li><strong>Data Administration:</strong> Managing vast amounts of financial data across multiple sources and formats</li>
-        <li><strong>Regulatory Compliance:</strong> Keeping up with ever-changing regulatory requirements</li>
-        <li><strong>Reporting Demands:</strong> Meeting the growing reporting expectations of sophisticated investors</li>
-        <li><strong>Resource Allocation:</strong> Balancing time between administrative tasks and actual investment activities</li>
+        <li><strong>Re-keying:</strong> the same investor, commitment or invoice typed into a spreadsheet, then the ledger, then a report.</li>
+        <li><strong>Chasing:</strong> following up on capital call payments, KYC documents and signatures by email.</li>
+        <li><strong>Reconciling:</strong> matching the bank, the custodian and the ledger at month-end to find the one line that does not agree.</li>
       </ul>
-      
-      <h3>Our Solution: Comprehensive Integration</h3>
-      
-      <p>AAMA's software addresses these challenges through a comprehensive, integrated approach:</p>
-      
-      <ol>
-        <li><strong>Centralized Data Administration:</strong> Our software consolidates data from multiple sources into a single, accessible interface, eliminating the need for manual data reconciliation.</li>
-        <li><strong>Automated Workflows:</strong> Routine tasks such as NAV calculations, fee processing, and investor communications are automated, reducing the risk of human error.</li>
-        <li><strong>Real-time Analytics:</strong> Fund managers can access performance metrics, exposure analyses, and risk assessments in real-time, enabling more informed decision-making.</li>
-        <li><strong>Customizable Reporting:</strong> The software offers customizable reporting templates that can be tailored to meet the specific requirements of different investor types and regulatory bodies.</li>
-      </ol>
-      
-      <h3>Real Results from Real Clients</h3>
-      
-      <p>The impact of Our software on fund operations has been significant:</p>
-      
-      <ul>
-        <li>A mid-sized hedge fund reported a 40% reduction in time spent on operational tasks</li>
-        <li>A private equity firm was able to scale AUM by 300% without adding operational staff</li>
-        <li>A family office consolidated reporting from 12 different systems down to one</li>
-      </ul>
-      
-      <p>By automating operations, Our software allows fund managers to focus on what they do best: making investment decisions that drive returns for their clients. In today's competitive landscape, this operational edge translates directly to improved performance and growth.</p>
+
+      <h3>What to automate, and what not to</h3>
+      <p>Automate the typing and the matching. Keep the judgement: valuation views, approvals and postings should stay with a person. That split is how AI is used in aama.io's Fund Accounting. It reads supplier invoices, bank statements and custodian statements and returns fields for review, then suggests a ledger mapping. You approve before anything posts.</p>
+
+      <h3>A simple way to start</h3>
+      <p>Pick one month. Note every task that involves copying data from one place to another and how long it took. You can use our <a href="/tools/fund-accounting-data-entry-time-estimator">data-entry time estimator</a> with your own volumes to size it. Then fix the biggest one first.</p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -186,52 +118,33 @@ export const blogPosts: BlogPost[] = [
     coverImage: '/fund-types/mutual-fund.jpg',
     publishedDate: '2024-03-15',
     readTime: '5 min',
-    categories: ['Fund Administration', 'Operations', 'Technology']
+    categories: ['Fund Administration', 'Operations', 'Technology'],
+    faqs: [
+      { q: 'Which fund operations task should be automated first?', a: 'Start with the one that involves the most re-keying, which is usually invoice or bank statement entry, followed by capital call tracking.' },
+      { q: 'Does automation remove the need for review?', a: 'No. Anything that changes the books should still be accepted by a person.' },
+    ]
   },
   {
     id: '4',
-    title: 'Data Integration: The Foundation of Modern Fund Administration',
+    title: 'One Data Model: Why Fund Admin Breaks When Data Lives in Five Places',
     slug: 'data-integration-modern-fund-administration',
-    excerpt: 'Learn how AAMAs data integration capabilities are transforming how fund managers interact with and leverage their data.',
+    excerpt: 'Spreadsheets for investors, another system for accounting, a portal on the side. Most fund admin errors start where those meet.',
     content: `
-      <p>In the data-driven world of fund administration, the ability to integrate, analyze and act on data from diverse sources has become a critical competitive advantage. At AAMA, we've built our fund administration software with data integration as its foundation.</p>
-      
-      <h3>The Data Challenge in Fund Administration</h3>
-      
-      <p>Today's fund managers are drowning in data but starving for insights. The challenges are numerous:</p>
-      
+      <p>A fund usually holds the same facts in several places: investor details, commitments, calls, valuations. When each place is updated by hand, the copies drift, and someone spends close week finding out which one is right.</p>
+
+      <h3>How the drift happens</h3>
+      <p>A commitment is amended in the investor register but not in the accounting file. A call is issued from one spreadsheet and the payment recorded in another. Nobody made a big mistake. The records simply stopped agreeing.</p>
+
+      <h3>What a single data model changes</h3>
       <ul>
-        <li><strong>Data Silos:</strong> Critical information trapped in disconnected systems</li>
-        <li><strong>Manual Processes:</strong> Time-consuming data collection and reconciliation</li>
-        <li><strong>Inconsistent Formats:</strong> Data delivered in various formats requiring normalization</li>
-        <li><strong>Timeliness:</strong> Delays in data availability impacting decision-making</li>
+        <li>An investor's commitment is recorded once and used by calls, allocations, statements and the portal.</li>
+        <li>A capital call, a payment and the ledger entry are linked, so you can trace one to the other.</li>
+        <li>Reports are built from the ledger, so the portal and the accounts show the same number.</li>
       </ul>
-      
-      <h3>Our Approach to Data Integration</h3>
-      
-      <p>AAMA's software tackles these challenges through a multi-faceted approach:</p>
-      
-      <ol>
-        <li><strong>Universal Connectivity:</strong> Pre-built connectors to over 200 financial data sources, including market data providers, custodians, fund administrators, and prime brokers</li>
-        <li><strong>Automated Data Pipeline:</strong> Scheduled data collection, validation, and transformation processes that run without human intervention</li>
-        <li><strong>Data Normalization:</strong> Intelligent systems that harmonize data across different formats and sources into a consistent model</li>
-        <li><strong>Data Governance:</strong> Comprehensive audit trails, access controls, and data quality measures to ensure data integrity</li>
-      </ol>
-      
-      <h3>Transformative Impacts on Fund Administration</h3>
-      
-      <p>The benefits of our integrated data approach extend across all aspects of fund administration:</p>
-      
-      <ul>
-        <li><strong>Investment Decision-Making:</strong> Fund managers gain a unified view of positions, exposure, and performance across all assets and strategies</li>
-        <li><strong>Risk Administration:</strong> Real-time risk monitoring across multiple dimensions allows for proactive risk mitigation</li>
-        <li><strong>Investor Reporting:</strong> On-demand, accurate reporting capabilities that instill investor confidence</li>
-        <li><strong>Operational Efficiency:</strong> Elimination of manual data handling reduces costs and frees up resources for higher-value activities</li>
-      </ul>
-      
-      <p>One client, a multi-strategy fund with over $2 billion in assets, reduced their data processing time from three days to just four hours after implementing Our software. This not only increased operational efficiency but also provided their portfolio managers with much more timely information for trading decisions.</p>
-      
-      <p>As the volume and variety of data continue to grow, the advantage will increasingly go to those fund managers who can most effectively integrate and leverage this information. With AAMA's software, fund managers are well-positioned to turn data from a challenge into a genuine competitive edge.</p>
+
+      <h3>What it does not fix</h3>
+      <p>A shared model does not replace review. Data still needs to be entered correctly and checked. What it removes is the second and third copy, where most disagreements begin.</p>
+      <p>This is why <a href="/products/fund-administration">Fund Administration</a>, <a href="/products/fund-accounting">Fund Accounting</a> and <a href="/products/spv-fund-management">SPV Administration</a> run on one model instead of three separate tools.</p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -239,61 +152,31 @@ export const blogPosts: BlogPost[] = [
     coverImage: '/fund-types/reit.jpg',
     publishedDate: '2024-03-18',
     readTime: '6 min',
-    categories: ['Data Integration', 'Fund Technology', 'Investment Administration']
+    categories: ['Data Integration', 'Fund Technology', 'Investment Administration'],
+    faqs: [
+      { q: 'Can I import existing investor data?', a: 'Yes. For new vehicles we import an investor spreadsheet. Larger migrations with history are scoped as a project.' },
+    ]
   },
   {
     id: '5',
-    title: 'Enhancing Investor Relations Through Digital Portals',
+    title: 'What a Good LP Portal Does for Investor Relations',
     slug: 'enhancing-investor-relations-digital-portals',
-    excerpt: 'See how AAMA investor portal capabilities are transforming client communication and satisfaction for fund managers.',
+    excerpt: 'Investor relations is mostly answering questions and sending documents. A portal can take the routine part and leave you the relationship.',
     content: `
-      <p>In an increasingly digital world, the quality of your investor communication software can significantly impact client satisfaction and retention. AAMA's advanced investor portal is designed to strengthen relationships between fund managers and their investors through transparent, accessible, and secure communications.</p>
-      
-      <h3>Evolving Investor Expectations</h3>
-      
-      <p>Today's investors expect more than periodic PDF reports. They want:</p>
-      
+      <p>Limited partners judge a manager partly on how easy it is to get information. Quick, consistent answers build trust. Slow or conflicting ones do the opposite.</p>
+
+      <h3>What changes with a portal</h3>
       <ul>
-        <li><strong>24/7 Access:</strong> On-demand access to their investment information</li>
-        <li><strong>Transparency:</strong> Clear visibility into performance, allocations, and fees</li>
-        <li><strong>Interactivity:</strong> The ability to explore data rather than just view static reports</li>
-        <li><strong>Convenience:</strong> Mobile-friendly interfaces that fit their digital lifestyle</li>
+        <li><strong>Consistency:</strong> every investor sees figures from the same source.</li>
+        <li><strong>Speed:</strong> notices, statements and documents are there when the investor looks, not when your team replies.</li>
+        <li><strong>Records:</strong> access, onboarding steps and payments are logged, which helps when an investor or auditor asks what happened and when.</li>
       </ul>
-      
-      <h3>The AAMA Investor Portal Difference</h3>
-      
-      <p>Our investor portal solution goes beyond basic reporting to create a truly engaging investor experience:</p>
-      
-      <ol>
-        <li><strong>Personalized Dashboards:</strong> Customizable views that allow investors to focus on the metrics they care about most</li>
-        <li><strong>Interactive Reporting:</strong> Dynamic reports that allow investors to drill down into the details that interest them</li>
-        <li><strong>Document Repository:</strong> Secure storage for all investor documents, from subscription agreements to tax forms</li>
-        <li><strong>Mobile Optimization:</strong> Fully responsive design that works consistently across devices</li>
-        <li><strong>White-Labeling:</strong> Complete customization with your fund's branding for a consistent investor experience</li>
-      </ol>
-      
-      <h3>Security as a Foundation</h3>
-      
-      <p>With sensitive financial information at stake, our portal is built on enterprise-grade security:</p>
-      
-      <ul>
-        <li><strong>Role-Based Access:</strong> Granular control over who sees what information</li>
-        <li><strong>Two-Factor Authentication:</strong> Additional protection beyond password security</li>
-        <li><strong>Encryption:</strong> Data encryption both in transit and at rest</li>
-        <li><strong>Audit Trails:</strong> Comprehensive logging of all system activities</li>
-      </ul>
-      
-      <h3>Client Success Stories</h3>
-      
-      <p>The impact of our investor portal on client relationships has been profound:</p>
-      
-      <ul>
-        <li>A boutique private equity firm reported a 30% reduction in investor service calls after implementing our portal</li>
-        <li>A hedge fund manager leveraged the portal's transparency to help secure an additional $50M in allocations from existing investors</li>
-        <li>A real estate investment trust used the portal's document capabilities to speed up their capital raise process, reducing time-to-funding by 40%</li>
-      </ul>
-      
-      <p>In an industry where trust and communication are paramount, AAMA's investor portal provides fund managers with an effective tool to enhance transparency, improve service efficiency, and ultimately strengthen investor relationships. As digital expectations continue to evolve, having a state-of-the-art investor portal is no longer a luxury—it's a competitive necessity.</p>
+
+      <h3>What it should not try to do</h3>
+      <p>A portal does not replace calls with your largest investors or the explanation behind a result. Use it for the routine, and spend your own time on the rest.</p>
+
+      <h3>Practical points</h3>
+      <p>Keep security basics in view: individual logins, access limited to each investor's own data, and a clear process for new documents. Our <a href="/security">security page</a> lists the controls we describe publicly. For emerging managers, we can set up the LP portal and investor KYC for you; see <a href="/emerging-managers">launching a first fund</a>.</p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -301,208 +184,20 @@ export const blogPosts: BlogPost[] = [
     coverImage: '/fund-types/vc.jpg',
     publishedDate: '2024-03-22',
     readTime: '5 min',
-    categories: ['Investor Relations', 'Client Communication', 'Fund Administration']
-  },
-  {
-    id: '6',
-    title: 'Understanding Blockchain Fund Administration',
-    slug: 'understanding-blockchain-fund-administration',
-    excerpt: 'Dive into the fundamentals of managing funds on blockchain softwares and how it is revolutionizing the investment industry.',
-    content: `
-      <p>Blockchain technology has revolutionized fund administration by introducing unprecedented levels of transparency, security, and efficiency. Traditional fund administration systems often involve multiple intermediaries, lengthy settlement periods, and opaque processes that can lead to high costs and potential conflicts of interest.</p>
-      
-      <p>With blockchain-based fund administration, investors can benefit from:</p>
-      
-      <ul>
-        <li><strong>Enhanced Transparency:</strong> All transactions are recorded on a distributed ledger, allowing investors to track their investments in real-time.</li>
-        <li><strong>Reduced Costs:</strong> By eliminating intermediaries, blockchain can significantly lower fees associated with fund administration.</li>
-        <li><strong>Improved Security:</strong> The immutable nature of blockchain provides strong protection against fraud and unauthorized modifications.</li>
-        <li><strong>24/7 Market Access:</strong> Unlike traditional markets with fixed operating hours, blockchain-based funds can be accessed and traded around the clock.</li>
-      </ul>
-      
-      <p>As we move forward, the integration of blockchain technology in fund administration will continue to evolve, offering new possibilities for investors and fund managers alike. Smart contracts will automate complex processes, tokenization will enable fractional ownership of previously illiquid assets, and decentralized finance (DeFi) protocols will create new investment opportunities.</p>
-      
-      <p>At AAMA, we're at the forefront of this transformation, leveraging blockchain technology to provide our clients with cutting-edge fund administration solutions that prioritize security, transparency, and accessibility.</p>
-    `,
-    author: 'Prashant Chaulagain',
-    authorRole: 'Chief Technology Officer',
-    authorImage: '/team/prashant-chaulagain.jpg',
-    coverImage: '/fund-types/mutual-fund.jpg',
-    publishedDate: '2023-12-15',
-    readTime: '5 min',
-    categories: ['Blockchain', 'Fund Administration', 'Investment']
-  },
-  {
-    id: '7',
-    title: 'The Role of Smart Contracts in Modern Fund Administration',
-    slug: 'role-of-smart-contracts-in-fund-administration',
-    excerpt: 'Explore how smart contracts are transforming fund administration with automation, efficiency, and enhanced security.',
-    content: `
-      <p>Smart contracts are self-executing contracts with the terms directly written into code. In the context of fund administration, they're revolutionizing how funds are managed, distributed, and governed.</p>
-      
-      <p>Traditional fund administration involves manual processes, extensive paperwork, and multiple intermediaries, all of which can lead to inefficiencies, errors, and increased costs. Smart contracts address these challenges by automating key processes in fund administration:</p>
-      
-      <h3>Key Benefits of Smart Contracts in Fund Administration:</h3>
-      
-      <ol>
-        <li><strong>Automated Compliance:</strong> Smart contracts can be programmed to enforce regulatory requirements automatically, ensuring that all transactions comply with relevant regulations and fund policies.</li>
-        <li><strong>Automated Subscriptions and Redemptions:</strong> The process of investors joining or exiting a fund can be automated, reducing processing time from days to minutes.</li>
-        <li><strong>Transparent Fee Calculation:</strong> Administration and performance fees can be calculated and distributed automatically based on predefined formulas, increasing transparency and trust.</li>
-        <li><strong>Efficient Dividend Distribution:</strong> Dividend payments can be automated and executed instantly, ensuring timely distributions to investors.</li>
-      </ol>
-      
-      <p>Despite their advantages, implementing smart contracts in fund administration does present challenges, including the need for thorough testing, security audits, and integration with existing systems. However, the potential benefits in terms of efficiency, transparency, and cost savings make smart contracts an increasingly attractive option for forward-thinking fund administrators.</p>
-      
-      <p>As blockchain technology continues to mature, we can expect to see wider adoption of smart contracts in fund administration, leading to a more efficient, transparent, and accessible investment ecosystem.</p>
-    `,
-    author: 'Prashant Chaulagain',
-    authorRole: 'Chief Technology Officer',
-    authorImage: '/team/prashant-chaulagain.jpg',
-    coverImage: '/fund-types/reit.jpg',
-    publishedDate: '2024-01-20',
-    readTime: '6 min',
-    categories: ['Smart Contracts', 'Fund Administration', 'Blockchain']
-  },
-  {
-    id: '8',
-    title: 'Regulatory Considerations for Blockchain-Based Funds',
-    slug: 'regulatory-considerations-blockchain-funds',
-    excerpt: 'Navigate the complex regulatory landscape surrounding blockchain-based funds and what it means for investors and fund managers.',
-    content: `
-      <p>As blockchain technology continues to reshape the financial landscape, regulators worldwide are adapting to address the unique challenges and opportunities presented by blockchain-based funds. Understanding the regulatory considerations is crucial for both fund managers and investors in this evolving space.</p>
-      
-      <h3>Current Regulatory Landscape</h3>
-      
-      <p>Regulatory approaches to blockchain-based funds vary significantly across jurisdictions. While some countries have embraced this innovation with clear guidelines, others are still developing their regulatory frameworks. Key regulatory considerations include:</p>
-      
-      <ul>
-        <li><strong>Securities Classification:</strong> Determining whether tokens or digital assets qualify as securities under existing regulations.</li>
-        <li><strong>AML/KYC Requirements:</strong> Implementing thorough Anti-Money Laundering and Know Your Customer procedures to prevent illicit activities.</li>
-        <li><strong>Investor Protection:</strong> Ensuring adequate safeguards to protect retail investors from potential risks.</li>
-        <li><strong>Cross-Border Transactions:</strong> Navigating the complexities of international regulations when funds operate across multiple jurisdictions.</li>
-      </ul>
-      
-      <h3>Emerging Regulatory Trends</h3>
-      
-      <p>Recent developments suggest a move towards more standardized regulation of blockchain-based funds:</p>
-      
-      <ol>
-        <li><strong>Regulatory Sandboxes:</strong> Several jurisdictions have established sandboxes to allow innovative blockchain projects to operate under modified regulatory requirements.</li>
-        <li><strong>Specific Legislation:</strong> Some countries are introducing specialized legislation designed specifically for digital assets and blockchain-based financial services.</li>
-        <li><strong>International Coordination:</strong> Efforts are underway to harmonize regulatory approaches across different jurisdictions.</li>
-      </ol>
-      
-      <p>For fund managers, staying compliant with evolving regulations requires ongoing vigilance and adaptability. It's essential to work closely with legal experts who specialize in blockchain regulations and to maintain open communication with relevant regulatory bodies.</p>
-      
-      <p>Despite the regulatory challenges, the potential of blockchain-based funds to increase efficiency, reduce costs, and expand access to investment opportunities makes navigating this complex landscape worthwhile for many market participants.</p>
-    `,
-    author: 'Prashant Chaulagain',
-    authorRole: 'Chief Technology Officer',
-    authorImage: '/team/prashant-chaulagain.jpg',
-    coverImage: '/fund-types/vc.jpg',
-    publishedDate: '2024-02-08',
-    readTime: '7 min',
-    categories: ['Regulation', 'Compliance', 'Legal']
-  },
-  {
-    id: '9',
-    title: 'Tokenization of Real-World Assets: The Next Frontier',
-    slug: 'tokenization-real-world-assets',
-    excerpt: 'Learn how asset tokenization is breaking down barriers to investment and creating new opportunities in traditional markets.',
-    content: `
-      <p>Tokenization—the process of converting rights to an asset into a digital token on a blockchain—is transforming how we think about ownership and investment in real-world assets. From real estate and art to commodities and private equity, tokenization is opening up new possibilities for investors and asset owners alike.</p>
-      
-      <h3>The Tokenization Process</h3>
-      
-      <p>At its core, tokenization involves digitally representing ownership rights to an asset on a blockchain. This process typically includes:</p>
-      
-      <ol>
-        <li><strong>Asset Valuation:</strong> Determining the fair market value of the underlying asset.</li>
-        <li><strong>Legal Structure:</strong> Establishing the legal framework that connects the digital tokens to the real-world asset.</li>
-        <li><strong>Token Creation:</strong> Issuing digital tokens that represent ownership shares of the asset.</li>
-        <li><strong>Distribution:</strong> Selling tokens to investors through various channels, such as security token offerings (STOs).</li>
-      </ol>
-      
-      <h3>Benefits of Asset Tokenization</h3>
-      
-      <p>Tokenization offers numerous advantages over traditional asset administration:</p>
-      
-      <ul>
-        <li><strong>Fractional Ownership:</strong> By dividing assets into smaller, affordable units, tokenization enables investors to access previously out-of-reach investments with lower capital requirements.</li>
-        <li><strong>Increased Liquidity:</strong> Tokenized assets can be traded more easily on secondary markets, potentially increasing liquidity for traditionally illiquid assets.</li>
-        <li><strong>Global Accessibility:</strong> Tokens can be purchased by investors worldwide, expanding the potential investor base.</li>
-        <li><strong>Programmable Compliance:</strong> Smart contracts can enforce regulatory requirements automatically, simplifying compliance processes.</li>
-        <li><strong>Transparent Record-Keeping:</strong> All transactions are recorded on the blockchain, creating an immutable audit trail.</li>
-      </ul>
-      
-      <p>Real-world applications of asset tokenization are already emerging across various sectors. In real estate, properties worth millions are being tokenized to allow fractional ownership. In the art world, valuable pieces are being tokenized to enable broader investment and partial ownership. Even in traditional commodities like gold and oil, tokenization is creating new investment vehicles with enhanced accessibility and liquidity.</p>
-      
-      <p>As technology and regulatory frameworks continue to evolve, asset tokenization is poised to become a mainstream approach to asset administration, potentially revolutionizing how we invest in and trade real-world assets.</p>
-    `,
-    author: 'Prashant Chaulagain',
-    authorRole: 'Chief Technology Officer',
-    authorImage: '/team/prashant-chaulagain.jpg',
-    coverImage: '/fund-types/tokenization.jpg',
-    publishedDate: '2024-02-25',
-    readTime: '8 min',
-    categories: ['Tokenization', 'Real-World Assets', 'Investment']
-  },
-  {
-    id: '10',
-    title: 'ESG Investing in the Blockchain Era',
-    slug: 'esg-investing-blockchain-era',
-    excerpt: 'Discover how blockchain technology is enhancing transparency and verification in Environmental, Social, and Governance (ESG) investing.',
-    content: `
-      <p>Environmental, Social, and Governance (ESG) investing has gained significant momentum in recent years as investors increasingly seek to align their portfolios with their values. Blockchain technology is now emerging as a practical tool to address some of the key challenges in ESG investing, particularly around data transparency, verification, and reporting.</p>
-      
-      <h3>ESG Challenges and Blockchain Solutions</h3>
-      
-      <p>Traditional ESG investing faces several critical challenges:</p>
-      
-      <ul>
-        <li><strong>Data Quality and Consistency:</strong> ESG data often lacks standardization across different reporting frameworks and rating agencies.</li>
-        <li><strong>Verification Difficulties:</strong> Verifying ESG claims made by companies can be challenging and resource-intensive.</li>
-        <li><strong>Greenwashing Concerns:</strong> Without reliable verification, some companies may overstate their ESG credentials.</li>
-      </ul>
-      
-      <p>Blockchain technology offers innovative solutions to these challenges:</p>
-      
-      <ol>
-        <li><strong>Immutable ESG Records:</strong> Blockchain provides a tamper-proof ledger for recording and tracking ESG data, ensuring information cannot be retroactively altered.</li>
-        <li><strong>Enhanced Transparency:</strong> All stakeholders can access the same verifiable information, creating a single source of truth for ESG metrics.</li>
-        <li><strong>Automated Reporting:</strong> Smart contracts can automate the collection and reporting of ESG data, reducing manual errors and reporting burdens.</li>
-        <li><strong>Supply Chain Traceability:</strong> Blockchain enables end-to-end tracking of products and materials, verifying sustainable and ethical sourcing claims.</li>
-      </ol>
-      
-      <h3>Real-World Applications</h3>
-      
-      <p>Several innovative applications of blockchain in ESG investing are already emerging:</p>
-      
-      <ul>
-        <li><strong>Carbon Credit Trading:</strong> Blockchain softwares are being used to track, verify, and trade carbon credits, enhancing transparency in carbon offset markets.</li>
-        <li><strong>Sustainable Supply Chains:</strong> Companies are implementing blockchain solutions to trace products from source to consumer, verifying fair labor practices and sustainable sourcing.</li>
-        <li><strong>Impact Investment Verification:</strong> Blockchain is being used to track and verify the actual impact of investments in sustainable development projects.</li>
-      </ul>
-      
-      <p>As ESG considerations become increasingly important to investors, blockchain technology offers a promising path to more transparent, verifiable, and impactful ESG investing strategies. By addressing the fundamental challenges of data quality and verification, blockchain has the potential to significantly enhance trust in ESG investing and accelerate the transition to a more sustainable and responsible financial system.</p>
-    `,
-    author: 'Prashant Chaulagain',
-    authorRole: 'Chief Technology Officer',
-    authorImage: '/team/prashant-chaulagain.jpg',
-    coverImage: '/fund-types/mutual-fund.jpg',
-    publishedDate: '2024-03-10',
-    readTime: '6 min',
-    categories: ['ESG', 'Sustainable Investing', 'Blockchain']
+    categories: ['Investor Relations', 'Client Communication', 'Fund Administration'],
+    faqs: [
+      { q: 'Can the portal handle onboarding?', a: 'Yes. Investors submit KYC/AML information and documents in the portal, and the records are kept against the fund.' },
+    ]
   },
   {
     id: '11',
     title: 'Fund Management vs Fund Administration: What’s the Difference and Why It Matters',
     slug: 'fund-management-vs-fund-administration',
-    excerpt: 'Understand the key differences between fund management and fund administration — two pillars of any investment vehicle — and how modern softwares like aama.io are automating both.',
+    excerpt: 'Understand the key differences between fund management and fund administration, two pillars of any investment vehicle, and how software like aama.io handles both.',
     content: `
-      <p>In the world of investment funds, the terms <strong>fund management</strong> and <strong>fund administration</strong> are often used interchangeably. But these two functions serve very different — yet equally critical — roles in the lifecycle of a fund.</p>
+      <p>In the world of investment funds, the terms <strong>fund management</strong> and <strong>fund administration</strong> are often used interchangeably. But these two functions serve very different, yet equally critical, roles in the lifecycle of a fund.</p>
       
-      <p>As modern funds become more global, digital, and complex, it’s essential for fund managers, GPs, LPs, and even investors to understand the distinction. At <strong>aama.io</strong>, we’ve built infrastructure that empowers both sides of the fund equation.</p>
+      <p>As modern funds become more global, digital, and complex, it’s essential for fund managers, GPs, LPs, and even investors to understand the distinction. At <strong>aama.io</strong>, we built the platform to serve both sides of the fund equation.</p>
   
       <h3>What is Fund Management?</h3>
       
@@ -529,11 +224,11 @@ export const blogPosts: BlogPost[] = [
         <li>Regulatory filings and compliance documentation</li>
       </ul>
   
-      <p>While they don’t make investment decisions, administrators ensure <strong>accuracy, transparency, and compliance</strong> — building trust among LPs and regulators.</p>
+      <p>While they don’t make investment decisions, administrators ensure <strong>accuracy, transparency, and compliance</strong>, building trust among LPs and regulators.</p>
   
       <h3>Why the Distinction Matters</h3>
       
-      <p>As funds grow more sophisticated — spanning PE, VC, REITs, SPVs, and tokenized vehicles — the need for clear separation of duties becomes more important. Operational errors or regulatory missteps in administration can undermine even the best investment strategies.</p>
+      <p>As funds grow more sophisticated, spanning PE, VC, REITs and SPVs, the need for clear separation of duties becomes more important. Operational errors or regulatory missteps in administration can undermine even the best investment strategies.</p>
   
       <p>That’s why at <strong>aama.io</strong>, we’ve built a unified software where fund managers can focus on performance, while our built-in fund administration modules handle compliance, accounting, and reporting at scale.</p>
   
@@ -573,9 +268,9 @@ export const blogPosts: BlogPost[] = [
   
       <h3>Bringing It All Together with aama.io</h3>
       
-      <p>Whether you're launching a venture fund, managing a mutual fund, or tokenizing a family office vehicle — both fund management and fund administration must work in harmony.</p>
+      <p>Whether you're launching a venture fund, managing a mutual fund, or running a family office vehicle, both fund management and fund administration must work in harmony.</p>
   
-      <p><strong>aama.io</strong> offers a comprehensive infrastructure where:</p>
+      <p><strong>aama.io</strong> offers one platform where:</p>
   
       <ul>
         <li>Fund managers can plan investments, issue capital calls, and visualize portfolio performance</li>
@@ -585,9 +280,9 @@ export const blogPosts: BlogPost[] = [
   
       <p>All in one place. All in real time.</p>
   
-      <p>Understanding the difference between these functions is the first step. Adopting a unified digital software like aama.io is the next.</p>
+      <p>Understanding the difference between these functions is the first step. Running both on one platform like aama.io is the next.</p>
   
-      <p><strong>Explore how aama.io powers the future of fund lifecycle administration.</strong></p>
+      <p><strong>See how aama.io runs the fund lifecycle.</strong></p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -599,374 +294,115 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: '12',
-    title: 'How AAMA.io Simplifies Fund Operations for Singapore-Based Family Offices',
+    title: 'Running a Singapore Family Office\'s Books: What Matters and What to Automate',
     slug: 'simplify-operation-for-family-offices-in-singapore',
-    excerpt: 'Discover how aama.io simplify reduce operational overhead and focus on investment decisions in family offices in Singapore.',
+    excerpt: 'Family offices carry several entities, asset classes and compliance tests. Here is what to track, and where software saves the most time.',
     content: `
-      <p>Singapore-based family offices are evolving rapidly as the wealth administration landscape in Asia-Pacific matures. Ultra-high-net-worth individuals (UHNWIs) and high-net-worth individuals (HNWIs) are increasingly seeking more agile, transparent, and tech-driven softwares to manage their multi-asset portfolios. Enter AAMA.io — a comprehensive solution designed to simplify fund operations for family offices in Singapore.
-In this blog, we’ll explore how AAMA.io addresses the unique challenges faced by single and multi-family offices, and how it simplifies compliance, reporting, co-investment tracking, and fund structuring, all while aligning with Singapore's regulatory framework and tax incentives like Section 13O and 13U.
-</p>
-      
-      <h3>Why Fund Operations Matter for Singapore-Based Family Offices</h3>
-      
-      <p>Managing a family office in Singapore isn’t just about investment—it’s about governance, risk control, tax structuring, compliance, and multi-generational legacy planning. This complexity often creates operational burdens that distract families from their core wealth strategies.</br>Fund operations play a critical role in:</p>
-      
+      <p>A Singapore family office often holds money across several entities, asset classes and custodians, and may use a VCC or a tax incentive scheme. Each adds a record that has to be kept and evidenced.</p>
+
+      <h3>What needs tracking</h3>
       <ul>
-        <li>Consolidating multi-asset class portfolios.</li>
-        <li>Meeting MAS (Monetary Authority of Singapore) compliance standards</li>
-        <li>Administering Variable Capital Companies (VCCs)</li>
-        <li>Generating investor reports</li>
-        <li>Supporting Section 13O and 13U tax exemption applications</li>
+        <li><strong>Consolidation:</strong> one view across entities and asset classes, with a clear base currency.</li>
+        <li><strong>Incentive conditions:</strong> if you rely on Section 13O or 13U, you need running evidence of the tests. See <a href="/blog/section-13o-vs-13u-singapore">13O vs 13U</a> and <a href="/blog/singapore-family-office-cdr-lbs-thresholds">CDR and LBS</a>.</li>
+        <li><strong>Co-investments:</strong> who invested, on what terms, and how returns are shared.</li>
+        <li><strong>Reporting:</strong> performance and positions that family members and advisers can read.</li>
       </ul>
 
-       <p>However, traditional approaches—scattered spreadsheets, legacy accounting tools, and disconnected third-party advisors—no longer suffice in today’s digitized environment.</p>
-      
-      <h3>Challenges Faced by Singapore Family Offices in Fund Operations</h3>
-      
-      <p>Even with Singapore's strong infrastructure, family offices face numerous pain points:</p>
-      
-      <ol>
-        <li><strong>Manual Reconciliation:</strong> Tracking multiple investments across jurisdictions, currencies, and asset classes manually is time-consuming and error-prone.</li>
-        <li><strong>Compliance Complexity:</strong>  Navigating MAS licensing, AML/CFT guidelines, and tax exemption criteria requires constant oversight.</li>
-        <li><strong>Fragmented Data:</strong> Many family offices operate with siloed systems, lacking a unified dashboard for investment and fund performance.</li>
-        <li><strong>VCC Administration:</strong>  Operating under a Variable Capital Company structure is ideal, but managing the regulatory and fund accounting requirements can be daunting. </li>
-        <li><strong>Lack of Transparency:</strong>  Families demand greater visibility into their portfolios, from direct private equity stakes to venture capital co-investments.</li>      
-        </ol>
-
-       <p>This is where AAMA.io becomes a game-changer.</p>
-      
-      <h3>How AAMA.io Solves These Problems.</h3>
-      <h4>1. Unified Dashboard for Complete Visibility.</h4>
-     
-      <p>AAMA.io provides a centralized digital command center for Singapore-based family offices. It consolidates all investment data—public markets, private equity, venture capital, real estate, alternatives, and philanthropic funds—into a single, customizable dashboard.</p>
-      <p>With this, stakeholders can:</p>
-      <ul>
-        <li>Monitor net asset value (NAV) in real-time.</li>
-        <li>View cash flows, IRRs, and capital calls.</li>
-        <li>Drill down by fund, asset class, or beneficiary family member.</li>
-      </ul>
-
-      <p>Learn more about our digital fund administration software: https://aama.io/solutions </p>
-      
-      <h4>2. Automated Fund Accounting & VCC Support.</h4>
-     
-      <p>Managing a VCC fund structure? AAMA.io simplifies accounting, reconciliation, and investor reporting for sub-funds. From managing SPVs to issuing capital statements, the software offers full support for:</p>
-      <ul>
-        <li>NAV calculation</li>
-        <li>Audit-ready financials</li>
-        <li>Corporate actions tracking</li>
-      </ul>
-
-      <p>This reduces dependency on manual spreadsheets or outsourcing.</p>
-
-      <h4>3.  Built-In MAS Compliance Tools.</h4>
-     
-      <p> Singapore’s family office ecosystem is governed by strict guidelines, especially around Section 13O and 13U tax exemptions. AAMA.io provides integrated compliance tracking tools to:</p>
-      <p>With this, stakeholders can:</p>
-      <ul>
-        <li>Monitor spending thresholds.</li>
-        <li>Record hiring metrics (e.g., two investment professionals for 13U)</li>
-        <li>Manage transaction logs and audit trails.</li>
-      </ul>
-
-      <p>This ensures alignment with MAS expectations and reduces regulatory risk.</p>
-      
-      <h4>4. Multi-Entity and Multi-Family Office Support.</h4>
-      <p>Whether you're managing a single family office or multi-family office, AAMA.io is built to scale:</p>
-      <ul>
-        <li>Assign access rights by entity or family member.</li>
-        <li>Track individual co-investment performance.</li>
-        <li>Generate consolidated or separate financial statements.</li>
-      </ul>
-
-      <p>This modularity is ideal for families operating across jurisdictions or with intergenerational branches.</p>
-      
-      <h4>5. Customizable Investor Reporting</h4>
-     
-      <p>Reporting is more than just data—it’s communication. AAMA.io empowers family offices to:</p>
-  
-      <ul>
-        <li>Create branded investor reports.</li>
-        <li>Automate quarterly updates.</li>
-        <li>Offer mobile-friendly dashboards for family principals and external advisors.</li>
-      </ul>
-
-      <p>This increases transparency, professionalism, and trust.</p>
-
-      <h4>6. Integrated Co-Investment and Alternative Asset Tracking.</h4>
-      <p>Private equity, venture capital, hedge funds, and real assets are increasingly part of modern portfolios. AAMA.io tracks:</p>
-      <ul>
-        <li>Capital calls and distributions.</li>
-        <li>Fund vintages and deal stages.</li>
-        <li>Commitment schedules and waterfalls.</li>
-      </ul>
-
-      <p>This functionality is particularly useful for Singapore-based family offices that participate in direct or club investments.</p>
-      
-      <h3> Why Singapore Family Offices Choose AAMA.io</h3>
-      
-      <p>As wealth continues to grow in Asia, Singapore family offices must embrace a digital-first, compliance-led approach to fund operations. Platforms like AAMA.io will become essential infrastructure not a luxury.</p>
-      <p>The move toward full-stack solutions reflects a broader shift:</p>
-      <ul>
-        <li>From reactive reporting to proactive performance monitoring.</li>
-        <li>From manual spreadsheets to automation and AI.</li>
-        <li>From fragmented operations to unified visibility and control</li>
-      </ul>
-      <p>In short, the future of wealth is digitized, transparent, and compliance-ready—and AAMA.io is leading the charge.</p>
-      <h3> Final Thoughts</h3>
-      <p>Simplifying fund operations is no longer optional—it's a competitive necessity for family offices navigating the complexities of Singapore’s regulatory and investment landscape.With AAMA.io, Singapore-based family offices can simplify workflows, remain compliant with MAS guidelines, and provide next-level transparency and control to stakeholders. Whether you operate under a VCC, seek 13O/13U exemptions, or manage multi-generational wealth, AAMA.io empowers your office to move faster, smarter, and with less operational friction.</p>
-      <h3> Ready to modernize your business operations in Singapore?</h3>
-      <p> Book a Demo with AAMA.io and discover how we can help you digitize fund operations, support compliance, and manage your wealth more effectively.Prefer to talk directly? Contact our experts to build your custom fund operation setup.</p>
-
-
-      `,
+      <h3>Where software helps</h3>
+      <p>Automation is most useful for the repetitive parts: capturing statements, reconciling holdings and producing consistent reports. The decisions on structure and tax stay with your advisers.</p>
+      <p>aama.io supports multi-entity books and the records those tests depend on. See the <a href="/solutions/family-offices">family offices page</a>, or <a href="/contact?inquiryType=family-office&from=blog-family-office">talk to us</a> about your structure. We are software, not a licensed administrator, and we do not give legal or tax advice.</p>
+    `,
     author: 'Pragati Adhikari',
     authorRole: 'Chief Marketing Officer',
     authorImage: '/team/prashant-chaulagain.jpg',
     coverImage: '/images/family-office-blog.png',
     publishedDate: '2025-07-22',
     readTime: '5 min',
-    categories: ['Fund Administration', 'Operations', 'Family Offices']
+    categories: ['Fund Administration', 'Operations', 'Family Offices'],
+    faqs: [
+      { q: 'Does aama.io replace my fund administrator or tax adviser?', a: 'No. It is software that holds the records and reports. Licensing, legal and tax decisions belong with qualified professionals.' },
+    ]
   },
   {
     id: '13',
-    title: 'How Modern Private Equity Software is Transforming the Industry in 2025: A Revolution in Private Equity Fund Administration',
+    title: 'Private Equity Fund Administration Software: What to Look For in 2026',
     slug: 'transforming-fund-operations-of-private-equity',
-    excerpt: 'Discover how aama.io simplify reduce operational overhead and focus on investment decisions in family offices in Singapore.',
+    excerpt: 'A checklist for choosing PE fund administration software: capital calls, waterfalls, accounting, LP reporting and how well they connect.',
     content: `
-      <p>The private equity industry is experiencing a major shift toward digital transformation. PE fund administration has evolved from manual, paper-based processes to sophisticated digital fund administration tools that automate operations and improve accuracy. As we move through 2025, private equity software solutions are becoming essential for firms looking to stay competitive and efficient.
+      <p>Private equity funds have specific work that general accounting tools do not cover: commitments, capital calls, preferred returns and carry. When comparing software, test it against how your fund actually operates.</p>
 
-Fund managers who continue relying on outdated systems find themselves at a significant disadvantage. The modern private equity software offers comprehensive solutions that address everything from fund accounting to investor relations, making it easier than ever to manage complex fund operations.
-In this blog, we’ll explore how AAMA.io addresses the unique challenges faced by single and multi-family offices, and how it simplifies compliance, reporting, co-investment tracking, and fund structuring, all while aligning with Singapore's regulatory framework and tax incentives like Section 13O and 13U.
-</p>
-      
-      <h3>The Current State of PE Fund Administration.</h3>
-      
-      <p>Today's private equity landscape is more complex than ever before. Fund managers oversee multiple investment vehicles, manage relationships with numerous limited partners, and navigate increasingly complex regulatory requirements. Traditional fund accounting automation has become a necessity rather than a luxury.
-
-The average private equity firm manages between 3-8 active funds simultaneously, each with unique structures, reporting requirements, and investor bases. This complexity has made manual processes not just inefficient, but practically impossible to manage effectively.
-
-Modern private equity softwares address these challenges by providing integrated solutions that handle multiple aspects of fund administration from a single dashboard. These systems eliminate the need for multiple software solutions and reduce the risk of errors that come with manual data entry and reconciliation.</p>
-
-      <h3>Legacy Systems vs Modern Fund Platforms.</h3>
-      
-      <p>The difference between legacy systems vs modern fund softwares is striking. Traditional systems often require significant manual intervention, lack integration capabilities, and provide limited real-time reporting functionality.</p>
-      <p>Characteristics of Legacy Systems:</p>
-      <ol>
-        <li>Manual data entry and reconciliation processes.</li>
-        <li>Limited integration with third-party systems.</li>
-        <li>Batch processing that delays reporting.</li>
-        <li>Inflexible reporting formats.</li>
-        <li><High maintenance costs.</li>    
-        <li>Limited scalability.</li>
-        <li><Security vulnerabilities due to outdated infrastructure.</li>   
-        </ol>
-      
-      <h3>Modern Fund Platform Advantages:</h3>
-      <p>Fund operations softwares today offer real-time processing, automated workflows, and comprehensive integration capabilities. These systems provide fund managers with instant access to critical information and enable them to make informed decisions quickly.
-
-          Modern softwares typically include cloud-based infrastructure, which provides better security, automatic updates, and reduced IT overhead. The digital fund stack approach allows firms to customize their technology solutions while maintaining consistent integration between different components.
-        </p>
-      <h4>1. Benefits of Fund Automation Tools. </h4>
-     
-      <p>The benefits of fund automation tools extend far beyond simple time savings. These systems transform how private equity firms operate, providing measurable improvements in efficiency, accuracy, and compliance.</p>
-      
-      <h4>2.Operational Efficiency</h4>
-     
-      <p>Automation reduces the time required for routine tasks by up to 80%. Automated fund workflows handle repetitive processes such as data collection, validation, and report generation without human intervention. This allows staff to focus on higher-value activities such as analysis and strategy development.</p>
-  
-      <h4>3. Improved Accuracy.</h4>
-     
-      <p> Manual processes are prone to human error, which can have significant consequences in fund administration. Automated systems eliminate most data entry errors and provide built-in validation rules that catch inconsistencies before they become problems.</p>
-      
-      <h4>4. Enhanced Compliance.</h4>
-      <p>Fund compliance software ensures that all regulatory requirements are met consistently. These systems automatically track compliance deadlines, generate required reports, and maintain audit trails that satisfy regulatory requirements.</p>
-      
-      <h4>5. Better Investor Relations.</h4>
-     
-      <p>LP reporting automation capabilities enable fund managers to provide investors with timely, accurate, and professional reports. Modern systems can generate customized reports for different investor types and deliver them automatically according to predetermined schedules.</p>
-
-     
-      <h3> Key Features of Modern Private Equity Platforms.</h3>
-      
-      <p>Contemporary private equity fund administration software includes several essential features that distinguish it from older systems.</p>
-      <h4>Fund Performance Dashboards.</h4>
-      <p>Fund performance dashboards provide real-time visibility into key metrics across all funds. These dashboards typically include.</p>
+      <h3>The checklist</h3>
       <ul>
-        <li> Portfolio company performance metrics.</li>
-        <li>Fund-level returns and distributions.</li>
-        <li>Cash flow projections.</li>
-        <li>Benchmark comparisons.</li>
-        <li>Risk analytics.</li>
+        <li><strong>Capital calls and distributions:</strong> pro rata allocation, notices and payment tracking per investor.</li>
+        <li><strong>Waterfalls:</strong> American and European structures, preferred return, catch-up and clawback. Try our <a href="/tools/waterfall">waterfall calculator</a> with your own terms.</li>
+        <li><strong>Fund accounting:</strong> a ledger and NAV under IFRS, not a separate spreadsheet.</li>
+        <li><strong>LP reporting:</strong> a portal and statements that draw from the same records.</li>
+        <li><strong>Multiple vehicles:</strong> feeders, SPVs and sub-funds without separate tools for each.</li>
+        <li><strong>Support for your region:</strong> in Singapore, that includes VCC structures and MAS-aligned reporting.</li>
       </ul>
-      <h4>Integrated Accounting.</h4>
-      <p>Modern softwares include comprehensive fund accounting automation that handles complex partnership accounting requirements. These systems manage capital calls, distributions, carry calculations, and fee computations automatically.</p>
 
-      <h4>Document Administration.</h4>
-      <p>Digital document administration systems organize and secure all fund-related documents, making them easily accessible to authorized users while maintaining proper security controls.</p>
-      
-      <h4>Workflow Administration.</h4>
-      <p>Automated fund workflows guide users through complex processes, ensuring that all required steps are completed and approved by appropriate personnel.</p>
-      
-      <h3>How to Digitize Private Equity Workflows.</h3>
-      <p>Understanding how to digitize private equity workflows is crucial for firms looking to modernize their operations. The digitization process involves several key steps.</p>
-      
-      <h4>Assessment and Planning.</h4>
-      <p>Begin by mapping current workflows and identifying pain points. This assessment should include input from all stakeholders, including fund managers, operations staff, and IT personnel.</p>
-      
-      <h4>System Selection.</h4>
-      <p>Choose a modern private equity software that aligns with your firm's specific needs. Consider factors such as fund size, investment strategy, and regulatory requirements when evaluating options.</p>
-      
-      <h4>Data Migration.</h4>
-      <p>Plan carefully for data migration from legacy systems. This process often reveals data quality issues that need to be addressed before moving to the new software.</p>
-      
-      <h4>Training and Change Administration.</h4>
-      <p>Successful digitization requires comprehensive training and change administration. Users need to understand not just how to use the new system, but why the changes benefit them and the organization.</p>
-      
-      <h4>Continuous Improvement.</h4>
-      <p>Digital transformation is an ongoing process. Regular reviews and updates ensure that the system continues to meet evolving needs and takes advantage of new capabilities.</p>
-      
-      <h3>Choosing the Right PE Fund Software.</h3>
-      <p>Choosing the right PE fund software requires careful consideration of multiple factors. The decision impacts not just current operations, but also the firm's ability to scale and adapt to future requirements.</p>
-      
-      <h4>Evaluation Criteria.</h4>
-      <p>When evaluating digital fund administration tools, consider:</p>
-      <p>Functionality: Does the system handle all required processes?</br>
-          Integration: Can it connect with existing systems and data sources?<.br>
-          Scalability: Will it grow with your firm?</br>
-          Security: Does it meet industry security standards?</br>
-          Support: What level of ongoing support is provided?</br>
-          Cost: What are the total ownership costs?</br>
-        </p>
+      <h3>Questions to ask any vendor</h3>
+      <p>Which parts are native and which are add-ons? How are side-letter terms handled at month-end? What does implementation look like, and who does the work? How is pricing set as the fund count grows?</p>
 
-      <h4>Vendor Assessment.</h4>
-      <p>Look for vendors with proven experience in private equity. The best fund operations software providers understand the unique requirements of PE firms and can provide relevant references and case studies.</p>
-      
-      <h4>Implementation Considerations.</h4>
-      <p>Consider the implementation timeline and resource requirements. Some systems can be deployed quickly, while others require extensive customization and integration work.</p>
-      
-      <h3>Regional Spotlight: VC Fund Administration Singapore.</h3>
-      <p>Singapore has emerged as a major hub for venture capital and private equity activity in Asia. VC fund administration Singapore presents unique opportunities and challenges that influence technology adoption.</p>
-      
-      <h4>Regulatory Environment.</h4>
-      <p>Singapore's regulatory framework supports innovation while maintaining investor protection. The Monetary Authority of Singapore has created clear guidelines for fund administration that modern softwares help firms comply with automatically.</p>
-      
-      <h4>Market Characteristics.</h4>
-      <p>The Singapore market includes both domestic and international investors, requiring systems that can handle multiple currencies, languages, and reporting requirements. Digital fund administration tools provide the flexibility needed to serve this diverse investor base.</p>
-      
-      <h4>Technology Adoption.</h4>
-      <p>Singapore-based funds have been early adopters of financial technology. Many firms use cloud-based private equity software 2025 solutions that provide global accessibility while meeting local regulatory requirements.</p>
-      
-      <h3>Fund Accounting for Family Offices .</h3>
-      <p>Fund accounting for family offices requires specialized capabilities that differ from traditional private equity fund accounting. Family offices often manage multiple investment vehicles and require more personalized reporting and service.</p>
-
-      <h4>Unique Requirements.</h4>
-      <p>Family offices typically need:</p>
-      <ul>
-        <li>Consolidated reporting across multiple entities</li>
-        <li> Tax-efficient structuring support</li>
-        <li> Estate planning integration</li>
-        <li>Personalized investment reporting</li>
-        <li> Multi-generational account administration</li>
-      </ul>
-      
-      <h3>Security in Digital Fund Administration .</h3>
-      <p>Secure fund administration for private equity firms requires strong cybersecurity measures. Modern softwares implement multiple layers of security to protect sensitive financial and investor data.</p>
-      
-      <h4>Security Features.</h4>
-      <p>Key security capabilities include:</p>
-      <ul>
-        <li>Multi-factor authentication</li>
-        <li>Data encryption at rest and in transit</li>
-        <li>Role-based access controls</li>
-        <li>Audit logging and monitoring</li>
-        <li>Regular security assessments</li>
-        <li>Disaster recovery planning</li>
-      </ul>
-      
-      <h4>Compliance Requirements.</h4>
-      <p>Fund compliance software must meet various regulatory requirements, including data protection laws, financial regulations, and industry standards such as SOC 2 Type II.</p>
-      
-      <h3>Future Trends in Fund Technology:</h3>
-      <p>The future of private equity software 2025 includes several emerging trends:</p>
-      
-      <h4>Artificial Intelligence.</h4>
-      <p>AI capabilities are being integrated into fund administration softwares to provide predictive analytics, automated data validation, and intelligent reporting.</p>
-      
-      <h4>Blockchain Technology.</h4>
-      <p>Blockchain offers potential improvements in transparency, security, and efficiency for fund administration processes.</p>
-       
-      <h4>Enhanced Analytics.</h4>
-      <p>Advanced analytics capabilities provide deeper insights into fund performance, market trends, and operational efficiency.</p>
-      
-      <h4>Mobile Accessibility.</h4>
-      <p>Mobile-first design ensures that fund managers can access critical information and approve transactions from anywhere.</p>
-      
-      <h3> Conclusion.</h3>
-      <p>The transformation of PE fund administration through modern technology represents a fundamental shift in how private equity firms operate. Digital fund administration tools provide significant advantages in efficiency, accuracy, and scalability that are essential for success in today's competitive environment.
-
-Firms that embrace fund accounting automation and modern private equity softwares position themselves for sustainable growth and improved investor satisfaction. The key is selecting the right technology partner and implementing solutions that align with specific business requirements.
-
-As we continue through 2025, the gap between firms using modern technology and those relying on legacy systems will only widen. The time to act is now – evaluate your current systems, identify improvement opportunities, and begin your digital transformation journey.
-
-</p>
-      <h3> Ready to modernize your business operations in Singapore?</h3>
-      <p> Book a Demo with AAMA.io and discover how we can help you digitize fund operations, support compliance, and manage your wealth more effectively.Prefer to talk directly? Contact our experts to build your custom fund operation setup.</p>
-
-
-      `,
+      <h3>Where aama.io fits</h3>
+      <p>aama.io is aimed at mid-market managers and the administrators who serve them, without enterprise complexity or pricing. See the <a href="/solutions/vc-pe-firms">VC / PE firms page</a>, our <a href="/alternatives/best-fund-administration-software">comparison of fund administration software</a>, or <a href="/pricing">pricing</a>.</p>
+    `,
     author: 'Pragati Adhikari',
     authorRole: 'Chief Marketing Officer',
     authorImage: '/team/prashant-chaulagain.jpg',
     coverImage: '/fund-types/reit.jpg',
     publishedDate: '2025-07-30',
     readTime: '5 min',
-    categories: ['Fund Administration', 'Private Equity', 'Family Offices']
+    categories: ['Fund Administration', 'Private Equity', 'Family Offices'],
+    faqs: [
+      { q: 'What is the main difference between PE fund administration software and general accounting software?', a: 'PE software understands commitments, capital calls, waterfalls and LP reporting. General accounting tools need those calculations rebuilt by hand.' },
+      { q: 'How much does PE fund administration software cost?', a: 'Fund manager subscriptions at aama.io run from USD 625 to 5,000 per month by fund type and AUM. See the pricing page for details.' },
+    ]
   },
   {
     id: '14',
     title: 'American vs European Waterfalls: How Carry Timing Changes What LPs Keep',
     slug: 'american-vs-european-waterfall',
-    excerpt: 'Deal-by-deal or whole-fund? The two distribution waterfall structures pay the GP carried interest at very different times — and the gap is real money for LPs. Here is how they differ, with a worked example.',
+    excerpt: 'Deal-by-deal or whole-fund? The two distribution waterfall structures pay the GP carried interest at very different times, and the gap is real money for LPs. Here is how they differ, with a worked example.',
     content: `
-      <p>Few terms in a limited partnership agreement matter more to a limited partner's net return than the shape of the <strong>distribution waterfall</strong> — and specifically whether it is <strong>American (deal-by-deal)</strong> or <strong>European (whole-fund)</strong>. The two structures eventually split the same profit using the same carry percentage, but they pay the general partner at very different times. That timing difference creates clawback risk and can quietly cost LPs millions.</p>
+      <p>Few terms in a limited partnership agreement matter more to a limited partner's net return than the shape of the <strong>distribution waterfall</strong>, and specifically whether it is <strong>American (deal-by-deal)</strong> or <strong>European (whole-fund)</strong>. The two structures eventually split the same profit using the same carry percentage, but they pay the general partner at very different times. That timing difference creates clawback risk and can quietly cost LPs millions.</p>
 
       <h3>What a distribution waterfall does</h3>
 
       <p>A waterfall sets the order in which a fund's cash is paid out between LPs and the GP. The standard tiers are:</p>
 
       <ol>
-        <li><strong>Return of capital</strong> — LPs get their invested capital back first.</li>
-        <li><strong>Preferred return (hurdle)</strong> — LPs receive a minimum annual return, often 8%.</li>
-        <li><strong>GP catch-up</strong> — the GP receives a larger share until it has earned its full carry on profits above capital.</li>
-        <li><strong>Carried interest split</strong> — the remaining profit is split, commonly 80% to LPs and 20% to the GP.</li>
+        <li><strong>Return of capital</strong>: LPs get their invested capital back first.</li>
+        <li><strong>Preferred return (hurdle)</strong>: LPs receive a minimum annual return, often 8%.</li>
+        <li><strong>GP catch-up</strong>: the GP receives a larger share until it has earned its full carry on profits above capital.</li>
+        <li><strong>Carried interest split</strong>: the remaining profit is split, commonly 80% to LPs and 20% to the GP.</li>
       </ol>
 
       <p>The American and European structures agree on these tiers. Where they differ is the <em>scope</em> over which they are applied.</p>
 
       <h3>European (whole-fund) waterfall</h3>
 
-      <p>In a European waterfall, carried interest is calculated across the <strong>entire fund</strong>. The GP earns no carry until <em>all</em> of the fund's drawn capital and preferred return have been returned to LPs. Because every deal — winners and losers — is netted together first, the GP can never be paid carry on an early winner that is later wiped out by a loss elsewhere. This is the LP-friendly structure and the market standard for most institutional private equity funds.</p>
+      <p>In a European waterfall, carried interest is calculated across the <strong>entire fund</strong>. The GP earns no carry until <em>all</em> of the fund's drawn capital and preferred return have been returned to LPs. Because every deal, winners and losers, is netted together first, the GP can never be paid carry on an early winner that is later wiped out by a loss elsewhere. This is the LP-friendly structure and the market standard for most institutional private equity funds.</p>
 
       <h3>American (deal-by-deal) waterfall</h3>
 
-      <p>In an American waterfall, carried interest is calculated <strong>deal by deal</strong>. As each profitable investment exits, the GP takes its carry on that deal's profit immediately — without waiting for the rest of the fund to return capital. This improves the GP's cash-flow timing and is more common in US real estate and some venture structures. The catch: if later deals lose money, the GP may have already been paid carry it did not ultimately earn.</p>
+      <p>In an American waterfall, carried interest is calculated <strong>deal by deal</strong>. As each profitable investment exits, the GP takes its carry on that deal's profit immediately, without waiting for the rest of the fund to return capital. This improves the GP's cash-flow timing and is more common in US real estate and some venture structures. The catch: if later deals lose money, the GP may have already been paid carry it did not ultimately earn.</p>
 
       <h3>The clawback problem</h3>
 
-      <p>Because deal-by-deal carry is taken before losers are netted off, the GP can end up <strong>over-distributed</strong> at the end of a fund's life. The <strong>clawback provision</strong> exists to fix this — it obliges the GP to return excess carry. But clawbacks are hard to enforce in practice: the cash may already have been taxed and distributed to individuals who have since left. That enforcement risk is exactly why LPs prefer the European structure.</p>
+      <p>Because deal-by-deal carry is taken before losers are netted off, the GP can end up <strong>over-distributed</strong> at the end of a fund's life. The <strong>clawback provision</strong> exists to fix this, it obliges the GP to return excess carry. But clawbacks are hard to enforce in practice: the cash may already have been taxed and distributed to individuals who have since left. That enforcement risk is exactly why LPs prefer the European structure.</p>
 
       <h3>A worked example</h3>
 
-      <p>Take a fund with four equal $25M deals exiting at 3.0x, 1.8x, 0.6x and 2.2x, an 8% preferred return over a 5-year hold and 20% carry. Run those same deals through both structures and the GP earns roughly <strong>$20M of carry under the American waterfall but only $18M under the European</strong> — a ~$2M gap that comes straight out of LP pockets, created entirely by the loss-making deal not being netted against the winners before carry was paid.</p>
+      <p>Take a fund with four equal $25M deals exiting at 3.0x, 1.8x, 0.6x and 2.2x, an 8% preferred return over a 5-year hold and 20% carry. Run those same deals through both structures and the GP earns roughly <strong>$20M of carry under the American waterfall but only $18M under the European</strong>, a ~$2M gap that comes straight out of LP pockets, created entirely by the loss-making deal not being netted against the winners before carry was paid.</p>
 
-      <p>You can reproduce this exact comparison — and test your own deals, hurdle and carry — with our free <a href="/tools/waterfall-comparator">American vs European Waterfall Comparator</a>. To model a single fund's full four-tier waterfall with catch-up and clawback, use the <a href="/tools/waterfall">Distribution Waterfall Calculator</a>, and to see how fees and carry combine over a fund's life, the <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a>.</p>
+      <p>You can reproduce this exact comparison, and test your own deals, hurdle and carry, with our free <a href="/tools/waterfall-comparator">American vs European Waterfall Comparator</a>. To model a single fund's full four-tier waterfall with catch-up and clawback, use the <a href="/tools/waterfall">Distribution Waterfall Calculator</a>, and to see how fees and carry combine over a fund's life, the <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a>.</p>
 
       <h3>Which should you negotiate for?</h3>
 
-      <p>If you are an LP, a European whole-fund waterfall with a well-enforced clawback (ideally backed by an escrow or a GP guarantee) protects you from paying carry on profits the fund never actually delivered. If you are a GP, deal-by-deal carry improves your team's economics and retention — but expect LPs to push back, and expect the clawback and escrow terms to be heavily negotiated.</p>
+      <p>If you are an LP, a European whole-fund waterfall with a well-enforced clawback (ideally backed by an escrow or a GP guarantee) protects you from paying carry on profits the fund never actually delivered. If you are a GP, deal-by-deal carry improves your team's economics and retention, but expect LPs to push back, and expect the clawback and escrow terms to be heavily negotiated.</p>
 
-      <p>Whatever side of the table you sit on, model the cash flows before you sign. The structure is not an academic detail — it is one of the largest single drivers of who keeps the upside.</p>
+      <p>Whatever side of the table you sit on, model the cash flows before you sign. The structure is not an academic detail, it is one of the largest single drivers of who keeps the upside.</p>
 
       <p><strong>Try the <a href="/tools/waterfall-comparator">waterfall comparator</a> with your own numbers, or <a href="/contact">talk to our team</a> about modelling your fund's economics.</strong></p>
     `,
@@ -982,39 +418,39 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '15',
     title: 'TVPI, DPI, RVPI and IRR: The Four Numbers Every LP Uses to Judge a Fund',
     slug: 'tvpi-dpi-rvpi-irr-explained',
-    excerpt: 'A fund’s performance comes down to four metrics — IRR plus the TVPI, DPI and RVPI multiples. Here is what each one means, how they relate, and what “good” looks like.',
+    excerpt: 'A fund’s performance comes down to four metrics, IRR plus the TVPI, DPI and RVPI multiples. Here is what each one means, how they relate, and what “good” looks like.',
     content: `
-      <p>Ask any limited partner how a fund is doing and you will hear four acronyms: <strong>IRR, TVPI, DPI and RVPI</strong>. Together they answer two different questions — <em>how much value has the fund created?</em> and <em>how fast?</em> — and you need both to judge performance fairly. Here is what each metric means and how they fit together.</p>
+      <p>Ask any limited partner how a fund is doing and you will hear four acronyms: <strong>IRR, TVPI, DPI and RVPI</strong>. Together they answer two different questions, <em>how much value has the fund created?</em> and <em>how fast?</em>, and you need both to judge performance fairly. Here is what each metric means and how they fit together.</p>
 
       <h3>The multiples: TVPI, DPI and RVPI</h3>
 
-      <p>All three multiples are measured against <strong>paid-in capital</strong> — the cash LPs have actually contributed via capital calls.</p>
+      <p>All three multiples are measured against <strong>paid-in capital</strong>, the cash LPs have actually contributed via capital calls.</p>
 
       <ul>
-        <li><strong>DPI (Distributions to Paid-In)</strong> — realised cash returned to LPs divided by paid-in capital. A DPI of 1.0x means the fund has returned everything LPs put in; above 1.0x is pure realised profit. DPI is the "money in the bank" number.</li>
-        <li><strong>RVPI (Residual Value to Paid-In)</strong> — the fund's remaining net asset value (unrealised holdings) divided by paid-in capital. This is value still on paper.</li>
-        <li><strong>TVPI (Total Value to Paid-In)</strong> — total value, realised plus unrealised, divided by paid-in. It is simply <strong>TVPI = DPI + RVPI</strong>.</li>
+        <li><strong>DPI (Distributions to Paid-In)</strong>: realised cash returned to LPs divided by paid-in capital. A DPI of 1.0x means the fund has returned everything LPs put in; above 1.0x is pure realised profit. DPI is the "money in the bank" number.</li>
+        <li><strong>RVPI (Residual Value to Paid-In)</strong>: the fund's remaining net asset value (unrealised holdings) divided by paid-in capital. This is value still on paper.</li>
+        <li><strong>TVPI (Total Value to Paid-In)</strong>: total value, realised plus unrealised, divided by paid-in. It is simply <strong>TVPI = DPI + RVPI</strong>.</li>
       </ul>
 
       <p>So a fund at 2.4x TVPI made up of 1.5x DPI and 0.9x RVPI has returned 1.5x in cash and is holding another 0.9x in unrealised NAV.</p>
 
       <h3>The rate of return: IRR</h3>
 
-      <p>Multiples ignore time — a 2.0x in three years is far better than a 2.0x in ten. <strong>IRR (internal rate of return)</strong> fixes that. It is the money-weighted annual return that accounts for exactly <em>when</em> each capital call and distribution happened, with the current NAV treated as a final inflow. Because fund cash flows are irregular, it is calculated as an <strong>XIRR</strong> over dated flows.</p>
+      <p>Multiples ignore time, a 2.0x in three years is far better than a 2.0x in ten. <strong>IRR (internal rate of return)</strong> fixes that. It is the money-weighted annual return that accounts for exactly <em>when</em> each capital call and distribution happened, with the current NAV treated as a final inflow. Because fund cash flows are irregular, it is calculated as an <strong>XIRR</strong> over dated flows.</p>
 
       <h3>Why you need both</h3>
 
-      <p>IRR and TVPI can tell different stories. A fund can post a high IRR by returning capital quickly yet end with a modest TVPI; another can grind out a high TVPI over a decade with an unremarkable IRR. Sophisticated LPs read them together — and watch <strong>DPI</strong> especially closely, because unrealised RVPI is only an estimate until it is sold. In a slow exit environment, "TVPI is fine but where is the DPI?" becomes the question that matters.</p>
+      <p>IRR and TVPI can tell different stories. A fund can post a high IRR by returning capital quickly yet end with a modest TVPI; another can grind out a high TVPI over a decade with an unremarkable IRR. Sophisticated LPs read them together, and watch <strong>DPI</strong> especially closely, because unrealised RVPI is only an estimate until it is sold. In a slow exit environment, "TVPI is fine but where is the DPI?" becomes the question that matters.</p>
 
       <h3>What does "good" look like?</h3>
 
-      <p>It depends on strategy and vintage, but as a rough guide, mature buyout funds often show median net IRRs in the mid-teens, with top-quartile funds well above 20% and TVPIs north of 2.0x. Venture has far wider dispersion. The only fair comparison is against funds of the same <strong>vintage year</strong> and strategy — which is why benchmarks report quartiles rather than a single average.</p>
+      <p>It depends on strategy and vintage, but as a rough guide, mature buyout funds often show median net IRRs in the mid-teens, with top-quartile funds well above 20% and TVPIs north of 2.0x. Venture has far wider dispersion. The only fair comparison is against funds of the same <strong>vintage year</strong> and strategy, which is why benchmarks report quartiles rather than a single average.</p>
 
       <h3>Calculate and benchmark your own</h3>
 
-      <p>You can compute all four metrics from your fund's cash flows — with a full XIRR and a J-curve — using our free <a href="/tools/irr-tvpi-dpi-calculator">IRR, TVPI, DPI &amp; RVPI Calculator</a>. To see which quartile your net IRR lands in versus vintage peers, use the <a href="/tools/vintage-benchmarker">Fund Vintage Benchmarker</a>, and to understand how fees and carry erode the gross-to-net gap, the <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a>.</p>
+      <p>You can compute all four metrics from your fund's cash flows, with a full XIRR and a J-curve, using our free <a href="/tools/irr-tvpi-dpi-calculator">IRR, TVPI, DPI &amp; RVPI Calculator</a>. To see which quartile your net IRR lands in versus vintage peers, use the <a href="/tools/vintage-benchmarker">Fund Vintage Benchmarker</a>, and to understand how fees and carry erode the gross-to-net gap, the <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a>.</p>
 
-      <p>Get comfortable with these four numbers and you can read any fund's performance in seconds — and spot the difference between a fund that has truly delivered and one that is still hoping its NAV holds up.</p>
+      <p>Get comfortable with these four numbers and you can read any fund's performance in seconds, and spot the difference between a fund that has truly delivered and one that is still hoping its NAV holds up.</p>
 
       <p><strong>Run your own cash flows through the <a href="/tools/irr-tvpi-dpi-calculator">IRR / TVPI / DPI calculator</a>, or <a href="/contact">book a demo</a> to see live fund performance reporting in aama.io.</strong></p>
     `,
@@ -1030,7 +466,7 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '16',
     title: 'How to Set Up a VCC in Singapore (2026): Structure, Cost and Timeline',
     slug: 'how-to-set-up-a-vcc-singapore',
-    excerpt: 'A practical 2026 guide to the Singapore Variable Capital Company (VCC) — umbrella vs standalone structure, the service providers you must appoint, realistic set-up and annual costs, and how long incorporation actually takes.',
+    excerpt: 'A practical 2026 guide to the Singapore Variable Capital Company (VCC), umbrella vs standalone structure, the service providers you must appoint, realistic set-up and annual costs, and how long incorporation actually takes.',
     content: `
       <p>The <strong>Variable Capital Company (VCC)</strong> is now the default fund structure in Singapore. It is a corporate vehicle built specifically for investment funds: it can hold one or many sub-funds under a single legal entity, vary its capital without shareholder approval, and segregate the assets and liabilities of each sub-fund. For mid-market PE and VC managers, family offices and SPV deals, it has become the structure to understand before anything else.</p>
 
@@ -1043,25 +479,25 @@ As we continue through 2025, the gap between firms using modern technology and t
       <ul>
         <li><strong>Umbrella with sub-funds:</strong> one VCC can house multiple sub-funds, each with its own strategy, investors and assets, while sharing a single board and service-provider stack.</li>
         <li><strong>Ring-fencing:</strong> the assets and liabilities of each sub-fund are legally segregated, so one sub-fund's creditors cannot reach another's assets.</li>
-        <li><strong>Variable capital:</strong> shares can be issued and redeemed at net asset value without the capital-reduction process an ordinary company requires — which is how open-ended funds handle subscriptions and redemptions.</li>
+        <li><strong>Variable capital:</strong> shares can be issued and redeemed at net asset value without the capital-reduction process an ordinary company requires, which is how open-ended funds handle subscriptions and redemptions.</li>
       </ul>
 
       <h3>Umbrella or standalone?</h3>
 
-      <p>A <strong>standalone VCC</strong> holds a single fund. An <strong>umbrella VCC</strong> holds several sub-funds and lets you launch each new strategy as a sub-fund rather than a new entity — cheaper and faster per fund once the umbrella exists, because sub-funds share the board, secretary, administrator and auditor.</p>
+      <p>A <strong>standalone VCC</strong> holds a single fund. An <strong>umbrella VCC</strong> holds several sub-funds and lets you launch each new strategy as a sub-fund rather than a new entity, cheaper and faster per fund once the umbrella exists, because sub-funds share the board, secretary, administrator and auditor.</p>
 
-      <p>If you expect to run more than one strategy or vintage, the umbrella usually wins on cost and speed over time. If you are launching one fund and have no near-term plans for a second, a standalone is simpler. You can model the two side by side — cost, ring-fencing and set-up time — with our free <a href="/tools/vcc-comparator">Umbrella vs Standalone VCC Comparator</a>.</p>
+      <p>If you expect to run more than one strategy or vintage, the umbrella usually wins on cost and speed over time. If you are launching one fund and have no near-term plans for a second, a standalone is simpler. You can model the two side by side, cost, ring-fencing and set-up time, with our free <a href="/tools/vcc-comparator">Umbrella vs Standalone VCC Comparator</a>.</p>
 
       <h3>Who you must appoint</h3>
 
       <p>A VCC cannot operate alone. Before and after incorporation you will need:</p>
 
       <ol>
-        <li><strong>A permissible fund manager</strong> — an MAS-regulated manager (a CMS licence holder, a registered fund administration company, or a family-office arrangement). Use our <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> to see which regime fits your AUM and investor base.</li>
-        <li><strong>At least one Singapore-resident director</strong> — who must also be a director or qualified representative of the fund manager.</li>
+        <li><strong>A permissible fund manager</strong>: an MAS-regulated manager (a CMS licence holder, a registered fund administration company, or a family-office arrangement). Use our <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> to see which regime fits your AUM and investor base.</li>
+        <li><strong>At least one Singapore-resident director</strong>: who must also be a director or qualified representative of the fund manager.</li>
         <li><strong>A company secretary</strong> based in Singapore.</li>
         <li><strong>A fund administrator</strong> for NAV, capital accounts, investor servicing and books and records.</li>
-        <li><strong>An auditor</strong> — a Singapore-based auditor; VCC financial statements must be prepared under IFRS, SFRS(I) or US GAAP and audited.</li>
+        <li><strong>An auditor</strong>: a Singapore-based auditor; VCC financial statements must be prepared under IFRS, SFRS(I) or US GAAP and audited.</li>
       </ol>
 
       <h3>What it costs in 2026</h3>
@@ -1070,29 +506,29 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <ul>
         <li><strong>One-time set-up:</strong> a lean VCC with one sub-fund typically lands around <strong>S$50,000–125,000</strong> all-in, covering legal, structuring, incorporation and onboarding.</li>
-        <li><strong>Annual running cost:</strong> commonly <strong>S$40,000–100,000+</strong> for administration, director and secretarial fees, accounting, audit and filings — rising with the number of sub-funds and strategy complexity.</li>
+        <li><strong>Annual running cost:</strong> commonly <strong>S$40,000–100,000+</strong> for administration, director and secretarial fees, accounting, audit and filings, rising with the number of sub-funds and strategy complexity.</li>
       </ul>
 
       <p>Singapore has at times offered a <strong>VCC Grant Scheme</strong> co-funding up to 30% of qualifying set-up expenses (historically capped at S$30,000 per VCC, up to three VCCs per manager). Grant windows open and close, so confirm current availability with MAS before relying on it. To build your own line-item estimate by structure and manager route, use the <a href="/tools/vcc-cost-estimator">Singapore VCC Setup Cost Estimator</a>.</p>
 
       <h3>How long it takes</h3>
 
-      <p>Incorporation with ACRA is fast once papers are in order — often a couple of weeks. The schedule is usually set by the slower items around it: appointing and onboarding the fund manager (or securing a licensing arrangement), opening bank and custody accounts, and investor KYC/AML. A realistic end-to-end timeline for a first-time manager is measured in <strong>weeks to a few months</strong>, with bank account opening frequently the critical path.</p>
+      <p>Incorporation with ACRA is fast once papers are in order, often a couple of weeks. The schedule is usually set by the slower items around it: appointing and onboarding the fund manager (or securing a licensing arrangement), opening bank and custody accounts, and investor KYC/AML. A realistic end-to-end timeline for a first-time manager is measured in <strong>weeks to a few months</strong>, with bank account opening frequently the critical path.</p>
 
       <h3>Tax incentives sit on top</h3>
 
-      <p>A VCC is a structure, not a tax exemption. To exempt qualifying fund income from Singapore tax, the fund applies for an incentive — typically <strong>Section 13O or 13U</strong> — each with its own AUM, headcount and local-spend conditions. We cover the differences in <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</p>
+      <p>A VCC is a structure, not a tax exemption. To exempt qualifying fund income from Singapore tax, the fund applies for an incentive, typically <strong>Section 13O or 13U</strong>, each with its own AUM, headcount and local-spend conditions. We cover the differences in <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</p>
 
       <h3>Common mistakes</h3>
 
       <ul>
-        <li>Treating the VCC as a tax scheme in itself — it is not; you still apply for 13O/13U separately.</li>
-        <li>Underestimating bank-account timelines — start this early.</li>
+        <li>Treating the VCC as a tax scheme in itself, it is not; you still apply for 13O/13U separately.</li>
+        <li>Underestimating bank-account timelines, start this early.</li>
         <li>Choosing standalone when an umbrella would have been cheaper across the strategies you actually intend to launch.</li>
         <li>Forgetting that the fund manager must be MAS-regulated before the VCC can operate.</li>
       </ul>
 
-      <p><em>This guide is general information, not tax or legal advice. Fees and requirements reflect ACRA and MAS rules as understood in 2026 and change over time — confirm the current position with MAS, ACRA and a licensed adviser before acting.</em></p>
+      <p><em>This guide is general information, not tax or legal advice. Fees and requirements reflect ACRA and MAS rules as understood in 2026 and change over time, confirm the current position with MAS, ACRA and a licensed adviser before acting.</em></p>
 
       <p><strong>Modelling a VCC launch? Start with the <a href="/tools/vcc-cost-estimator">VCC Setup Cost Estimator</a> and the <a href="/tools/vcc-comparator">structure comparator</a>, or <a href="/contact">talk to our team</a> about running the fund on aama.io once it is live.</strong></p>
     `,
@@ -1108,9 +544,9 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '17',
     title: 'Section 13O vs 13U (2026): Singapore Fund & Family Office Tax Incentives Explained',
     slug: 'section-13o-vs-13u-singapore',
-    excerpt: 'The 13O and 13U schemes exempt qualifying Singapore fund income from tax — but the AUM thresholds, headcount, local-spend and Singapore-investment conditions differ. Here is how the two compare in 2026, and which fits.',
+    excerpt: 'The 13O and 13U schemes exempt qualifying Singapore fund income from tax, but the AUM thresholds, headcount, local-spend and Singapore-investment conditions differ. Here is how the two compare in 2026, and which fits.',
     content: `
-      <p>Two tax-incentive schemes sit at the centre of almost every Singapore fund and family-office structure: <strong>Section 13O</strong> and <strong>Section 13U</strong> of the Income Tax Act 1947. Both exempt qualifying income of a fund vehicle managed by a Singapore-based fund manager from Singapore tax. The difference is in the conditions — and getting the choice wrong is expensive.</p>
+      <p>Two tax-incentive schemes sit at the centre of almost every Singapore fund and family-office structure: <strong>Section 13O</strong> and <strong>Section 13U</strong> of the Income Tax Act 1947. Both exempt qualifying income of a fund vehicle managed by a Singapore-based fund manager from Singapore tax. The difference is in the conditions, and getting the choice wrong is expensive.</p>
 
       <h3>What the two schemes do</h3>
 
@@ -1135,7 +571,7 @@ As we continue through 2025, the gap between firms using modern technology and t
           <tr>
             <td>Fund vehicle</td>
             <td>Singapore-incorporated company or VCC</td>
-            <td>Flexible — onshore or offshore; supports umbrella VCCs and multiple funds</td>
+            <td>Flexible, onshore or offshore; supports umbrella VCCs and multiple funds</td>
           </tr>
           <tr>
             <td>Investment professionals</td>
@@ -1152,7 +588,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p>An investment professional means a portfolio manager, research analyst or trader earning more than S$3,500 a month and spending more than 50% of their time on the qualifying activity.</p>
 
-      <h3>Local business spending — tiered by fund size</h3>
+      <h3>Local business spending, tiered by fund size</h3>
 
       <p>Both schemes require a minimum amount of annual local business spending, tiered by AUM under the updated family-office framework:</p>
 
@@ -1164,11 +600,11 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>The Singapore investment requirement</h3>
 
-      <p>Family-office funds under these schemes must also keep capital working locally: at least <strong>10% of AUM or S$10 million, whichever is lower</strong>, invested in Singapore-based investments at any one time — including during the application. Eligible investments include Singapore equities, qualifying debt, funds distributed in Singapore and private-market investments into Singapore-incorporated companies.</p>
+      <p>Family-office funds under these schemes must also keep capital working locally: at least <strong>10% of AUM or S$10 million, whichever is lower</strong>, invested in Singapore-based investments at any one time, including during the application. Eligible investments include Singapore equities, qualifying debt, funds distributed in Singapore and private-market investments into Singapore-incorporated companies.</p>
 
       <h3>Substance: the physical office rule</h3>
 
-      <p>MAS requires the fund administration company to operate from <strong>physical commercial premises in Singapore</strong>. Virtual offices are not accepted and will result in rejection. This is part of a wider substance expectation — real people, real office, real local spend.</p>
+      <p>MAS requires the fund administration company to operate from <strong>physical commercial premises in Singapore</strong>. Virtual offices are not accepted and will result in rejection. This is part of a wider substance expectation, real people, real office, real local spend.</p>
 
       <h3>Which one fits?</h3>
 
@@ -1179,9 +615,9 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p>The scheme choice interacts with your structure decision. If you are still choosing a vehicle, read <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a>, and use the <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> to confirm which licensing regime your manager needs and the <a href="/tools/vcc-cost-estimator">VCC Setup Cost Estimator</a> to budget the structure.</p>
 
-      <p><em>This guide is general information, not tax or legal advice. Thresholds reflect MAS and IRAS requirements as understood in 2026 and are revised periodically — confirm the current conditions with MAS/IRAS and a licensed tax adviser before applying.</em></p>
+      <p><em>This guide is general information, not tax or legal advice. Thresholds reflect MAS and IRAS requirements as understood in 2026 and are revised periodically, confirm the current conditions with MAS/IRAS and a licensed tax adviser before applying.</em></p>
 
-      <p><strong>Building a 13O or 13U structure? <a href="/contact">Talk to our team</a> about running the fund — accounting, capital accounts and investor reporting — on aama.io once the incentive is in place.</strong></p>
+      <p><strong>Building a 13O or 13U structure? <a href="/contact">Talk to our team</a> about running the fund, accounting, capital accounts and investor reporting, on aama.io once the incentive is in place.</strong></p>
     `,
     author: 'Luis Lim',
     authorRole: 'Chief Operations Officer',
@@ -1195,33 +631,33 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '18',
     title: 'Fund Administration Licensing in Singapore (2026): VCFM, A/I LFMC and Retail LFMC',
     slug: 'singapore-fund-administration-licence',
-    excerpt: 'The RFMC regime closed to new applicants in 2024. Here is the 2026 map of Singapore fund administration licences — the VCFM route, the Accredited/Institutional LFMC and the Retail LFMC — with the capital, headcount and substance each requires.',
+    excerpt: 'The RFMC regime closed to new applicants in 2024. Here is the 2026 map of Singapore fund administration licences, the VCFM route, the Accredited/Institutional LFMC and the Retail LFMC, with the capital, headcount and substance each requires.',
     content: `
       <p>Anyone managing a fund out of Singapore must be licensed or registered by the Monetary Authority of Singapore (MAS). The regime changed in 2024, so a lot of older guidance is now wrong. This is the current 2026 picture for a boutique or mid-market manager.</p>
 
       <h3>The 2024 change: RFMC is gone</h3>
 
-      <p>The lighter-touch <strong>Registered Fund Administration Company (RFMC)</strong> regime <strong>closed to new applicants on 1 August 2024</strong>, and existing RFMCs transitioned to licensed status during the 2024 window. As of 2026, a new manager applies under the <strong>Licensed Fund Administration Company (LFMC)</strong> framework — or, if it only manages venture capital, under the simplified <strong>VCFM</strong> route. If a guide still tells you to "register as an RFMC", it is out of date.</p>
+      <p>The lighter-touch <strong>Registered Fund Administration Company (RFMC)</strong> regime <strong>closed to new applicants on 1 August 2024</strong>, and existing RFMCs transitioned to licensed status during the 2024 window. As of 2026, a new manager applies under the <strong>Licensed Fund Administration Company (LFMC)</strong> framework, or, if it only manages venture capital, under the simplified <strong>VCFM</strong> route. If a guide still tells you to "register as an RFMC", it is out of date.</p>
 
-      <h3>VCFM — the venture capital route</h3>
+      <h3>VCFM, the venture capital route</h3>
 
       <p>A manager that <em>solely</em> manages venture capital funds can apply as a <strong>Venture Capital Fund Manager (VCFM)</strong>, a simplified LFMC sub-regime with the lightest requirements:</p>
 
       <ul>
         <li><strong>Qualifying investments:</strong> the fund must invest at least 80% of committed capital in securities directly issued by unlisted business ventures incorporated no more than ten years at the time of first investment.</li>
-        <li><strong>No base capital and no risk-based capital requirement</strong> — the key advantage over an LFMC.</li>
+        <li><strong>No base capital and no risk-based capital requirement</strong>: the key advantage over an LFMC.</li>
         <li><strong>People:</strong> at least two directors (one full-time and Singapore-resident) and at least two full-time professionals resident in Singapore (who may include the directors).</li>
         <li><strong>Substance:</strong> a Singapore-incorporated company with a permanent, dedicated physical office.</li>
         <li><strong>Timeline:</strong> roughly four months; full AML/CFT obligations apply.</li>
       </ul>
 
-      <h3>Accredited/Institutional LFMC — the boutique default</h3>
+      <h3>Accredited/Institutional LFMC, the boutique default</h3>
 
       <p>The <strong>A/I LFMC</strong> is the licence most boutique and mid-market PE/VC managers hold. It permits fund administration for <strong>accredited and institutional investors only</strong> and carries a <strong>S$250,000 base capital</strong> requirement with risk-based capital of at least 120%. Outsourcing of functions is permitted, subject to the MAS outsourcing notice (SFA 04-N09).</p>
 
-      <h3>Retail LFMC — if you serve retail money</h3>
+      <h3>Retail LFMC, if you serve retail money</h3>
 
-      <p>A <strong>Retail LFMC</strong> may additionally serve retail investors. It requires <strong>S$500,000 base capital</strong> — rising to <strong>S$1 million</strong> where the manager runs a retail collective investment scheme — and carries heavier compliance, audit and disclosure expectations, with in-house compliance generally expected rather than outsourced.</p>
+      <p>A <strong>Retail LFMC</strong> may additionally serve retail investors. It requires <strong>S$500,000 base capital</strong>, rising to <strong>S$1 million</strong> where the manager runs a retail collective investment scheme, and carries heavier compliance, audit and disclosure expectations, with in-house compliance generally expected rather than outsourced.</p>
 
       <h3>At a glance</h3>
 
@@ -1238,11 +674,11 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>Which one fits?</h3>
 
-      <p>If you only run VC, the VCFM route is the lightest path. If you run PE, multi-strategy or want broader flexibility for accredited and institutional capital, the A/I LFMC is the standard choice. Only take on a Retail LFMC if your distribution genuinely includes retail investors — the capital and compliance step-up is significant. Our <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> maps your AUM and investor base to the likely regime.</p>
+      <p>If you only run VC, the VCFM route is the lightest path. If you run PE, multi-strategy or want broader flexibility for accredited and institutional capital, the A/I LFMC is the standard choice. Only take on a Retail LFMC if your distribution genuinely includes retail investors, the capital and compliance step-up is significant. Our <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> maps your AUM and investor base to the likely regime.</p>
 
-      <p>Licensing is one of three decisions that move together — structure, licence and tax incentive. See <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a> and <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>, or the full <a href="/blog/how-to-start-a-fund-singapore">roadmap to starting a fund in Singapore</a>.</p>
+      <p>Licensing is one of three decisions that move together, structure, licence and tax incentive. See <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a> and <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>, or the full <a href="/blog/how-to-start-a-fund-singapore">roadmap to starting a fund in Singapore</a>.</p>
 
-      <p><em>This guide is general information, not legal or regulatory advice. Requirements reflect MAS rules as understood in 2026 and change over time — confirm the current position with MAS and a licensed compliance adviser before applying.</em></p>
+      <p><em>This guide is general information, not legal or regulatory advice. Requirements reflect MAS rules as understood in 2026 and change over time, confirm the current position with MAS and a licensed compliance adviser before applying.</em></p>
 
       <p><strong>Planning your licence application? <a href="/tools/mas-licensing-estimator">Estimate your regime</a>, or <a href="/contact">talk to our team</a> about running the fund on aama.io once you are authorised.</strong></p>
     `,
@@ -1258,54 +694,54 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '19',
     title: 'IFRS 9 / SFRS(I) 9 for Funds: How Investment Funds Classify and Measure Financial Instruments',
     slug: 'ifrs-9-sfrs-i-9-fund-accounting',
-    excerpt: 'Most fund assets end up at fair value through profit or loss under IFRS 9 / SFRS(I) 9 — but the classification test, the fair-value hierarchy and the expected-credit-loss rules still decide how your NAV is struck. A practical primer for fund accountants and CFOs.',
+    excerpt: 'Most fund assets end up at fair value through profit or loss under IFRS 9 / SFRS(I) 9, but the classification test, the fair-value hierarchy and the expected-credit-loss rules still decide how your NAV is struck. A practical primer for fund accountants and CFOs.',
     content: `
-      <p>Singapore-domiciled funds report under <strong>SFRS(I) 9</strong>, the Singapore-equivalent of <strong>IFRS 9</strong>. The two are aligned, and together they govern how a fund classifies, measures and impairs its financial instruments — which is to say, how your net asset value is actually struck. Here is what fund accountants and CFOs need to hold in their heads.</p>
+      <p>Singapore-domiciled funds report under <strong>SFRS(I) 9</strong>, the Singapore-equivalent of <strong>IFRS 9</strong>. The two are aligned, and together they govern how a fund classifies, measures and impairs its financial instruments, which is to say, how your net asset value is actually struck. Here is what fund accountants and CFOs need to hold in their heads.</p>
 
       <h3>Classification: the two-part test</h3>
 
       <p>IFRS 9 classifies financial assets using two tests:</p>
 
       <ol>
-        <li><strong>Business model</strong> — are the assets held to collect contractual cash flows, held to collect and sell, or held for trading / managed on a fair-value basis?</li>
-        <li><strong>SPPI</strong> — are the contractual cash flows solely payments of principal and interest?</li>
+        <li><strong>Business model</strong>: are the assets held to collect contractual cash flows, held to collect and sell, or held for trading / managed on a fair-value basis?</li>
+        <li><strong>SPPI</strong>: are the contractual cash flows solely payments of principal and interest?</li>
       </ol>
 
       <p>The two combine into three measurement categories: <strong>amortised cost</strong>, <strong>fair value through other comprehensive income (FVOCI)</strong>, and <strong>fair value through profit or loss (FVTPL)</strong>.</p>
 
       <h3>For most funds, the answer is FVTPL</h3>
 
-      <p>Because a typical PE, VC or hedge fund manages its portfolio on a fair-value basis and reports performance to LPs on that basis, the great majority of its instruments fall into <strong>FVTPL</strong>. Equity investments are measured at fair value by default (the FVOCI election exists but is rarely used by funds, since it bars recycling gains to profit or loss). Where a fund holds debt instruments to collect contractual cash flows — certain private credit or bond positions — <strong>amortised cost</strong> can apply, and that is where the expected-credit-loss rules bite.</p>
+      <p>Because a typical PE, VC or hedge fund manages its portfolio on a fair-value basis and reports performance to LPs on that basis, the great majority of its instruments fall into <strong>FVTPL</strong>. Equity investments are measured at fair value by default (the FVOCI election exists but is rarely used by funds, since it bars recycling gains to profit or loss). Where a fund holds debt instruments to collect contractual cash flows, certain private credit or bond positions, <strong>amortised cost</strong> can apply, and that is where the expected-credit-loss rules bite.</p>
 
       <h3>The fair-value hierarchy</h3>
 
       <p>Fair value itself follows IFRS 13's three levels, which drive your disclosures:</p>
 
       <ul>
-        <li><strong>Level 1</strong> — quoted prices in active markets (listed equities, liquid bonds).</li>
-        <li><strong>Level 2</strong> — observable inputs other than quoted prices (many OTC instruments).</li>
-        <li><strong>Level 3</strong> — unobservable inputs (most private-company holdings) — the level that demands a defensible valuation policy and the most scrutiny at audit.</li>
+        <li><strong>Level 1</strong>: quoted prices in active markets (listed equities, liquid bonds).</li>
+        <li><strong>Level 2</strong>: observable inputs other than quoted prices (many OTC instruments).</li>
+        <li><strong>Level 3</strong>: unobservable inputs (most private-company holdings), the level that demands a defensible valuation policy and the most scrutiny at audit.</li>
       </ul>
 
       <h3>Expected credit losses</h3>
 
-      <p>For assets at amortised cost or debt at FVOCI, IFRS 9 replaced the old "incurred loss" model with a forward-looking <strong>expected credit loss (ECL)</strong> model — you recognise expected losses before a default occurs, staged by changes in credit risk. For an equity-heavy fund this is often immaterial; for a credit fund it is central.</p>
+      <p>For assets at amortised cost or debt at FVOCI, IFRS 9 replaced the old "incurred loss" model with a forward-looking <strong>expected credit loss (ECL)</strong> model, you recognise expected losses before a default occurs, staged by changes in credit risk. For an equity-heavy fund this is often immaterial; for a credit fund it is central.</p>
 
       <h3>Where this becomes journal entries</h3>
 
       <p>The accounting policy is only useful once it produces clean entries every period. Three of the most error-prone are worth automating:</p>
 
       <ul>
-        <li><strong>Amortised-cost debt</strong> — effective-interest amortisation of premium or discount. Generate the entries with our <a href="/tools/bond-je-generator">Bond Accounting JE Generator (IFRS 9)</a>.</li>
-        <li><strong>FX revaluation</strong> — closing-rate restatement of monetary items under IAS 21, via the <a href="/tools/fx-revaluation-je">FX Revaluation JE Generator</a>.</li>
-        <li><strong>Subscriptions and redemptions</strong> — unit pricing and the NAV impact of investor flows, via the <a href="/tools/subscription-redemption-je">Subscription / Redemption JE Generator</a>.</li>
+        <li><strong>Amortised-cost debt</strong>: effective-interest amortisation of premium or discount. Generate the entries with our <a href="/tools/bond-je-generator">Bond Accounting JE Generator (IFRS 9)</a>.</li>
+        <li><strong>FX revaluation</strong>: closing-rate restatement of monetary items under IAS 21, via the <a href="/tools/fx-revaluation-je">FX Revaluation JE Generator</a>.</li>
+        <li><strong>Subscriptions and redemptions</strong>: unit pricing and the NAV impact of investor flows, via the <a href="/tools/subscription-redemption-je">Subscription / Redemption JE Generator</a>.</li>
       </ul>
 
-      <p>Getting classification right at the start — and keeping the entries consistent every close — is what makes a fund audit-ready rather than audit-anxious.</p>
+      <p>Getting classification right at the start, and keeping the entries consistent every close, is what makes a fund audit-ready rather than audit-anxious.</p>
 
       <p><em>This guide is general information, not accounting or audit advice. Apply IFRS 9 / SFRS(I) 9 to your specific facts with your auditor.</em></p>
 
-      <p><strong>aama.io runs IFRS 9 / SFRS(I) 9 fund accounting — classification, fair-value reporting and NAV — on one platform. <a href="/contact">Book a demo</a> to see it on your structure.</strong></p>
+      <p><strong>aama.io runs IFRS 9 / SFRS(I) 9 fund accounting, classification, fair-value reporting and NAV, on one platform. <a href="/contact">Book a demo</a> to see it on your structure.</strong></p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -1319,17 +755,17 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '20',
     title: 'How to Start a Fund in Singapore (2026): A Roadmap for Emerging Managers',
     slug: 'how-to-start-a-fund-singapore',
-    excerpt: 'From investment thesis to first close — the end-to-end path to launching a PE or VC fund in Singapore in 2026: structure, licence, tax incentive, service providers and the realistic timeline, with the detail behind each step.',
+    excerpt: 'From investment thesis to first close, the end-to-end path to launching a PE or VC fund in Singapore in 2026: structure, licence, tax incentive, service providers and the realistic timeline, with the detail behind each step.',
     content: `
-      <p>Singapore has become the default base for emerging PE and VC managers in Asia — regulatory clarity, a purpose-built fund structure and credible tax incentives. But "launch a fund" is really five decisions that move together. Here is the roadmap, with links to the detail behind each step.</p>
+      <p>Singapore has become the default base for emerging PE and VC managers in Asia, regulatory clarity, a purpose-built fund structure and credible tax incentives. But "launch a fund" is really five decisions that move together. Here is the roadmap, with links to the detail behind each step.</p>
 
       <h3>1. Define the thesis and economics</h3>
 
-      <p>Before any structure, fix the strategy: sector, stage, cheque size, target fund size and the team's edge. Then model the economics LPs will ask about — administration fee, carry, hurdle and the gross-to-net gap. Our <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a> and <a href="/tools/waterfall">Distribution Waterfall Calculator</a> let you pressure-test the terms before they go in a deck.</p>
+      <p>Before any structure, fix the strategy: sector, stage, cheque size, target fund size and the team's edge. Then model the economics LPs will ask about, administration fee, carry, hurdle and the gross-to-net gap. Our <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a> and <a href="/tools/waterfall">Distribution Waterfall Calculator</a> let you pressure-test the terms before they go in a deck.</p>
 
       <h3>2. Choose the structure: usually a VCC</h3>
 
-      <p>The <strong>Variable Capital Company (VCC)</strong> is the standard vehicle — umbrella or standalone, with ring-fenced sub-funds and variable capital. The structure decision drives cost and speed for every future fund. See <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a> for the detail, and compare options with the <a href="/tools/vcc-comparator">VCC Structure Comparator</a> and <a href="/tools/vcc-cost-estimator">Cost Estimator</a>.</p>
+      <p>The <strong>Variable Capital Company (VCC)</strong> is the standard vehicle, umbrella or standalone, with ring-fenced sub-funds and variable capital. The structure decision drives cost and speed for every future fund. See <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a> for the detail, and compare options with the <a href="/tools/vcc-comparator">VCC Structure Comparator</a> and <a href="/tools/vcc-cost-estimator">Cost Estimator</a>.</p>
 
       <h3>3. Get the manager licensed</h3>
 
@@ -1338,23 +774,23 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>4. Apply for a tax incentive</h3>
 
-      <p>A VCC is a structure, not an exemption. To exempt qualifying fund income from Singapore tax, apply for <strong>Section 13O</strong> (from S$20M AUM) or <strong>13U</strong> (from S$50M). The conditions — headcount, local spend, Singapore investment — differ; we compare them in <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</p>
+      <p>A VCC is a structure, not an exemption. To exempt qualifying fund income from Singapore tax, apply for <strong>Section 13O</strong> (from S$20M AUM) or <strong>13U</strong> (from S$50M). The conditions, headcount, local spend, Singapore investment, differ; we compare them in <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</p>
 
       <h3>5. Appoint service providers and open accounts</h3>
 
-      <p>You will need a fund administrator, a Singapore-based auditor, a company secretary, and bank and custody accounts. Bank account opening is frequently the critical path — start it early. Investor onboarding then runs KYC/AML before first close.</p>
+      <p>You will need a fund administrator, a Singapore-based auditor, a company secretary, and bank and custody accounts. Bank account opening is frequently the critical path, start it early. Investor onboarding then runs KYC/AML before first close.</p>
 
       <h3>The realistic timeline</h3>
 
-      <p>For a first-time manager, expect the licence (~4 months for a VCFM), the structure and the incentive application to overlap. End to end, a realistic plan runs several months — paced by licensing and bank onboarding rather than incorporation, which is fast.</p>
+      <p>For a first-time manager, expect the licence (~4 months for a VCFM), the structure and the incentive application to overlap. End to end, a realistic plan runs several months, paced by licensing and bank onboarding rather than incorporation, which is fast.</p>
 
       <h3>After first close, operations begin</h3>
 
-      <p>The launch is the easy part to romanticise; the recurring work is capital calls, NAV, IFRS 9 / SFRS(I) 9 accounting, LP reporting and audit. That is exactly what an operating platform is for — see how IFRS 9 measurement works in practice in <a href="/blog/ifrs-9-sfrs-i-9-fund-accounting">IFRS 9 / SFRS(I) 9 for Funds</a>.</p>
+      <p>The launch is the easy part to romanticise; the recurring work is capital calls, NAV, IFRS 9 / SFRS(I) 9 accounting, LP reporting and audit. That is exactly what an operating platform is for, see how IFRS 9 measurement works in practice in <a href="/blog/ifrs-9-sfrs-i-9-fund-accounting">IFRS 9 / SFRS(I) 9 for Funds</a>.</p>
 
-      <p><em>This guide is general information, not legal, tax or regulatory advice. Requirements reflect MAS, ACRA and IRAS rules as understood in 2026 — confirm the current position with the relevant authorities and licensed advisers.</em></p>
+      <p><em>This guide is general information, not legal, tax or regulatory advice. Requirements reflect MAS, ACRA and IRAS rules as understood in 2026, confirm the current position with the relevant authorities and licensed advisers.</em></p>
 
-      <p><strong>Launching in Singapore? <a href="/contact">Talk to our team</a> about running the whole operation — administration, accounting and the LP portal — on aama.io from first close.</strong></p>
+      <p><strong>Launching in Singapore? <a href="/contact">Talk to our team</a> about running the whole operation, administration, accounting and the LP portal, on aama.io from first close.</strong></p>
     `,
     author: 'Luis Lim',
     authorRole: 'Chief Operations Officer',
@@ -1368,39 +804,39 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '21',
     title: 'Singapore Family Office Compliance in 2026: CDR, LBS, UBO Register and VCC Sub-Fund Rules Explained',
     slug: 'singapore-family-office-compliance-cdr-lbs-ubo-vcc',
-    excerpt: 'A Section 13O/13U exemption is not won once and forgotten — it is re-earned every year through five ongoing conditions, split across the portfolio desk, the company secretary and the fund accountant. Here is the map of all five, and where to go for the full detail on each.',
+    excerpt: 'A Section 13O/13U exemption is not won once and forgotten, it is re-earned every year through five ongoing conditions, split across the portfolio desk, the company secretary and the fund accountant. Here is the map of all five, and where to go for the full detail on each.',
     content: `
-      <p>Most guidance on Singapore family offices stops at the point of approval — how to qualify for <a href="/blog/section-13o-vs-13u-singapore">Section 13O or 13U</a>, what AUM and headcount you need, which structure to use. Far less is written about what happens after: the five conditions MAS and ACRA expect a family office to keep meeting for the full five-to-ten-year life of the exemption, not just on the day of the application.</p>
+      <p>Most guidance on Singapore family offices stops at the point of approval, how to qualify for <a href="/blog/section-13o-vs-13u-singapore">Section 13O or 13U</a>, what AUM and headcount you need, which structure to use. Far less is written about what happens after: the five conditions MAS and ACRA expect a family office to keep meeting for the full five-to-ten-year life of the exemption, not just on the day of the application.</p>
 
-      <p>Miss one of these on an ongoing basis and the risk is not a warning letter — it is clawback of the tax exemption itself, retroactively. What makes this genuinely hard is that the five conditions land on different desks: a portfolio and finance problem, a governance and company-secretary problem, and a fund-accounting problem, each tracked in a different system that was never built to talk to the others. This is the map of all five, with a full breakdown of each linked below.</p>
+      <p>Miss one of these on an ongoing basis and the risk is not a warning letter, it is clawback of the tax exemption itself, retroactively. What makes this genuinely hard is that the five conditions land on different desks: a portfolio and finance problem, a governance and company-secretary problem, and a fund-accounting problem, each tracked in a different system that was never built to talk to the others. This is the map of all five, with a full breakdown of each linked below.</p>
 
       <h3>The five things MAS and ACRA check after approval</h3>
 
       <ol>
-        <li>The <strong>Capital Deployment Requirement (CDR)</strong> — a minimum share of AUM held in MAS-specified local investments, at all times.</li>
-        <li><strong>Local Business Spending (LBS)</strong> — a minimum annual spend on qualifying Singapore-based costs, verified every year.</li>
+        <li>The <strong>Capital Deployment Requirement (CDR)</strong>, a minimum share of AUM held in MAS-specified local investments, at all times.</li>
+        <li><strong>Local Business Spending (LBS)</strong>: a minimum annual spend on qualifying Singapore-based costs, verified every year.</li>
         <li>A <strong>UBO register</strong> kept current, with any change reported to ACRA within <strong>two business days</strong>.</li>
-        <li><strong>VCC sub-fund segregation</strong> — no commingling or cross-liability between sub-funds sharing an umbrella.</li>
-        <li>Evidence, on renewal, that the <strong>AUM test, headcount, LBS and CDR</strong> were met throughout the period — not just at the last measurement date.</li>
+        <li><strong>VCC sub-fund segregation</strong>: no commingling or cross-liability between sub-funds sharing an umbrella.</li>
+        <li>Evidence, on renewal, that the <strong>AUM test, headcount, LBS and CDR</strong> were met throughout the period, not just at the last measurement date.</li>
       </ol>
 
-      <h3>The spend and investment thresholds — CDR and LBS</h3>
+      <h3>The spend and investment thresholds, CDR and LBS</h3>
 
-      <p>CDR and LBS are both running-total problems: a minimum share of AUM in local investments, and a minimum annual spend on local costs, both drifting all year rather than sitting still until a year-end check. They fail the same way — someone reconciles them once, at renewal, instead of watching the ratio move — and they hit the same desk: whoever owns the portfolio and the P&L. <a href="/blog/singapore-family-office-cdr-lbs-thresholds">Read the full breakdown of CDR and LBS</a>, including why an offshore administrator's invoice never counts toward LBS no matter how legitimate it is.</p>
+      <p>CDR and LBS are both running-total problems: a minimum share of AUM in local investments, and a minimum annual spend on local costs, both drifting all year rather than sitting still until a year-end check. They fail the same way, someone reconciles them once, at renewal, instead of watching the ratio move, and they hit the same desk: whoever owns the portfolio and the P&L. <a href="/blog/singapore-family-office-cdr-lbs-thresholds">Read the full breakdown of CDR and LBS</a>, including why an offshore administrator's invoice never counts toward LBS no matter how legitimate it is.</p>
 
-      <h3>Governance — the UBO register and the 2-business-day ACRA SLA</h3>
+      <h3>Governance, the UBO register and the 2-business-day ACRA SLA</h3>
 
-      <p>This is the one with no grace period. Any change to who beneficially owns or controls a Singapore-incorporated entity must be reported to ACRA within two business days of the change — not the quarter it was noticed. It is a company-secretary and governance problem, not an accounting one, and it is the requirement most likely to be missed simply because nobody started the clock. <a href="/blog/singapore-family-office-ubo-register-acra-deadline">Read the full breakdown of the UBO register and the ACRA deadline</a>.</p>
+      <p>This is the one with no grace period. Any change to who beneficially owns or controls a Singapore-incorporated entity must be reported to ACRA within two business days of the change, not the quarter it was noticed. It is a company-secretary and governance problem, not an accounting one, and it is the requirement most likely to be missed simply because nobody started the clock. <a href="/blog/singapore-family-office-ubo-register-acra-deadline">Read the full breakdown of the UBO register and the ACRA deadline</a>.</p>
 
-      <h3>Structure — VCC sub-fund segregation and the annual renewal pack</h3>
+      <h3>Structure, VCC sub-fund segregation and the annual renewal pack</h3>
 
-      <p>If your family office runs a <a href="/blog/how-to-set-up-a-vcc-singapore">VCC umbrella with several sub-funds</a>, the regulatory promise is that they carry no cross-liability — but that only holds if the ledger enforces it, not just the paperwork. And whatever CDR, LBS, headcount and AUM evidence you've gathered over the year eventually needs to become a single renewal pack for MAS, per sub-fund if the structure calls for it. Both are fund-accounting problems, and they compound each other at renewal time. <a href="/blog/vcc-sub-fund-segregation-13o-13u-renewal-pack">Read the full breakdown of VCC segregation and the renewal pack</a>.</p>
+      <p>If your family office runs a <a href="/blog/how-to-set-up-a-vcc-singapore">VCC umbrella with several sub-funds</a>, the regulatory promise is that they carry no cross-liability, but that only holds if the ledger enforces it, not just the paperwork. And whatever CDR, LBS, headcount and AUM evidence you've gathered over the year eventually needs to become a single renewal pack for MAS, per sub-fund if the structure calls for it. Both are fund-accounting problems, and they compound each other at renewal time. <a href="/blog/vcc-sub-fund-segregation-13o-13u-renewal-pack">Read the full breakdown of VCC segregation and the renewal pack</a>.</p>
 
       <h3>What a missed condition actually costs</h3>
 
-      <p>A CDR ratio that drifts below threshold for a quarter, an LBS shortfall discovered in December, a UBO change filed on day four instead of day two — none of these are hypothetical edge cases for a busy family office running everything across spreadsheets, email and three different advisers. Each is a plausible finding at the next MAS-appointed screening review, and the consequence is not a fine — it is clawback of the exemption that was the entire reason for the structure. aama.io's <a href="/solutions/family-offices">family office platform</a> tracks all five conditions in one place, on top of the fund accounting you already run, so the evidence exists before anyone asks for it.</p>
+      <p>A CDR ratio that drifts below threshold for a quarter, an LBS shortfall discovered in December, a UBO change filed on day four instead of day two, none of these are hypothetical edge cases for a busy family office running everything across spreadsheets, email and three different advisers. Each is a plausible finding at the next MAS-appointed screening review, and the consequence is not a fine, it is clawback of the exemption that was the entire reason for the structure. aama.io's <a href="/solutions/family-offices">family office platform</a> tracks all five conditions in one place, on top of the fund accounting you already run, so the evidence exists before anyone asks for it.</p>
 
-      <p><em>This guide is general information, not tax, legal or regulatory advice. CDR and LBS thresholds, AUM floors and renewal cadences reflect MAS/IRAS requirements as understood in 2026 and are revised periodically — confirm the current conditions with MAS, ACRA and a licensed tax adviser before relying on them. For the underlying 13O/13U conditions, see <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</em></p>
+      <p><em>This guide is general information, not tax, legal or regulatory advice. CDR and LBS thresholds, AUM floors and renewal cadences reflect MAS/IRAS requirements as understood in 2026 and are revised periodically, confirm the current conditions with MAS, ACRA and a licensed tax adviser before relying on them. For the underlying 13O/13U conditions, see <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</em></p>
 
       <p><strong>Running a Singapore family office under 13O or 13U? <a href="/solutions/family-offices">See how aama.io tracks CDR, LBS, UBO and VCC sub-fund compliance</a> alongside your fund accounting in one platform, or <a href="/contact">book a walkthrough with our team</a> to see it on your own structure.</strong></p>
     `,
@@ -1418,33 +854,33 @@ As we continue through 2025, the gap between firms using modern technology and t
     slug: 'singapore-family-office-cdr-lbs-thresholds',
     excerpt: 'The Capital Deployment Requirement and Local Business Spending are the two 13O/13U conditions that move every day the portfolio trades and every month a bill gets paid. Track them once a year and you find out you failed months after it mattered.',
     content: `
-      <p>Of the five ongoing conditions behind a Section 13O/13U exemption, two are pure numbers problems that live on a CFO or fund controller's desk: the <strong>Capital Deployment Requirement (CDR)</strong> and <strong>Local Business Spending (LBS)</strong>. Both are minimums measured against a moving target — AUM for CDR, the financial year for LBS — and both are far easier to fail quietly than most family offices expect. This is what each actually requires, where teams get caught out, and what tracking them properly looks like day to day.</p>
+      <p>Of the five ongoing conditions behind a Section 13O/13U exemption, two are pure numbers problems that live on a CFO or fund controller's desk: the <strong>Capital Deployment Requirement (CDR)</strong> and <strong>Local Business Spending (LBS)</strong>. Both are minimums measured against a moving target, AUM for CDR, the financial year for LBS, and both are far easier to fail quietly than most family offices expect. This is what each actually requires, where teams get caught out, and what tracking them properly looks like day to day.</p>
 
       <h3>Capital Deployment Requirement (CDR)</h3>
 
-      <p>Family offices under 13O/13U must keep a minimum share of AUM invested in MAS-specified local investments — Singapore-listed equities, REITs, Qualifying Debt Securities and other designated categories. It is checked at application, but it does not stop being checked afterward: the ratio has to hold up throughout the exemption period, and a portfolio that qualified on day one can drift out of compliance months later purely through ordinary rebalancing, currency moves or a position being sold down.</p>
+      <p>Family offices under 13O/13U must keep a minimum share of AUM invested in MAS-specified local investments, Singapore-listed equities, REITs, Qualifying Debt Securities and other designated categories. It is checked at application, but it does not stop being checked afterward: the ratio has to hold up throughout the exemption period, and a portfolio that qualified on day one can drift out of compliance months later purely through ordinary rebalancing, currency moves or a position being sold down.</p>
 
-      <p>The mechanics are more fiddly than they sound. Qualifying-local status has to be tracked independently of asset class — a Singapore REIT and an offshore REIT sit in the same asset-class bucket in most systems, but only one of them counts toward CDR. Get that flag wrong, or fail to update it when a holding changes character, and the ratio you're reporting is wrong without anyone noticing.</p>
+      <p>The mechanics are more fiddly than they sound. Qualifying-local status has to be tracked independently of asset class, a Singapore REIT and an offshore REIT sit in the same asset-class bucket in most systems, but only one of them counts toward CDR. Get that flag wrong, or fail to update it when a holding changes character, and the ratio you're reporting is wrong without anyone noticing.</p>
 
-      <p><strong>What this looks like on a spreadsheet:</strong> someone has to remember to re-pull the holdings, re-tag qualifying positions, and recalculate the ratio against current AUM — every time the portfolio moves meaningfully, not on a fixed schedule. In practice, that check happens quarterly at best, sometimes only at renewal, which means a breach can sit undetected for months.</p>
+      <p><strong>What this looks like on a spreadsheet:</strong> someone has to remember to re-pull the holdings, re-tag qualifying positions, and recalculate the ratio against current AUM, every time the portfolio moves meaningfully, not on a fixed schedule. In practice, that check happens quarterly at best, sometimes only at renewal, which means a breach can sit undetected for months.</p>
 
-      <p><strong>What it looks like on aama.io:</strong> the CDR ratio is live on the fund dashboard, calculated from the security master's qualifying-local flag against current AUM in real time, with an alert the moment the ratio enters a configurable buffer zone above the minimum — so a trade that would push the fund toward breach gets flagged before it settles, not discovered weeks later.</p>
+      <p><strong>What it looks like on aama.io:</strong> the CDR ratio is live on the fund dashboard, calculated from the security master's qualifying-local flag against current AUM in real time, with an alert the moment the ratio enters a configurable buffer zone above the minimum, so a trade that would push the fund toward breach gets flagged before it settles, not discovered weeks later.</p>
 
       <h3>Local Business Spending (LBS)</h3>
 
-      <p>Annual qualifying local spend is verified every year, and MAS is specific about what counts: local staff salaries and CPF, office rental, legal/accounting/audit/fund-administration fees, local infrastructure and technology subscriptions, and SGX exchange fees. The complication is that this classification runs parallel to, not instead of, your normal P&L categories — a line item can be "Professional Fees" for financial reporting and separately "Qualifying LBS" for scheme purposes, and standard chart-of-accounts structures don't make that distinction on their own.</p>
+      <p>Annual qualifying local spend is verified every year, and MAS is specific about what counts: local staff salaries and CPF, office rental, legal/accounting/audit/fund-administration fees, local infrastructure and technology subscriptions, and SGX exchange fees. The complication is that this classification runs parallel to, not instead of, your normal P&L categories, a line item can be "Professional Fees" for financial reporting and separately "Qualifying LBS" for scheme purposes, and standard chart-of-accounts structures don't make that distinction on their own.</p>
 
-      <p>It also matters <em>who</em> gets paid, not just how much. Only fees paid to Singapore-incorporated providers with local staff count toward LBS — an offshore fund administrator's invoice does not qualify no matter how legitimate the service. That means every vendor needs a qualifying-provider attribute sitting behind the expense, not just an amount in a ledger.</p>
+      <p>It also matters <em>who</em> gets paid, not just how much. Only fees paid to Singapore-incorporated providers with local staff count toward LBS, an offshore fund administrator's invoice does not qualify no matter how legitimate the service. That means every vendor needs a qualifying-provider attribute sitting behind the expense, not just an amount in a ledger.</p>
 
       <p><strong>What this looks like on a spreadsheet:</strong> reconstructing twelve months of invoices in November, sorting them into qualifying and non-qualifying, and discovering the shortfall with no time left in the financial year to close the gap.</p>
 
-      <p><strong>What it looks like on aama.io:</strong> LBS-qualifying status is tagged on the vendor master and the chart of accounts at the point an expense is booked, so the running total against the applicable 13O (or 13U) threshold is visible all year — with enough runway to act on a shortfall while the financial year is still open, instead of finding out after it has closed.</p>
+      <p><strong>What it looks like on aama.io:</strong> LBS-qualifying status is tagged on the vendor master and the chart of accounts at the point an expense is booked, so the running total against the applicable 13O (or 13U) threshold is visible all year, with enough runway to act on a shortfall while the financial year is still open, instead of finding out after it has closed.</p>
 
       <h3>Why these two get missed together</h3>
 
-      <p>CDR and LBS fail for the same underlying reason: both are continuous conditions that most teams check like periodic ones. A family office with two or three staff, running the books in spreadsheets and reviewing compliance once a quarter if that, is structurally set up to discover a problem after it has already existed for months — which is exactly the gap a MAS-appointed screening review is designed to find.</p>
+      <p>CDR and LBS fail for the same underlying reason: both are continuous conditions that most teams check like periodic ones. A family office with two or three staff, running the books in spreadsheets and reviewing compliance once a quarter if that, is structurally set up to discover a problem after it has already existed for months, which is exactly the gap a MAS-appointed screening review is designed to find.</p>
 
-      <p><em>This guide is general information, not tax or regulatory advice. CDR and LBS thresholds and qualifying categories reflect MAS/IRAS guidance as understood in 2026 and are revised periodically — confirm the current conditions with MAS and a licensed tax adviser. For the other three ongoing conditions, see the <a href="/blog/singapore-family-office-compliance-cdr-lbs-ubo-vcc">full compliance overview</a>, and for the underlying exemption terms, <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</em></p>
+      <p><em>This guide is general information, not tax or regulatory advice. CDR and LBS thresholds and qualifying categories reflect MAS/IRAS guidance as understood in 2026 and are revised periodically, confirm the current conditions with MAS and a licensed tax adviser. For the other three ongoing conditions, see the <a href="/blog/singapore-family-office-compliance-cdr-lbs-ubo-vcc">full compliance overview</a>, and for the underlying exemption terms, <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>.</em></p>
 
       <p><strong>Tracking CDR and LBS by hand? <a href="/solutions/family-offices">See how aama.io keeps both live against your fund accounting</a>, or <a href="/contact">book a walkthrough</a> with your own portfolio and vendor list.</strong></p>
     `,
@@ -1460,37 +896,37 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '23',
     title: 'The UBO Register & the 2-Business-Day ACRA Deadline: What Singapore Family Offices Miss',
     slug: 'singapore-family-office-ubo-register-acra-deadline',
-    excerpt: 'Every other 13O/13U condition gives you a quarter or a year to sort it out. The UBO register gives you two business days from the moment a beneficial owner changes — and most family offices only find out about the deadline after they have already missed it.',
+    excerpt: 'Every other 13O/13U condition gives you a quarter or a year to sort it out. The UBO register gives you two business days from the moment a beneficial owner changes, and most family offices only find out about the deadline after they have already missed it.',
     content: `
-      <p>Four of the five ongoing conditions behind a Section 13O/13U exemption are measured over a quarter, a year, or the life of the exemption. One is not. The <strong>UBO register</strong> — the record of who beneficially owns or controls a Singapore-incorporated entity — has to be kept current, and any change has to be reported to ACRA within <strong>two business days</strong>. Not two weeks. Not the next filing cycle. Two business days from the moment the underlying fact changes.</p>
+      <p>Four of the five ongoing conditions behind a Section 13O/13U exemption are measured over a quarter, a year, or the life of the exemption. One is not. The <strong>UBO register</strong>, the record of who beneficially owns or controls a Singapore-incorporated entity, has to be kept current, and any change has to be reported to ACRA within <strong>two business days</strong>. Not two weeks. Not the next filing cycle. Two business days from the moment the underlying fact changes.</p>
 
       <h3>What the UBO register actually tracks</h3>
 
-      <p>For every fund entity, the register holds each natural person with meaningful ownership or control: the percentage held, the nature of that control (direct shareholding, voting rights, the ability to appoint directors), the date they became a UBO, and the date any of that ceased. It has to reflect <em>natural persons</em> — tracing through holding companies and trusts to the individuals who ultimately control them, not stopping at the first corporate layer.</p>
+      <p>For every fund entity, the register holds each natural person with meaningful ownership or control: the percentage held, the nature of that control (direct shareholding, voting rights, the ability to appoint directors), the date they became a UBO, and the date any of that ceased. It has to reflect <em>natural persons</em>, tracing through holding companies and trusts to the individuals who ultimately control them, not stopping at the first corporate layer.</p>
 
       <h3>Why family offices trip on this more than most entities</h3>
 
-      <p>A family office's ownership structure changes more often than a typical operating company's. A trust gets restructured across a generation. A family member is added to, or removed from, a holding vehicle. Voting control shifts as part of succession planning. Each of these is a UBO change — and each one starts a two-business-day clock the moment it happens, whether or not anyone has told the compliance team yet.</p>
+      <p>A family office's ownership structure changes more often than a typical operating company's. A trust gets restructured across a generation. A family member is added to, or removed from, a holding vehicle. Voting control shifts as part of succession planning. Each of these is a UBO change, and each one starts a two-business-day clock the moment it happens, whether or not anyone has told the compliance team yet.</p>
 
-      <p>That last part is the actual failure mode. The deadline does not start when someone gets around to updating the register — it starts when the underlying fact changes. If the family's lawyer executes a trust amendment on a Tuesday and nobody logs it until the following Monday, the filing is already late, and there is no batching this at quarter-end to catch up.</p>
+      <p>That last part is the actual failure mode. The deadline does not start when someone gets around to updating the register, it starts when the underlying fact changes. If the family's lawyer executes a trust amendment on a Tuesday and nobody logs it until the following Monday, the filing is already late, and there is no batching this at quarter-end to catch up.</p>
 
       <h3>What "meeting the SLA" actually requires</h3>
 
-      <p>It is not enough to have filed on time — you need to be able to <em>show</em> you filed on time if a MAS-appointed screening provider or auditor asks. That means three things working together:</p>
+      <p>It is not enough to have filed on time, you need to be able to <em>show</em> you filed on time if a MAS-appointed screening provider or auditor asks. That means three things working together:</p>
 
       <ul>
         <li>A change-detection trigger the instant a UBO record is edited, not a manual reminder someone has to remember to set.</li>
-        <li>Escalating reminders before the deadline — early enough that a missed notification on day one doesn't become a missed filing on day two.</li>
-        <li>A filing log recording what was submitted, when, and by whom — an audit trail, not a to-do list that gets deleted once the task is "done."</li>
+        <li>Escalating reminders before the deadline, early enough that a missed notification on day one doesn't become a missed filing on day two.</li>
+        <li>A filing log recording what was submitted, when, and by whom, an audit trail, not a to-do list that gets deleted once the task is "done."</li>
       </ul>
 
-      <p><strong>What this looks like without a system for it:</strong> the UBO register lives in a spreadsheet or a company secretary's inbox, changes get logged whenever someone remembers, and the two-day SLA is met by luck as often as by process. There is usually no record of exactly when the underlying change happened versus when it was filed — which is precisely the gap an auditor will probe.</p>
+      <p><strong>What this looks like without a system for it:</strong> the UBO register lives in a spreadsheet or a company secretary's inbox, changes get logged whenever someone remembers, and the two-day SLA is met by luck as often as by process. There is usually no record of exactly when the underlying change happened versus when it was filed, which is precisely the gap an auditor will probe.</p>
 
-      <p><strong>What this looks like on aama.io:</strong> editing a UBO record starts a visible countdown on a compliance task dashboard immediately, with reminders at defined intervals before the two-day deadline, and every filing logged with what was submitted, when, and by whom — evidence generated as a byproduct of doing the filing, not reconstructed afterward from memory. Access to edit the register is role-based, so only authorized compliance or admin users can trigger a change in the first place, with full edit history retained.</p>
+      <p><strong>What this looks like on aama.io:</strong> editing a UBO record starts a visible countdown on a compliance task dashboard immediately, with reminders at defined intervals before the two-day deadline, and every filing logged with what was submitted, when, and by whom, evidence generated as a byproduct of doing the filing, not reconstructed afterward from memory. Access to edit the register is role-based, so only authorized compliance or admin users can trigger a change in the first place, with full edit history retained.</p>
 
       <h3>Why this is the requirement most worth automating first</h3>
 
-      <p>CDR and LBS give you room to course-correct within a quarter or a year. The UBO/ACRA SLA gives you two days, with no equivalent buffer — which makes it the single condition where a manual process is most likely to produce an outright breach rather than a slow drift. If a family office automates only one of the five conditions first, this is usually the one with the shortest fuse.</p>
+      <p>CDR and LBS give you room to course-correct within a quarter or a year. The UBO/ACRA SLA gives you two days, with no equivalent buffer, which makes it the single condition where a manual process is most likely to produce an outright breach rather than a slow drift. If a family office automates only one of the five conditions first, this is usually the one with the shortest fuse.</p>
 
       <p><em>This guide is general information, not legal or regulatory advice. Confirm current ACRA filing obligations and timelines with your corporate secretary and legal adviser. For the other four ongoing conditions, see the <a href="/blog/singapore-family-office-compliance-cdr-lbs-ubo-vcc">full compliance overview</a>.</em></p>
 
@@ -1508,33 +944,33 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '24',
     title: 'VCC Sub-Fund Segregation & the 13O/13U Annual Renewal Pack',
     slug: 'vcc-sub-fund-segregation-13o-13u-renewal-pack',
-    excerpt: 'A VCC umbrella promises sub-funds with no cross-liability — a promise your ledger has to enforce, not just your legal documents. And whatever evidence you gather over the year eventually has to become one renewal pack per fund, or per sub-fund, for MAS. Two fund-accounting problems that compound at renewal time.',
+    excerpt: 'A VCC umbrella promises sub-funds with no cross-liability, a promise your ledger has to enforce, not just your legal documents. And whatever evidence you gather over the year eventually has to become one renewal pack per fund, or per sub-fund, for MAS. Two fund-accounting problems that compound at renewal time.',
     content: `
-      <p>The last two ongoing conditions behind a Section 13O/13U exemption sit squarely on a fund accountant's desk rather than a portfolio manager's or a company secretary's: keeping <strong>VCC sub-funds legally segregated</strong> in the books, and assembling the <strong>annual renewal pack</strong> that proves everything held up over the period. They are separate problems, but they compound each other — a segregation failure discovered at renewal is far more expensive to unwind than one caught the week it happened.</p>
+      <p>The last two ongoing conditions behind a Section 13O/13U exemption sit squarely on a fund accountant's desk rather than a portfolio manager's or a company secretary's: keeping <strong>VCC sub-funds legally segregated</strong> in the books, and assembling the <strong>annual renewal pack</strong> that proves everything held up over the period. They are separate problems, but they compound each other, a segregation failure discovered at renewal is far more expensive to unwind than one caught the week it happened.</p>
 
       <h3>What VCC sub-fund segregation actually requires</h3>
 
-      <p>Most Singapore family offices run their structure through a <a href="/blog/how-to-set-up-a-vcc-singapore">VCC umbrella with multiple sub-funds</a>, often with different 13O or 13U elections per sub-fund. The entire regulatory value of that structure rests on one guarantee: sub-funds carry no cross-liability. One sub-fund's creditors cannot reach another sub-fund's assets — but only if the accounting actually enforces that separation, not just the constitutive documents.</p>
+      <p>Most Singapore family offices run their structure through a <a href="/blog/how-to-set-up-a-vcc-singapore">VCC umbrella with multiple sub-funds</a>, often with different 13O or 13U elections per sub-fund. The entire regulatory value of that structure rests on one guarantee: sub-funds carry no cross-liability. One sub-fund's creditors cannot reach another sub-fund's assets, but only if the accounting actually enforces that separation, not just the constitutive documents.</p>
 
-      <p>That means each sub-fund needs its own general ledger, its own trial balance, and its own financial statements — not a shared chart of accounts with a sub-fund "tag" attached to each line. A tag is a UI convention that a mis-keyed entry can silently violate. Real segregation means the system refuses to let a transaction, journal entry or allocation reference more than one sub-fund in the first place — validation at the schema level, not a rule someone is supposed to remember.</p>
+      <p>That means each sub-fund needs its own general ledger, its own trial balance, and its own financial statements, not a shared chart of accounts with a sub-fund "tag" attached to each line. A tag is a UI convention that a mis-keyed entry can silently violate. Real segregation means the system refuses to let a transaction, journal entry or allocation reference more than one sub-fund in the first place, validation at the schema level, not a rule someone is supposed to remember.</p>
 
       <p><strong>What this looks like without hard enforcement:</strong> a shared ledger with sub-fund tags, where a mis-tagged expense or a rushed month-end entry commingles two sub-funds' books without anyone noticing until an auditor pulls the trial balance apart and asks why an entry touches two entities that are supposed to have no relationship to each other.</p>
 
-      <p><strong>What this looks like on aama.io:</strong> each sub-fund gets an independent ledger, trial balance and set of financial statements, with cross-sub-fund postings blocked before they can be saved — not caught in review after the fact. An umbrella-level roll-up is still available for the family's overall position, but it is clearly labelled as a consolidated view, not a legal consolidation, so nobody mistakes a reporting convenience for something the structure was deliberately built to avoid.</p>
+      <p><strong>What this looks like on aama.io:</strong> each sub-fund gets an independent ledger, trial balance and set of financial statements, with cross-sub-fund postings blocked before they can be saved, not caught in review after the fact. An umbrella-level roll-up is still available for the family's overall position, but it is clearly labelled as a consolidated view, not a legal consolidation, so nobody mistakes a reporting convenience for something the structure was deliberately built to avoid.</p>
 
       <h3>The annual renewal pack</h3>
 
-      <p>13O runs on a five-year renewal cycle and 13U on ten (confirm the current cadence with MAS, as scheme terms are revised from time to time). At renewal, you are not just reporting your current state — you have to evidence that the AUM test, investment-professional headcount, LBS and CDR were met <em>throughout</em> the period, at each required measurement point, for every fund and every sub-fund with its own election.</p>
+      <p>13O runs on a five-year renewal cycle and 13U on ten (confirm the current cadence with MAS, as scheme terms are revised from time to time). At renewal, you are not just reporting your current state, you have to evidence that the AUM test, investment-professional headcount, LBS and CDR were met <em>throughout</em> the period, at each required measurement point, for every fund and every sub-fund with its own election.</p>
 
-      <p><strong>What this looks like assembled by hand:</strong> pulling twelve (or sixty) months of AUM snapshots, LBS ledgers and CDR calculations out of spreadsheets and email threads, per sub-fund, and hoping nothing was missed or inconsistently recorded along the way — the kind of reconstruction project that turns a routine renewal into weeks of billable adviser time.</p>
+      <p><strong>What this looks like assembled by hand:</strong> pulling twelve (or sixty) months of AUM snapshots, LBS ledgers and CDR calculations out of spreadsheets and email threads, per sub-fund, and hoping nothing was missed or inconsistently recorded along the way, the kind of reconstruction project that turns a routine renewal into weeks of billable adviser time.</p>
 
-      <p><strong>What this looks like on aama.io:</strong> because CDR and LBS are tracked continuously rather than assembled at year-end, the renewal pack is a byproduct of normal operations rather than a special project — one click pulls together AUM test results, CDR ratio history and LBS accumulation, per sub-fund where structures require it, into an exportable PDF and Excel package ready to hand to your tax or fund administration adviser, with an archive of prior years' packs for the full exemption period.</p>
+      <p><strong>What this looks like on aama.io:</strong> because CDR and LBS are tracked continuously rather than assembled at year-end, the renewal pack is a byproduct of normal operations rather than a special project, one click pulls together AUM test results, CDR ratio history and LBS accumulation, per sub-fund where structures require it, into an exportable PDF and Excel package ready to hand to your tax or fund administration adviser, with an archive of prior years' packs for the full exemption period.</p>
 
       <h3>Why these two are worth solving together</h3>
 
-      <p>A renewal pack assembled from a shared ledger with soft sub-fund tags carries the risk that the underlying numbers are wrong before you even start compiling them — you can't evidence a sub-fund's CDR or LBS position cleanly if its transactions were never cleanly separated from its umbrella siblings in the first place. Fixing segregation after years of shared-ledger history is a real remediation project. Building it in from the first sub-fund is not.</p>
+      <p>A renewal pack assembled from a shared ledger with soft sub-fund tags carries the risk that the underlying numbers are wrong before you even start compiling them, you can't evidence a sub-fund's CDR or LBS position cleanly if its transactions were never cleanly separated from its umbrella siblings in the first place. Fixing segregation after years of shared-ledger history is a real remediation project. Building it in from the first sub-fund is not.</p>
 
-      <p><em>This guide is general information, not accounting, tax or regulatory advice. Renewal cadences and evidentiary requirements reflect MAS guidance as understood in 2026 and are revised periodically — confirm the current position with MAS and a licensed adviser. For the other three ongoing conditions, see the <a href="/blog/singapore-family-office-compliance-cdr-lbs-ubo-vcc">full compliance overview</a>.</em></p>
+      <p><em>This guide is general information, not accounting, tax or regulatory advice. Renewal cadences and evidentiary requirements reflect MAS guidance as understood in 2026 and are revised periodically, confirm the current position with MAS and a licensed adviser. For the other three ongoing conditions, see the <a href="/blog/singapore-family-office-compliance-cdr-lbs-ubo-vcc">full compliance overview</a>.</em></p>
 
       <p><strong>Running a VCC umbrella with several sub-funds? <a href="/solutions/family-offices">See how aama.io enforces sub-fund segregation and assembles the renewal pack</a> automatically, or <a href="/contact">talk to our team</a> about your structure.</strong></p>
     `,
@@ -1550,35 +986,35 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '25',
     title: 'The Swiss Army Knife of Venture: Why VCs and Founders Use SPVs',
     slug: 'why-vcs-founders-use-spvs',
-    excerpt: 'An SPV isn’t a smaller fund — it’s a different instrument entirely: one deal, one cap table, one set of economics. Here is why VCs reach for one instead of the main fund, what it actually costs, and what an LP is signing up for when they commit.',
+    excerpt: 'An SPV isn’t a smaller fund, it’s a different instrument entirely: one deal, one cap table, one set of economics. Here is why VCs reach for one instead of the main fund, what it actually costs, and what an LP is signing up for when they commit.',
     content: `
       <p>Ask a VC why they are running a deal through a separate vehicle instead of the fund, and the answer is almost never "because it's trendy." An SPV solves a specific, recurring problem: the fund's structure does not fit this particular check.</p>
 
       <h3>A single-asset fund, not a smaller one</h3>
 
-      <p>A traditional venture fund is a blind pool — LPs commit capital before knowing which companies it will back, and the manager allocates across a portfolio over several years. An SPV inverts that: it exists to hold <strong>one specific company</strong>. Investors see the asset before they commit a dollar. Same wrapper mechanics — capital calls, a cap table, distributions, reporting — built around a single line item instead of twenty or thirty.</p>
+      <p>A traditional venture fund is a blind pool, LPs commit capital before knowing which companies it will back, and the manager allocates across a portfolio over several years. An SPV inverts that: it exists to hold <strong>one specific company</strong>. Investors see the asset before they commit a dollar. Same wrapper mechanics, capital calls, a cap table, distributions, reporting, built around a single line item instead of twenty or thirty.</p>
 
       <h3>Why VCs reach for one instead of the fund</h3>
 
       <p>Three situations come up constantly:</p>
 
       <ul>
-        <li><strong>The fund's reserves are spent.</strong> A breakout portfolio company raises again, the fund's follow-on reserve is already allocated elsewhere, and the manager still wants in — an SPV lets existing and new LPs fund the check without touching the fund itself.</li>
+        <li><strong>The fund's reserves are spent.</strong> A breakout portfolio company raises again, the fund's follow-on reserve is already allocated elsewhere, and the manager still wants in, an SPV lets existing and new LPs fund the check without touching the fund itself.</li>
         <li><strong>The deal sits outside the fund's mandate.</strong> High conviction on a company that does not fit the fund's stage, sector or geography thesis. Rather than stretch the fund's mandate, the check goes through its own vehicle.</li>
         <li><strong>Ownership limits inside the fund.</strong> Funds often cap how much of a single company one vehicle can hold. An SPV lets a manager go further into a winner without breaching that limit at the fund level.</li>
       </ul>
 
-      <h3>What it costs — and who it is cheap for</h3>
+      <h3>What it costs, and who it is cheap for</h3>
 
-      <p>SPV economics are lighter than a full fund, though terms vary deal to deal. Rather than an annual management fee, most SPVs run on a one-time <strong>expense reserve</strong> that covers legal, administration and banking costs for the vehicle's life. Carry is commonly in the mid-to-high teens, and a hurdle rate — often around 8% — is increasingly standard practice before the lead participates in the upside. For LPs, that combination often means lower or no management fee and direct, transparent exposure to one company, instead of a blended position inside a multi-asset fund.</p>
+      <p>SPV economics are lighter than a full fund, though terms vary deal to deal. Rather than an annual management fee, most SPVs run on a one-time <strong>expense reserve</strong> that covers legal, administration and banking costs for the vehicle's life. Carry is commonly in the mid-to-high teens, and a hurdle rate, often around 8%, is increasingly standard practice before the lead participates in the upside. For LPs, that combination often means lower or no management fee and direct, transparent exposure to one company, instead of a blended position inside a multi-asset fund.</p>
 
       <h3>What an LP is actually signing up for</h3>
 
       <p>The same structure that makes SPVs attractive also concentrates the risk. Before committing, it is worth being explicit about four things:</p>
 
       <ul>
-        <li><strong>No diversification.</strong> This is a single bet. If the company fails, the vehicle returns nothing — there is no portfolio-level averaging to soften it.</li>
-        <li><strong>Information asymmetry.</strong> Private companies rarely owe SPV investors the reporting rights a lead investor gets. Ask up front what updates, if any, you will actually receive — many LPs end up holding a position at cost until the company has an exit or a markdown event.</li>
+        <li><strong>No diversification.</strong> This is a single bet. If the company fails, the vehicle returns nothing, there is no portfolio-level averaging to soften it.</li>
+        <li><strong>Information asymmetry.</strong> Private companies rarely owe SPV investors the reporting rights a lead investor gets. Ask up front what updates, if any, you will actually receive, many LPs end up holding a position at cost until the company has an exit or a markdown event.</li>
         <li><strong>What is the manager's conviction actually built on?</strong> There is a real difference between a lead who has diligenced the company directly and one riding market interest in a hot round. Ask what they know that isn't in the deck.</li>
         <li><strong>Operational expectations.</strong> How fast does capital need to move once you commit? Is there one capital call or several? What does reporting look like for the life of the vehicle? A well-run SPV answers these before you wire funds, not after.</li>
       </ul>
@@ -1589,11 +1025,11 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>Where the mechanism breaks down</h3>
 
-      <p>The vehicle itself is simple. Running several of them is where spreadsheets stop being adequate — tracking commitments and capital calls, calculating lead carry correctly against the actual proceeds, producing a capital account statement per member, and keeping KYC and subscription documents somewhere other than an inbox. That is fund administration, scaled down to one asset per vehicle rather than removed.</p>
+      <p>The vehicle itself is simple. Running several of them is where spreadsheets stop being adequate, tracking commitments and capital calls, calculating lead carry correctly against the actual proceeds, producing a capital account statement per member, and keeping KYC and subscription documents somewhere other than an inbox. That is fund administration, scaled down to one asset per vehicle rather than removed.</p>
 
-      <p><strong><a href="/solutions/spv-syndicates">See how aama.io administers SPVs and syndicates</a></strong> — vehicle setup, member onboarding, carry automation and IFRS-ready accounting on the same engine that runs multi-asset funds. For the administrative side of running one well, see the companion piece: <a href="/blog/spv-administration-best-practices">SPV Administration: Best Practices for Setting Up and Managing a Single-Asset Vehicle</a>, or the deeper series on <a href="/blog/spv-administration-problems">the 7 problems every SPV manager hits</a> and <a href="/blog/how-to-fix-spv-administration">how to fix them</a>.</p>
+      <p><strong><a href="/solutions/spv-syndicates">See how aama.io administers SPVs and syndicates</a></strong>, vehicle setup, member onboarding, carry automation and IFRS-ready accounting on the same engine that runs multi-asset funds. For the administrative side of running one well, see the companion piece: <a href="/blog/spv-administration-best-practices">SPV Administration: Best Practices for Setting Up and Managing a Single-Asset Vehicle</a>, or the deeper series on <a href="/blog/spv-administration-problems">the 7 problems every SPV manager hits</a> and <a href="/blog/how-to-fix-spv-administration">how to fix them</a>.</p>
 
-      <p><em>This article is general information about how SPVs are commonly structured, not investment, legal or tax advice. Fee structures, carry and hurdle terms vary by deal and jurisdiction — confirm the terms of any specific vehicle with its lead and your own advisers before committing capital.</em></p>
+      <p><em>This article is general information about how SPVs are commonly structured, not investment, legal or tax advice. Fee structures, carry and hurdle terms vary by deal and jurisdiction, confirm the terms of any specific vehicle with its lead and your own advisers before committing capital.</em></p>
 
       <p><strong>Running SPVs or a syndicate today? <a href="/contact">Talk to our team</a> about moving the administration onto aama.io.</strong></p>
     `,
@@ -1609,35 +1045,35 @@ As we continue through 2025, the gap between firms using modern technology and t
     id: '26',
     title: 'SPV Administration: Best Practices for Setting Up and Managing a Single-Asset Vehicle',
     slug: 'spv-administration-best-practices',
-    excerpt: 'The deal terms are the easy part. Raising the full amount you promised a founder, handling an oversubscribed round without a refund headache, and producing a member’s tax statement a year later — that is where SPVs are actually won or lost.',
+    excerpt: 'The deal terms are the easy part. Raising the full amount you promised a founder, handling an oversubscribed round without a refund headache, and producing a member’s tax statement a year later, that is where SPVs are actually won or lost.',
     content: `
-      <p>An SPV is easy to promise a founder and hard to run well. The mechanics that separate a clean vehicle from a painful one are rarely the deal terms — they are the raise, the allocation and the reporting that follow.</p>
+      <p>An SPV is easy to promise a founder and hard to run well. The mechanics that separate a clean vehicle from a painful one are rarely the deal terms, they are the raise, the allocation and the reporting that follow.</p>
 
       <h3>Getting the vehicle right from day one</h3>
 
-      <p>Entity structure depends on where you and your investors sit. A US-based SPV commonly forms as an LLC, relies on a Form D exemption with the SEC, and has to clear state-level "Blue Sky" filings in every state where an investor is resident. A Singapore or wider-APAC vehicle more often sits as a private company limited by shares, or as a sub-fund under a VCC umbrella if it is part of a larger manager's structure — each with its own MAS or ACRA-facing considerations. The details differ by jurisdiction; get local counsel regardless. What travels across all of them is the same principle: decide the entity and the ledger structure together, not the entity first and the accounting as an afterthought.</p>
+      <p>Entity structure depends on where you and your investors sit. A US-based SPV commonly forms as an LLC, relies on a Form D exemption with the SEC, and has to clear state-level "Blue Sky" filings in every state where an investor is resident. A Singapore or wider-APAC vehicle more often sits as a private company limited by shares, or as a sub-fund under a VCC umbrella if it is part of a larger manager's structure, each with its own MAS or ACRA-facing considerations. The details differ by jurisdiction; get local counsel regardless. What travels across all of them is the same principle: decide the entity and the ledger structure together, not the entity first and the accounting as an afterthought.</p>
 
       <h3>Avoiding the chicken-and-egg raise</h3>
 
-      <p>The single biggest risk in getting an SPV off the ground is promising a founder an allocation you then cannot fill. Two habits reduce that risk: set a clear minimum and maximum for the round before you start soliciting commitments, and secure one committed <strong>anchor LP</strong> early. An anchor does two things at once — it covers a meaningful share of the target and gives every LP after them real evidence the round is happening, rather than a lead asking them to be first.</p>
+      <p>The single biggest risk in getting an SPV off the ground is promising a founder an allocation you then cannot fill. Two habits reduce that risk: set a clear minimum and maximum for the round before you start soliciting commitments, and secure one committed <strong>anchor LP</strong> early. An anchor does two things at once, it covers a meaningful share of the target and gives every LP after them real evidence the round is happening, rather than a lead asking them to be first.</p>
 
       <h3>What to do when a deal is oversubscribed</h3>
 
-      <p>A hot deal creates its own problem: more commitments than the round has room for. Prorating everyone down and wiring back small refund amounts is the default response — and it is a genuine administrative drag for very little benefit to anyone. A cleaner pattern is keeping one reliable LP "in reserve," willing to flex their ticket up or down, so the lead has room to absorb the difference without touching every other member's allocation.</p>
+      <p>A hot deal creates its own problem: more commitments than the round has room for. Prorating everyone down and wiring back small refund amounts is the default response, and it is a genuine administrative drag for very little benefit to anyone. A cleaner pattern is keeping one reliable LP "in reserve," willing to flex their ticket up or down, so the lead has room to absorb the difference without touching every other member's allocation.</p>
 
       <h3>Reporting: the difference between an SPV LPs trust and one they tolerate</h3>
 
-      <p>Because an SPV holds one asset, it is tempting to treat it more informally than a fund — fewer updates, looser records, reporting only when something happens. That instinct works against the lead. With no portfolio-level averaging to fall back on, a single missed update or a wrong number in a member's capital account statement is far more visible than the same mistake buried in a twenty-company fund. Send regular updates even when there is nothing to report beyond "no change," keep an accurate capital account per member, and get local tax documentation right for wherever your members actually sit — a K-1 in the US, or the jurisdiction-appropriate equivalent elsewhere. A reliable administrator matters <em>more</em> on a single-asset vehicle, not less.</p>
+      <p>Because an SPV holds one asset, it is tempting to treat it more informally than a fund, fewer updates, looser records, reporting only when something happens. That instinct works against the lead. With no portfolio-level averaging to fall back on, a single missed update or a wrong number in a member's capital account statement is far more visible than the same mistake buried in a twenty-company fund. Send regular updates even when there is nothing to report beyond "no change," keep an accurate capital account per member, and get local tax documentation right for wherever your members actually sit, a K-1 in the US, or the jurisdiction-appropriate equivalent elsewhere. A reliable administrator matters <em>more</em> on a single-asset vehicle, not less.</p>
 
       <h3>Manual administration does not survive your second SPV</h3>
 
       <p>Subscription documents as PDFs passed around by email. A cap table in a spreadsheet. Carry and distribution math recalculated by hand for every close. All of this is survivable for one vehicle. It stops being survivable at three or four, run in parallel, each with its own commitments, capital calls and reporting calendar. The operational answer the industry has largely converged on is the same one fund administration reached years earlier: move subscription, KYC, cap table and accounting onto one system per vehicle instead of a folder of documents per deal.</p>
 
-      <p>That is the gap <a href="/solutions/spv-syndicates">aama.io's SPV &amp; syndicate administration</a> is built to close — templated vehicle setup with subscription documents and e-signatures, KYC/AML on every member, automated lead carry and deal-fee calculation, and NAV, a general ledger and IFRS-ready statements behind every vehicle, whether you are running one SPV or fifty from the same dashboard.</p>
+      <p>That is the gap <a href="/solutions/spv-syndicates">aama.io's SPV &amp; syndicate administration</a> is built to close, templated vehicle setup with subscription documents and e-signatures, KYC/AML on every member, automated lead carry and deal-fee calculation, and NAV, a general ledger and IFRS-ready statements behind every vehicle, whether you are running one SPV or fifty from the same dashboard.</p>
 
-      <p>For why managers and LPs reach for an SPV in the first place, see the companion piece: <a href="/blog/why-vcs-founders-use-spvs">The Swiss Army Knife of Venture</a>. For the problems that show up once the vehicle is running — and how to fix them — see <a href="/blog/spv-administration-problems">7 SPV Administration Problems Every Manager Hits</a>.</p>
+      <p>For why managers and LPs reach for an SPV in the first place, see the companion piece: <a href="/blog/why-vcs-founders-use-spvs">The Swiss Army Knife of Venture</a>. For the problems that show up once the vehicle is running, and how to fix them, see <a href="/blog/spv-administration-problems">7 SPV Administration Problems Every Manager Hits</a>.</p>
 
-      <p><em>This article is general information about common SPV administrative practice, not legal or tax advice. Entity choice, securities filings and tax documentation requirements vary by jurisdiction and change over time — confirm the current position with qualified local counsel before setting up a vehicle.</em></p>
+      <p><em>This article is general information about common SPV administrative practice, not legal or tax advice. Entity choice, securities filings and tax documentation requirements vary by jurisdiction and change over time, confirm the current position with qualified local counsel before setting up a vehicle.</em></p>
 
       <p><strong>Managing more than one SPV already? <a href="/contact">Talk to our team</a> about consolidating them onto aama.io.</strong></p>
     `,
@@ -1675,7 +1111,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p>This one has become the loudest concern in the market. When SPVs sit inside other SPVs, the investor at the bottom can lose track of their real position. Around a recent mega-IPO, some investors who backed the company through SPVs still didn’t know how many shares they were entitled to, or whether they’d get any.</p>
 
-      <p>That’s a different problem from illiquidity. The share count, the effective price paid after layered fees, and the carry hurdle can stay undefined until a liquidity event years away. To be fair, this is a problem with how some structures are built, not with SPVs in general — company-approved, transparent vehicles don’t have it.</p>
+      <p>That’s a different problem from illiquidity. The share count, the effective price paid after layered fees, and the carry hurdle can stay undefined until a liquidity event years away. To be fair, this is a problem with how some structures are built, not with SPVs in general, company-approved, transparent vehicles don’t have it.</p>
 
       <h3>3. Why do SPV fees feel so confusing?</h3>
 
@@ -1685,7 +1121,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>4. Why does everything live in spreadsheets?</h3>
 
-      <p>Because spreadsheets are free, familiar and flexible — right up until they aren’t. A 2026 survey found <strong>66%</strong> of fund accounting respondents still name time-consuming reporting and manual data entry as top pain points, and <strong>45%</strong> say their CRM, fundraising and reporting systems don’t integrate. Version control breaks, a formula gets overwritten, and someone re-keys the same wire amount three times.</p>
+      <p>Because spreadsheets are free, familiar and flexible, right up until they aren’t. A 2026 survey found <strong>66%</strong> of fund accounting respondents still name time-consuming reporting and manual data entry as top pain points, and <strong>45%</strong> say their CRM, fundraising and reporting systems don’t integrate. Version control breaks, a formula gets overwritten, and someone re-keys the same wire amount three times.</p>
 
       <p>Everyone is excited about AI, but automation can only be as good as the data underneath it.</p>
 
@@ -1699,7 +1135,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>7. Why do setup mistakes haunt me two years later?</h3>
 
-      <p>The choices you make in the first week are the hardest to undo. Common pitfalls include the wrong jurisdiction, ignored tax implications, poorly defined governance, weak investor onboarding, and underestimating administrative complexity. KYC, AML, sanctions screening and investor disclosures are now table stakes even for a one-off SPV. In Singapore, add VCC and MAS considerations — getting them wrong early costs far more than getting good advice does.</p>
+      <p>The choices you make in the first week are the hardest to undo. Common pitfalls include the wrong jurisdiction, ignored tax implications, poorly defined governance, weak investor onboarding, and underestimating administrative complexity. KYC, AML, sanctions screening and investor disclosures are now table stakes even for a one-off SPV. In Singapore, add VCC and MAS considerations, getting them wrong early costs far more than getting good advice does.</p>
 
       <h3>Which of these are you living with right now?</h3>
 
@@ -1746,11 +1182,11 @@ As we continue through 2025, the gap between firms using modern technology and t
     content: `
       <p>In our <a href="/blog/spv-administration-problems">last post</a> we listed seven problems SPV managers keep running into. Here’s the good news: they’re more connected than they look. Fix the foundation and most of them get easier at once.</p>
 
-      <p><em>One honest note first: aama.io is software. We are not a licensed fund administrator, and we don’t give legal or tax advice. We help you run the operational side cleanly — structuring and tax decisions should go to qualified professionals, and we work with partners for that.</em></p>
+      <p><em>One honest note first: aama.io is software. We are not a licensed fund administrator, and we don’t give legal or tax advice. We help you run the operational side cleanly, structuring and tax decisions should go to qualified professionals, and we work with partners for that.</em></p>
 
       <h3>How do I get K-1s and tax reporting out on time?</h3>
 
-      <p>Put administration and tax on the same data. When the preparer works from the live ledger — capital calls and distributions — instead of a year-end export, the slow handoff goes away. A large part of the K-1 timeline problem is structural, and it disappears when both run on the same platform.</p>
+      <p>Put administration and tax on the same data. When the preparer works from the live ledger, capital calls and distributions, instead of a year-end export, the slow handoff goes away. A large part of the K-1 timeline problem is structural, and it disappears when both run on the same platform.</p>
 
       <p><strong>Ask any provider:</strong> Who prepares the 1065/K-1? By what date do you deliver? What happens if an LP misses a data request?</p>
 
@@ -1774,7 +1210,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p>Move the whole lifecycle into one system: onboarding, KYC, subscriptions, capital calls, distributions, accounting, investor portal and deal pipeline. It matters less which tool you pick than that everything shares one record.</p>
 
-      <p><strong>How aama.io helps:</strong> That’s the core of the platform. Document extraction and reconciliation agents also cut manual entry, and every number keeps an audit trail so you can see where it came from. We use AI to save you typing — we don’t ask you to trust it blindly.</p>
+      <p><strong>How aama.io helps:</strong> That’s the core of the platform. Document extraction and reconciliation agents also cut manual entry, and every number keeps an audit trail so you can see where it came from. We use AI to save you typing, we don’t ask you to trust it blindly.</p>
 
       <h3>How do I keep up with LP reporting demands?</h3>
 
@@ -1786,7 +1222,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p>Write it around events and named owners. Define what “closed” means, who approves invoices, who prepares tax, who calculates the exit distribution, and who owns the data if you leave. Insist on full data export.</p>
 
-      <p><strong>How aama.io helps:</strong> Our model is self-service with clear roles — we deploy and configure, you operate day to day. We’ll spell out that split in writing, and your data stays exportable.</p>
+      <p><strong>How aama.io helps:</strong> Our model is self-service with clear roles, we deploy and configure, you operate day to day. We’ll spell out that split in writing, and your data stays exportable.</p>
 
       <h3>How do I avoid setup mistakes?</h3>
 
@@ -1819,7 +1255,7 @@ As we continue through 2025, the gap between firms using modern technology and t
       { q: 'What is SPV management software?', a: 'It’s a platform that handles investor onboarding, KYC, capital calls, accounting, reporting and distributions for special purpose vehicles in one place.' },
       { q: 'What should I ask before choosing an SPV administrator?', a: 'Ask what counts as “closed,” who prepares tax and when, whether you can export all your data, which fees are recurring, and how LPs view their positions.' },
       { q: 'Can software replace a fund administrator?', a: 'Software covers the operational work well. Where an LP or regulator requires a licensed independent administrator, you’ll still need one, so check your investors’ requirements first.' },
-      { q: 'Does aama.io support SFRS(I) 9 reporting?', a: 'Yes — the accounting module is built around SFRS(I) 9, with pricing and FX sources and an audit trail.' },
+      { q: 'Does aama.io support SFRS(I) 9 reporting?', a: 'Yes. The accounting module is built around SFRS(I) 9, with pricing and FX sources and an audit trail.' },
     ],
     author: 'Sunil Chaulagain',
     authorRole: 'Chief Executive Officer',
@@ -1835,7 +1271,7 @@ As we continue through 2025, the gap between firms using modern technology and t
     slug: 'future-of-spv-administration',
     excerpt: 'Look-through visibility, AI you can audit, on-demand reporting and Asia-first structures. Where SPV administration is heading and how to prepare.',
     content: `
-      <p>Some of what follows is already possible. Some is where we believe the market is heading, and where we’re focusing at aama.io — we’ve marked which is which. This is the third post in a series; the first covered <a href="/blog/spv-administration-problems">the seven problems</a> and the second covered <a href="/blog/how-to-fix-spv-administration">how to fix them</a>.</p>
+      <p>Some of what follows is already possible. Some is where we believe the market is heading, and where we’re focusing at aama.io: we’ve marked which is which. This is the third post in a series; the first covered <a href="/blog/spv-administration-problems">the seven problems</a> and the second covered <a href="/blog/how-to-fix-spv-administration">how to fix them</a>.</p>
 
       <h3>Will investors soon see through every layer of an SPV?</h3>
 
@@ -1853,7 +1289,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p>It can. As administration and tax preparation share one live dataset, preparation starts earlier and handoffs shrink.</p>
 
-      <p><strong>Our direction:</strong> tax-ready data from day one, reviewed by a qualified preparer, so K-1 season — and Singapore audit season — stops surprising you.</p>
+      <p><strong>Our direction:</strong> tax-ready data from day one, reviewed by a qualified preparer, so K-1 season, and Singapore audit season, stops surprising you.</p>
 
       <h3>Will spreadsheets finally disappear?</h3>
 
@@ -1875,11 +1311,11 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <h3>What about tokenized SPVs and new structures?</h3>
 
-      <p>Vendors are already promoting tokenized SPVs, fully automated formation and management, global investor participation and integrated fund administration. We’re watching, without rushing. New wrappers only help if the compliance, accounting and investor reporting behind them work — structure is the easy part, operations decide whether it holds up.</p>
+      <p>Vendors are already promoting tokenized SPVs, fully automated formation and management, global investor participation and integrated fund administration. We’re watching, without rushing. New wrappers only help if the compliance, accounting and investor reporting behind them work, structure is the easy part, operations decide whether it holds up.</p>
 
       <h3>Why does Asia matter here?</h3>
 
-      <p>Singapore’s VCC keeps growing — one consultancy estimate put it at roughly 1,300 VCCs hosting more than 2,400 sub-funds by early 2026, with family offices pairing tax incentives with VCC umbrellas. The same estimate noted that India and Indonesia continue to scrutinize the substance of VCC sub-funds claiming treaty benefits. That means multi-currency books, sub-fund separation and clear evidence trails matter more here than in most markets. We’re building for that first, not last.</p>
+      <p>Singapore’s VCC keeps growing, one consultancy estimate put it at roughly 1,300 VCCs hosting more than 2,400 sub-funds by early 2026, with family offices pairing tax incentives with VCC umbrellas. The same estimate noted that India and Indonesia continue to scrutinize the substance of VCC sub-funds claiming treaty benefits. That means multi-currency books, sub-fund separation and clear evidence trails matter more here than in most markets. We’re building for that first, not last.</p>
 
       <h3>How can I prepare today?</h3>
 
@@ -1893,7 +1329,7 @@ As we continue through 2025, the gap between firms using modern technology and t
 
       <p><em>This article reflects our current product direction as of publication and general market observation, not a commitment or timeline for specific features, and not legal, tax or investment advice.</em></p>
 
-      <p>Two concrete steps already on the platform: a <a href="/blog/true-syndicates-vs-invite-links">true syndicate roster</a> (roles, allocations, invite-from-roster) and <a href="/blog/continuation-vehicles-spv-admin">continuation-vehicle elections</a> linked from a source SPV — both reuse the same LP portal and fund admin path.</p>
+      <p>Two concrete steps already on the platform: a <a href="/blog/true-syndicates-vs-invite-links">true syndicate roster</a> (roles, allocations, invite-from-roster) and <a href="/blog/continuation-vehicles-spv-admin">continuation-vehicle elections</a> linked from a source SPV, both reuse the same LP portal and fund admin path.</p>
 
       <p><strong>Want to see where the platform is headed on your own structure? <a href="/solutions/spv-syndicates">Explore aama.io’s SPV administration</a>, or <a href="/contact">talk to our team</a>.</strong></p>
     `,
@@ -1917,7 +1353,7 @@ As we continue through 2025, the gap between firms using modern technology and t
   slug: 'dont-start-with-an-ai-agent-for-your-fund-administration-software',
   excerpt: 'A fund administration platform is a system of record. It holds NAVs, investor registers, capital accounts, and the books that investors and auditors rely on. If an AI gives a bad suggestion in a CRM, someone fixes it on Monday. If it posts a wrong $500,000 entry to a fund\'s ledger, you have a very different kind of Monday.',
   content: `
-  <p>A fund administration platform isn’t just another app — it’s a firm’s source of truth. It holds NAVs, investor registers, capital accounts, and every book investors and auditors trust. If AI recommends bad pipeline steps in a CRM, you fix it next Monday. If AI posts a $500,000 mistake into your fund ledger, “fixing it on Monday” could mean explaining it to a regulator or auditor.</p>
+  <p>A fund administration platform isn’t just another app, it’s a firm’s source of truth. It holds NAVs, investor registers, capital accounts, and every book investors and auditors trust. If AI recommends bad pipeline steps in a CRM, you fix it next Monday. If AI posts a $500,000 mistake into your fund ledger, “fixing it on Monday” could mean explaining it to a regulator or auditor.</p>
   <p>So, before asking, “how do we add an agent?”, the real question is: <strong>where should AI decide, and where should it only suggest?</strong></p>
   
   <h3>Three Paths for AI in Your Tech Stack</h3>
@@ -1945,13 +1381,13 @@ Dr PayPal expense $437.82
 Dr Bank charges $0.18
 Cr Bank $438.00
   </pre>
-  <p>The model didn’t construct the accounting — it interpreted ambiguity. The ledger rules did the rest.</p>
+  <p>The model didn’t construct the accounting, it interpreted ambiguity. The ledger rules did the rest.</p>
 
   <h3>“Never Hand the Agent Your Database”</h3>
-  <p>Give AI safe, limited tools: <code>getInvoice()</code>, <code>searchTransactions()</code>, <code>proposeJournalVoucher()</code>, <code>validateJournalVoucher()</code>. Every action must flow through an API and a validation layer. The agent can suggest — but not directly write.</p>
+  <p>Give AI safe, limited tools: <code>getInvoice()</code>, <code>searchTransactions()</code>, <code>proposeJournalVoucher()</code>, <code>validateJournalVoucher()</code>. Every action must flow through an API and a validation layer. The agent can suggest, but not directly write.</p>
   
   <h3>Calibrate Autonomy by Confidence</h3>
-  <p>A small SaaS invoice with 95% model confidence? Maybe OK for auto-processing. A $100,000 suspicious transfer at 68%? That needs a human. Maximum autonomy isn’t the goal — <strong>maximum reliable automation, with controls, is.</strong></p>
+  <p>A small SaaS invoice with 95% model confidence? Maybe OK for auto-processing. A $100,000 suspicious transfer at 68%? That needs a human. Maximum autonomy isn’t the goal, <strong>maximum reliable automation, with controls, is.</strong></p>
   <p>And always remember: A model's self-reported confidence isn’t probability. Calibrate it against your history before letting it trigger anything!</p>
   
   <h3>What Can Go Wrong?</h3>
@@ -1963,7 +1399,7 @@ Cr Bank $438.00
   </ul>
 
   <h3>When Should You Use Agents?</h3>
-  <p>Agents shine in the “long tail” — rare exceptions, logic that jumps between systems, odd edge cases a fixed pipeline can’t anticipate. But don’t try to bolt on agents before you have focused AI features working and trusted:</p>
+  <p>Agents shine in the “long tail”, rare exceptions, logic that jumps between systems, odd edge cases a fixed pipeline can’t anticipate. But don’t try to bolt on agents before you have focused AI features working and trusted:</p>
   <ul>
     <li>Extracting clean data from complex documents</li>
     <li>Suggesting the correct GL account</li>
@@ -1974,10 +1410,10 @@ Cr Bank $438.00
   <p>Once those are validated, they become tools for agents. You haven’t “replaced” your platform, but composed it into something extensible and safe.</p>
   
   <h4>Practical Impact: Transparency, Not Black Boxes</h4>
-  <p>At aama.io, we want platforms to deliver real transparency. Imagine: “Process this month's custodian statement and show me issues.” The system reviews 1,284 transactions, clears 1,271 automatically, flags 9 for manual review, notes 4 with discrepancies, 2 with detected corporate actions — and gives you the facts, not just an answer to trust on faith.</p>
+  <p>At aama.io, we want platforms to deliver real transparency. Imagine: “Process this month's custodian statement and show me issues.” The system reviews 1,284 transactions, clears 1,271 automatically, flags 9 for manual review, notes 4 with discrepancies, 2 with detected corporate actions, and gives you the facts, not just an answer to trust on faith.</p>
   
-  <h3>The Agent Isn’t Your Product — Your Workflow Is</h3>
-  <p>Anyone can demo an agent that strings together five APIs. The true product is the audit trails, accounting logic, domain rules, and validation behind it — the “rails” that keep funds safe and processes explainable. The agent is just a smart interface on top.</p>
+  <h3>The Agent Isn’t Your Product, Your Workflow Is</h3>
+  <p>Anyone can demo an agent that strings together five APIs. The true product is the audit trails, accounting logic, domain rules, and validation behind it, the “rails” that keep funds safe and processes explainable. The agent is just a smart interface on top.</p>
   
   <p>We don’t think the future is “everything becomes an agent.” The future is “everything becomes AI-accessible, but *not* everything is AI-controlled.”</p>
   
@@ -2008,9 +1444,9 @@ Cr Bank $438.00
     slug: 'vcc-accounting-for-fund-administrators',
     excerpt: 'Fund admins evaluating Singapore VCCs usually ask the same thing: how does the accounting treat the umbrella versus each sub-fund? Here is how aama.io models the hierarchy, keeps ledgers separate, consolidates for the GP, and avoids the spreadsheet traps that break ring-fencing.',
     content: `
-      <p>When a fund administrator looks at a Singapore <a href="/blog/how-to-set-up-a-vcc-singapore">Variable Capital Company (VCC)</a>, they are rarely asking for another incorporation checklist. They already know the legal shape: one umbrella, several sub-funds, assets and liabilities ring-fenced. What they need to know is whether the <strong>books</strong> match that promise — every day, not only at audit.</p>
+      <p>When a fund administrator looks at a Singapore <a href="/blog/how-to-set-up-a-vcc-singapore">Variable Capital Company (VCC)</a>, they are rarely asking for another incorporation checklist. They already know the legal shape: one umbrella, several sub-funds, assets and liabilities ring-fenced. What they need to know is whether the <strong>books</strong> match that promise, every day, not only at audit.</p>
 
-      <p>That is the question we get from administrators and outsourced CFOs evaluating aama.io: <em>how do you handle VCC in accounting?</em> This is the operational answer — what the platform enforces, what sits on the umbrella versus the sub-fund, and how reporting works without turning the umbrella into a second set of conflicting books.</p>
+      <p>That is the question we get from administrators and outsourced CFOs evaluating aama.io: <em>how do you handle VCC in accounting?</em> This is the operational answer, what the platform enforces, what sits on the umbrella versus the sub-fund, and how reporting works without turning the umbrella into a second set of conflicting books.</p>
 
       <h3>The hierarchy the books actually need</h3>
 
@@ -2018,7 +1454,7 @@ Cr Bank $438.00
 
       <ul>
         <li><strong>Legal structure = VCC</strong> identifies the vehicle as a VCC (umbrella or sub-fund).</li>
-        <li><strong>Umbrella flag</strong> is allowed only on VCC funds — you cannot mark an LP or LLC as an umbrella and pretend it is the same thing.</li>
+        <li><strong>Umbrella flag</strong> is allowed only on VCC funds, you cannot mark an LP or LLC as an umbrella and pretend it is the same thing.</li>
         <li><strong>Parent link</strong> attaches a sub-fund to a VCC umbrella only. An umbrella cannot also have a parent (no multi-level nesting).</li>
         <li>When a sub-fund is attached, it <strong>inherits VCC</strong> as its legal structure so the hierarchy cannot drift into mixed vehicle types.</li>
       </ul>
@@ -2031,7 +1467,7 @@ Cr Bank $438.00
 
       <ul>
         <li><strong>Sub-funds</strong> hold investors, capital calls, NAV, fees and most of the general ledger activity.</li>
-        <li>The <strong>umbrella</strong> is the legal shell and the parent in the hierarchy — not a dumping ground for untagged journals.</li>
+        <li>The <strong>umbrella</strong> is the legal shell and the parent in the hierarchy, not a dumping ground for untagged journals.</li>
         <li>Each fund (umbrella or sub-fund) has its own books. Reporting for a sub-fund does not silently pull sibling balances.</li>
       </ul>
 
@@ -2045,15 +1481,15 @@ Cr Bank $438.00
 
       <ol>
         <li><strong>VCC-only.</strong> Consolidation is available for VCC umbrellas, not for any fund that someone casually flagged as “parent.”</li>
-        <li><strong>Sub-fund columns.</strong> The pack keeps sub-fund identity visible — you can see which child contributed which balances, not only a blended total.</li>
+        <li><strong>Sub-fund columns.</strong> The pack keeps sub-fund identity visible, you can see which child contributed which balances, not only a blended total.</li>
         <li><strong>Roll-up, not legal consolidation with eliminations.</strong> The view sums sub-fund ledgers for management and oversight. It is labelled and used as a consolidated reporting pack, not a substitute for statutory accounts prepared under your engagement letter and applicable standards.</li>
       </ol>
 
-      <p>If a sub-fund has no financial year covering the as-at date, that child is skipped with a warning rather than inventing balances — so month-end does not hide incomplete books behind a clean total.</p>
+      <p>If a sub-fund has no financial year covering the as-at date, that child is skipped with a warning rather than inventing balances, so month-end does not hide incomplete books behind a clean total.</p>
 
       <h3>Firm-level AUM and MAS-facing numbers</h3>
 
-      <p>When firm AUM is assembled for MAS-style reporting (for example QDC Basic packs), <strong>umbrella NAV is not double-counted with its sub-funds</strong>. The platform treats the umbrella shell differently from the sub-funds that hold the economic NAV — which is what administrators expect when one VCC houses several strategies.</p>
+      <p>When firm AUM is assembled for MAS-style reporting (for example QDC Basic packs), <strong>umbrella NAV is not double-counted with its sub-funds</strong>. The platform treats the umbrella shell differently from the sub-funds that hold the economic NAV, which is what administrators expect when one VCC houses several strategies.</p>
 
       <p>That does not replace your MAS filing judgement or a licensed adviser’s sign-off. It does stop the most common spreadsheet error: adding umbrella and sub-fund NAVs and overstating AUM.</p>
 
@@ -2061,19 +1497,19 @@ Cr Bank $438.00
 
       <ol>
         <li><strong>Set up the umbrella</strong> as VCC with the umbrella flag in fund setup (synced into accounting).</li>
-        <li><strong>Open each sub-fund</strong> under that parent — strategy, currency and investors per child.</li>
-        <li><strong>Book and close on the sub-fund</strong> — journals, NAV, investor activity stay on the child ledger.</li>
+        <li><strong>Open each sub-fund</strong> under that parent, strategy, currency and investors per child.</li>
+        <li><strong>Book and close on the sub-fund</strong>: journals, NAV, investor activity stay on the child ledger.</li>
         <li><strong>Produce umbrella packs</strong> when the GP or IC wants a cross-strategy view.</li>
         <li><strong>Export per sub-fund</strong> for auditors, banks and tax advisers who need ring-fenced statements.</li>
       </ol>
 
       <h3>What this is not</h3>
 
-      <p>aama.io does not incorporate the VCC, appoint your directors, or replace ACRA/MAS filings. Structure choice, grant schemes and tax incentives (13O/13U) are covered in our setup guides — start with <a href="/blog/how-to-set-up-a-vcc-singapore">How to set up a VCC in Singapore</a> and <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U</a>. The accounting layer’s job is narrower and harder: keep the hierarchy honest after the lawyers have gone home.</p>
+      <p>aama.io does not incorporate the VCC, appoint your directors, or replace ACRA/MAS filings. Structure choice, grant schemes and tax incentives (13O/13U) are covered in our setup guides, start with <a href="/blog/how-to-set-up-a-vcc-singapore">How to set up a VCC in Singapore</a> and <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U</a>. The accounting layer’s job is narrower and harder: keep the hierarchy honest after the lawyers have gone home.</p>
 
       <p><em>This article is general product and operational information, not accounting, tax or regulatory advice. Confirm statutory reporting, consolidation policy and MAS submissions with your licensed advisers.</em></p>
 
-      <p><strong>Evaluating aama.io for a VCC book of business? <a href="/contact">Book a walkthrough with our team</a> — bring one umbrella and two sub-funds and we will show the ledgers, the consolidated pack and how AUM aggregation behaves on your structure. For the legal setup path, use the <a href="/tools/vcc-comparator">umbrella vs standalone comparator</a> and <a href="/tools/vcc-cost-estimator">VCC cost estimator</a>.</strong></p>
+      <p><strong>Evaluating aama.io for a VCC book of business? <a href="/contact">Book a walkthrough with our team</a>, bring one umbrella and two sub-funds and we will show the ledgers, the consolidated pack and how AUM aggregation behaves on your structure. For the legal setup path, use the <a href="/tools/vcc-comparator">umbrella vs standalone comparator</a> and <a href="/tools/vcc-cost-estimator">VCC cost estimator</a>.</strong></p>
     `,
     faqs: [
       {
@@ -2081,7 +1517,7 @@ Cr Bank $438.00
         a: 'Yes. The platform only allows the umbrella flag on funds with legal structure VCC. Parent funds for sub-funds must also be VCC umbrellas.',
       },
       {
-        q: 'Where should investors and capital calls sit — umbrella or sub-fund?',
+        q: 'Where should investors and capital calls sit, umbrella or sub-fund?',
         a: 'Typically on each sub-fund. The umbrella is the legal shell; day-to-day investor, capital call and NAV activity is booked per sub-fund ledger.',
       },
       {
@@ -2109,7 +1545,7 @@ Cr Bank $438.00
     id: '32',
     title: 'The Side Letter Was Signed Months Ago. Why Is Month-End Still Wrong?',
     slug: 'side-letters-fund-operations-pain-points',
-    excerpt: 'Side letters rarely blow up at closing. They blow up later — when one LP’s fee discount never made it into the books, an MFN election sat in someone’s inbox, and the capital account no longer matches what was negotiated.',
+    excerpt: 'Side letters rarely blow up at closing. They blow up later, when one LP’s fee discount never made it into the books, an MFN election sat in someone’s inbox, and the capital account no longer matches what was negotiated.',
     content: `
       <p>Nobody argues about the <a href="/learn/fund-operations/side-letter">side letter</a> the week it gets signed. Legal is done. The LP is happy. The PDF goes into the data room. Then three quarters later someone reconciles fees and realises that investor has been charged the fund default the whole time.</p>
 
@@ -2119,13 +1555,13 @@ Cr Bank $438.00
 
       <p>Most of the time it is economics. A lower management fee. Different carry. A different hurdle. Sometimes a fee waiver for the first year. Sometimes the LP wants monthly capital accounts instead of quarterly, or the right to sit out certain deals. Larger LPs often add an MFN clause so they can pick up terms you later give to someone smaller.</p>
 
-      <p>None of that is exotic. The hard part is that only one investor has those terms, and every capital call, NAV, waterfall and statement still has to get them right — without inventing a parallel set of books for everyone else.</p>
+      <p>None of that is exotic. The hard part is that only one investor has those terms, and every capital call, NAV, waterfall and statement still has to get them right, without inventing a parallel set of books for everyone else.</p>
 
       <h3>Where it goes wrong</h3>
 
       <p><strong>The PDF is the system of record.</strong> Legal closes. Ops files. Accounting keeps accruing at 2% because that is what the fund screen says. The capital account looks tidy until an LP asks why their fee drag does not match the side letter. By then you are explaining three quarters of history, not fixing a setting.</p>
 
-      <p><strong>MFN is treated like a one-off email.</strong> You give LP B a discount. After final closing, three other LPs elect into it. If those elections live in a thread instead of on each commitment, the next fee run is already wrong — and nobody notices until statements go out.</p>
+      <p><strong>MFN is treated like a one-off email.</strong> You give LP B a discount. After final closing, three other LPs elect into it. If those elections live in a thread instead of on each commitment, the next fee run is already wrong, and nobody notices until statements go out.</p>
 
       <p><strong>Everyone gets the same share of a fund-level fee.</strong> Accruing fees at fund level is fine. Splitting that pool by commitment size alone is not, once some LPs pay 1.5% and others pay 2%. The discounted LP gets overcharged; the full-fee LP gets undercharged. Both will eventually ask questions.</p>
 
@@ -2139,11 +1575,11 @@ Cr Bank $438.00
 
       <h3>What “handled properly” actually looks like</h3>
 
-      <p>Keep the fund defaults on the fund. Put overrides on the investor’s commitment — fee, carry, hurdle — and stamp a side-letter date when those diverge on purpose. From there, every fee run and every waterfall preview should use that investor’s rate, not a blended average.</p>
+      <p>Keep the fund defaults on the fund. Put overrides on the investor’s commitment, fee, carry, hurdle, and stamp a side-letter date when those diverge on purpose. From there, every fee run and every waterfall preview should use that investor’s rate, not a blended average.</p>
 
       <p>If fees still sit at fund level in the ledger, allocate them the way the economics work: weighted by effective rate and commitment, not only by commitment size. Otherwise the discount you granted on paper never shows up in the statement.</p>
 
-      <p>When rates really differ across the LP base, run the waterfall per investor — same deal, their rates, their share of capital and proceeds — and post lines you can tie back to the commitment. After an MFN election, update the electing LP the same way you would if they had negotiated the term on day one. And if you are on a VCC, keep all of that on the right sub-fund.</p>
+      <p>When rates really differ across the LP base, run the waterfall per investor, same deal, their rates, their share of capital and proceeds, and post lines you can tie back to the commitment. After an MFN election, update the electing LP the same way you would if they had negotiated the term on day one. And if you are on a VCC, keep all of that on the right sub-fund.</p>
 
       <p>Counsel still owns whether the side letter beats the LPA. Ops owns whether the numbers match what counsel closed.</p>
 
@@ -2151,11 +1587,11 @@ Cr Bank $438.00
 
       <p>We built the boring part on purpose. Fee overrides live on the commitment next to the fund defaults, with a side-letter date when terms diverge. Management fee accrual can follow each commitment’s rate. European and American waterfalls can preview and provision per investor instead of forcing one blended answer. Capital account fee lines can allocate on a fee-weighted basis so a discounted LP does not eat the same drag as everyone else.</p>
 
-      <p>The investor register, the ledger and the LP portal are meant to read from the same place. For VCCs, sub-fund books stay separate so strategy-level terms do not get mashed together in an umbrella view — we wrote more on that in <a href="/blog/vcc-accounting-for-fund-administrators">how fund admins should run VCC accounting</a>.</p>
+      <p>The investor register, the ledger and the LP portal are meant to read from the same place. For VCCs, sub-fund books stay separate so strategy-level terms do not get mashed together in an umbrella view, we wrote more on that in <a href="/blog/vcc-accounting-for-fund-administrators">how fund admins should run VCC accounting</a>.</p>
 
       <p>We are not your lawyers and we are not pretending to be a licensed administrator. Drafting, MFN mechanics and regulatory carve-outs stay with counsel. Once the terms are agreed, the job of the software is simpler: stop the side letter from dying in a folder.</p>
 
-      <p>If you are heading into another closing and still cannot show, without a spreadsheet dig, which LPs are on which rates — that is usually the moment to fix it. Not after the first angry capital account email.</p>
+      <p>If you are heading into another closing and still cannot show, without a spreadsheet dig, which LPs are on which rates: that is usually the moment to fix it. Not after the first angry capital account email.</p>
 
       <p><em>General operational notes, not legal or accounting advice. Confirm side-letter drafting, MFN elections and how your LPA ranks against them with counsel; validate fee and waterfall setup with your administrator and auditor.</em></p>
 
@@ -2164,7 +1600,7 @@ Cr Bank $438.00
     faqs: [
       {
         q: 'What is a side letter in a private fund?',
-        a: 'A separate agreement between the fund (usually with the GP) and one LP that gives that investor terms beyond the LPA — often a fee discount, different carry or hurdle, extra reporting, or excuse rights.',
+        a: 'A separate agreement between the fund (usually with the GP) and one LP that gives that investor terms beyond the LPA, often a fee discount, different carry or hurdle, extra reporting, or excuse rights.',
       },
       {
         q: 'Why do side letters cause operational problems?',
@@ -2176,7 +1612,7 @@ Cr Bank $438.00
       },
       {
         q: 'What does fee-weighted allocation mean?',
-        a: 'When fee balances sit at fund level, you allocate management fees or carry using each LP’s effective rate times their commitment — not commitment size alone — so a discounted LP does not take the same fee share as a full-fee LP.',
+        a: 'When fee balances sit at fund level, you allocate management fees or carry using each LP’s effective rate times their commitment, not commitment size alone, so a discounted LP does not take the same fee share as a full-fee LP.',
       },
       {
         q: 'Does aama.io handle per-investor side letters?',
@@ -2200,21 +1636,21 @@ Cr Bank $438.00
     title: 'True Syndicates vs Invite Links: What Deal Leads Actually Need to Administer',
     slug: 'true-syndicates-vs-invite-links',
     excerpt:
-      'Open syndication mode is not a syndicate. A real syndicate roster tracks lead and co-leads, allocation percentages, soft-circles and who has been invited — then plugs into the same LP portal, capital calls and reporting as a single-deal SPV.',
+      'Open syndication mode is not a syndicate. A real syndicate roster tracks lead and co-leads, allocation percentages, soft-circles and who has been invited, then plugs into the same LP portal, capital calls and reporting as a single-deal SPV.',
     content: `
       <p>Most platforms treat a “syndicate” as a visibility switch: invite-only, existing LPs, or open to the network. That answers who can <em>see</em> the deal. It does not answer who is on the deal, what share they reserved, or how the lead plans to invite them in bulk when the round fills.</p>
 
       <h3>Visibility is not a roster</h3>
 
-      <p>An <a href="/blog/why-vcs-founders-use-spvs">SPV</a> is the legal wrapper. A syndicate is the people around it — lead, co-leads and participants — with soft-circles and allocation targets that must add up before anyone wires money. When that roster lives in a spreadsheet while invites live in another tool, the lead loses the thread the moment the deal gets busy.</p>
+      <p>An <a href="/blog/why-vcs-founders-use-spvs">SPV</a> is the legal wrapper. A syndicate is the people around it, lead, co-leads and participants, with soft-circles and allocation targets that must add up before anyone wires money. When that roster lives in a spreadsheet while invites live in another tool, the lead loses the thread the moment the deal gets busy.</p>
 
       <h3>What a true syndicate admin surface needs</h3>
 
       <ul>
         <li><strong>Roles.</strong> Lead, co-lead and participant are different jobs. Soft-circle expectations and invite priority usually follow the role.</li>
-        <li><strong>Allocation % and soft-circles.</strong> A running total against the target amount catches over-allocation before you promise a founder more than you can fill — the same chicken-and-egg problem we covered in <a href="/blog/spv-administration-best-practices">SPV administration best practices</a>.</li>
+        <li><strong>Allocation % and soft-circles.</strong> A running total against the target amount catches over-allocation before you promise a founder more than you can fill, the same chicken-and-egg problem we covered in <a href="/blog/spv-administration-best-practices">SPV administration best practices</a>.</li>
         <li><strong>Invite from the roster.</strong> Select members and send magic-link or platform invites without re-typing emails. Bulk paste belongs here, not in a side channel.</li>
-        <li><strong>One path into capital ops.</strong> Once invited, commitments, KYC, capital calls and reporting should sit on the linked fund — not a second parallel process.</li>
+        <li><strong>One path into capital ops.</strong> Once invited, commitments, KYC, capital calls and reporting should sit on the linked fund, not a second parallel process.</li>
       </ul>
 
       <h3>Why this matters for small deals</h3>
@@ -2227,7 +1663,7 @@ Cr Bank $438.00
 
       <p>For definitions, see <a href="/learn/fund-operations/syndicate">What is a syndicate?</a> in Learn. For the product surface, see <a href="/solutions/spv-syndicates">SPVs &amp; Syndicates</a>.</p>
 
-      <p><em>General information about deal administration practice, not legal or investment advice. Syndication and securities rules vary by jurisdiction — confirm with counsel before inviting investors.</em></p>
+      <p><em>General information about deal administration practice, not legal or investment advice. Syndication and securities rules vary by jurisdiction, confirm with counsel before inviting investors.</em></p>
 
       <p><strong>Running deal-by-deal syndicates today? <a href="/contact">Talk to our team</a> about consolidating roster, invites and books on aama.io.</strong></p>
     `,
@@ -2258,9 +1694,9 @@ Cr Bank $438.00
     title: 'Continuation Vehicles for Emerging Managers: Admin Without a Secondaries Desk',
     slug: 'continuation-vehicles-spv-admin',
     excerpt:
-      'Every GP-led continuation creates a new vehicle that needs onboarding, elections, capital calls and clean reporting. You do not need a full secondaries platform on day one — you need a linked CV, roll/sell elections and the same SPV admin stack.',
+      'Every GP-led continuation creates a new vehicle that needs onboarding, elections, capital calls and clean reporting. You do not need a full secondaries platform on day one, you need a linked CV, roll/sell elections and the same SPV admin stack.',
     content: `
-      <p>Secondaries and continuation vehicles (CVs) are one of the fastest-growing sources of <em>new</em> private-market vehicles. Each GP-led deal spins up a structure that must onboard electing LPs, record who sold, call capital and report cleanly. That is fund administration under time pressure — not a trading desk.</p>
+      <p>Secondaries and continuation vehicles (CVs) are one of the fastest-growing sources of <em>new</em> private-market vehicles. Each GP-led deal spins up a structure that must onboard electing LPs, record who sold, call capital and report cleanly. That is fund administration under time pressure, not a trading desk.</p>
 
       <h3>What a CV actually is (for operators)</h3>
 
@@ -2269,17 +1705,17 @@ Cr Bank $438.00
       <ul>
         <li><strong>Linking source → CV.</strong> Everyone must know which deal or fund this vehicle continues.</li>
         <li><strong>Elections.</strong> Each LP chooses roll or sell (or stays undecided) against their source commitment.</li>
-        <li><strong>Onboarding rollers.</strong> Electing LPs become investors in the new vehicle — KYC, subscription, soft-circle or commitment, then capital ops.</li>
+        <li><strong>Onboarding rollers.</strong> Electing LPs become investors in the new vehicle, KYC, subscription, soft-circle or commitment, then capital ops.</li>
         <li><strong>Reuse of admin.</strong> Capital calls, distributions and reporting should not be reinvented for CVs.</li>
       </ul>
 
       <h3>What you can skip at MVP (and still be credible)</h3>
 
-      <p>A full secondaries desk — bid processes, deferred consideration, escrow economics, stapled primary — is a multi-quarter product. Most emerging managers and SPV leads need the admin path first: create the CV from the source deal, seed elections from existing fund investors, mark roll/sell, then invite rollers into the LP portal. That is enough to run the vehicle without pretending you cleared a transfer window.</p>
+      <p>A full secondaries desk, bid processes, deferred consideration, escrow economics, stapled primary, is a multi-quarter product. Most emerging managers and SPV leads need the admin path first: create the CV from the source deal, seed elections from existing fund investors, mark roll/sell, then invite rollers into the LP portal. That is enough to run the vehicle without pretending you cleared a transfer window.</p>
 
       <h3>How this fits Singapore and VCC structures</h3>
 
-      <p>Many APAC managers will house a CV as a new SPV, a new sub-fund under a <a href="/blog/how-to-set-up-a-vcc-singapore">VCC umbrella</a>, or a standalone fund. The legal choice is counsel’s; the admin requirement is the same — ring-fenced books, investor elections and a clean trail from the source vehicle. See also <a href="/learn/fund-operations/continuation-vehicle">What is a continuation vehicle?</a>.</p>
+      <p>Many APAC managers will house a CV as a new SPV, a new sub-fund under a <a href="/blog/how-to-set-up-a-vcc-singapore">VCC umbrella</a>, or a standalone fund. The legal choice is counsel’s; the admin requirement is the same, ring-fenced books, investor elections and a clean trail from the source vehicle. See also <a href="/learn/fund-operations/continuation-vehicle">What is a continuation vehicle?</a>.</p>
 
       <h3>What aama.io does today</h3>
 
@@ -2287,7 +1723,7 @@ Cr Bank $438.00
 
       <p>For single-deal admin fundamentals, start with <a href="/blog/spv-administration-best-practices">SPV administration best practices</a> and the <a href="/solutions/spv-syndicates">SPVs &amp; Syndicates</a> solution page. For syndicate roster mechanics on the same stack, see <a href="/blog/true-syndicates-vs-invite-links">True Syndicates vs Invite Links</a>.</p>
 
-      <p><em>General information about vehicle administration, not legal, tax or investment advice. GP-led secondaries and CVs involve conflicts and disclosure obligations — use qualified counsel for each transaction.</em></p>
+      <p><em>General information about vehicle administration, not legal, tax or investment advice. GP-led secondaries and CVs involve conflicts and disclosure obligations, use qualified counsel for each transaction.</em></p>
 
       <p><strong>Planning a GP-led continuation? <a href="/contact">Talk to our team</a> about standing up the CV on aama.io.</strong></p>
     `,
@@ -2445,7 +1881,7 @@ Cr Bank $438.00
         <li><strong>Legal documents:</strong> the operating agreement and subscription documents.</li>
         <li><strong>Regulatory filings:</strong> these depend on the jurisdiction and the investors. In the US, notice filings with the SEC and states are common.</li>
         <li><strong>Investor onboarding:</strong> KYC/AML checks and tax forms for each investor.</li>
-        <li><strong>A bank account</strong>, which is often the slowest step.</li>
+        <li><strong>A bank account</strong>: which is often the slowest step.</li>
         <li><strong>Every year after:</strong> registered office or agent, bookkeeping, tax filings, investor reporting and, where required, an audit.</li>
         <li><strong>At exit:</strong> distributions, final returns and closing the entity.</li>
       </ul>

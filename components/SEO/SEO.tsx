@@ -15,7 +15,7 @@ interface SEOProps {
 
 export function SEO({
   title = 'Fund Administration Software Singapore',
-  description = 'Fund administration and accounting software for mid-market fund managers and boutique fund administrators in Singapore and APAC — capital calls, NAV, IFRS 9 / SFRS(I) 9 accounting, an LP portal and SPV administration, without enterprise complexity.',
+  description = 'Fund administration and accounting software for mid-market fund managers and boutique fund administrators in Singapore and APAC, capital calls, NAV, IFRS 9 / SFRS(I) 9 accounting, an LP portal and SPV administration, without enterprise complexity.',
   keywords = 'fund administration software Singapore, fund accounting software, LP portal for fund managers, SPV administration software, VCC fund administration MAS, PE fund administration Singapore, VC fund accounting APAC, boutique fund admin software',
   ogImage = '/og-image.png',
   ogUrl,

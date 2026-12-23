@@ -102,8 +102,8 @@ export function SpvAdminCostCalculator() {
             SPV admin <span className={classes.accent}>cost calculator</span>
           </Title>
           <Text className={classes.heroDesc}>
-            Estimate the annual cost of running a single-deal SPV — or a whole portfolio of them under one
-            administrator — including registered agent, bookkeeping, KYC/CRS reporting and audit.
+            Estimate the annual cost of running a single-deal SPV, or a whole portfolio of them under one
+            administrator, including registered agent, bookkeeping, KYC/CRS reporting and audit.
           </Text>
         </Container>
       </section>
@@ -221,7 +221,7 @@ export function SpvAdminCostCalculator() {
               </div>
 
               <Text className={classes.disclaimer}>
-                Indicative market ranges for planning only — not a quote, and not legal, tax or financial advice. Actual fees
+                Indicative market ranges for planning only, not a quote, and not legal, tax or financial advice. Actual fees
                 vary by administrator, jurisdiction and negotiation. Built by aama.io.
               </Text>
             </div>

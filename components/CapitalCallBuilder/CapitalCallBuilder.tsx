@@ -97,7 +97,7 @@ export default function CapitalCallBuilder() {
             Capital call <span className={classes.accent}>schedule builder</span>
           </Title>
           <Text className={classes.heroDesc}>
-            Model how committed capital is drawn down over the investment period — set your commitment, pacing and
+            Model how committed capital is drawn down over the investment period, set your commitment, pacing and
             call frequency, and see every drawdown, cumulative called and remaining dry powder.
           </Text>
         </Container>
@@ -237,7 +237,7 @@ export default function CapitalCallBuilder() {
               </div>
 
               <Text className={classes.disclaimer}>
-                Illustrative pacing model for planning — actual capital calls depend on deal flow, fund documents and
+                Illustrative pacing model for planning, actual capital calls depend on deal flow, fund documents and
                 GP discretion. Drawdowns shown gross of any management-fee calls. Built by aama.io.
               </Text>
             </div>

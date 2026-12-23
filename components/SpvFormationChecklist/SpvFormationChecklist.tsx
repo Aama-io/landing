@@ -25,7 +25,7 @@ function buildSteps(jurisdiction: SpvJurisdictionKey, ubos: number, newBank: boo
   const bankStep: Step = {
     label: newBank ? 'Open bank account (new relationship)' : 'Open bank account (existing relationship)',
     days: newBank ? bankNew[jurisdiction] : bankExisting[jurisdiction],
-    note: newBank ? 'Usually the longest pole in the timeline — start KYC documents early.' : undefined,
+    note: newBank ? 'Usually the longest pole in the timeline, start KYC documents early.' : undefined,
   };
   const kycStep: Step = { label: 'Director / UBO KYC & AML documentation', days: kycDays };
   const subStep: Step = { label: 'Draft & execute subscription / shareholders agreement', days: [5, 10] };
@@ -48,7 +48,7 @@ function buildSteps(jurisdiction: SpvJurisdictionKey, ubos: number, newBank: boo
       { label: 'Name check & structuring', days: [1, 1] },
       { label: 'File Certificate of Formation via registered agent', days: [1, 2] },
       { label: 'Draft LLC operating agreement', days: [2, 4] },
-      { label: 'Obtain EIN from the IRS', days: einDays, note: hasUSPersons ? undefined : 'Foreign applicants without an SSN/ITIN must apply by fax or mail — budget extra time.' },
+      { label: 'Obtain EIN from the IRS', days: einDays, note: hasUSPersons ? undefined : 'Foreign applicants without an SSN/ITIN must apply by fax or mail: budget extra time.' },
       kycStep,
       subStep,
       bankStep,
@@ -118,7 +118,7 @@ export function SpvFormationChecklist() {
             SPV formation <span className={classes.accent}>checklist & timeline</span>
           </Title>
           <Text className={classes.heroDesc}>
-            The step-by-step path from a structuring decision to a funding-ready single-deal SPV — with realistic
+            The step-by-step path from a structuring decision to a funding-ready single-deal SPV, with realistic
             timing for each jurisdiction, so you know where the delays usually happen.
           </Text>
         </Container>
@@ -180,7 +180,7 @@ export function SpvFormationChecklist() {
                 ))}
               </div>
 
-              <div className={classes.sectionLabel}>{SPV_JURISDICTIONS[jurisdiction].label} — formation checklist</div>
+              <div className={classes.sectionLabel}>{SPV_JURISDICTIONS[jurisdiction].label}: formation checklist</div>
               <div className={classes.stepList}>
                 {steps.map((s, i) => (
                   <div key={s.label} className={classes.stepItem} data-done={done[i] || undefined}>
@@ -207,14 +207,14 @@ export function SpvFormationChecklist() {
                 <div>
                   <strong>Steps tagged "parallel" don't sit on the critical path</strong>
                   <span className={classes.noteMuted}>
-                    {' '}— they run alongside incorporation or bank onboarding, so the "time to funding-ready" total above
+                    {' '}, they run alongside incorporation or bank onboarding, so the "time to funding-ready" total above
                     excludes them. Bank account opening is very often the actual bottleneck, not incorporation itself.
                   </span>
                 </div>
               </div>
 
               <Text className={classes.disclaimer}>
-                Indicative timelines for planning only, based on typical service-provider turnaround — actual timing
+                Indicative timelines for planning only, based on typical service-provider turnaround, actual timing
                 depends on your registered agent, bank and the completeness of KYC documents. Not legal advice. Built by aama.io.
               </Text>
             </div>

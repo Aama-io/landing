@@ -7,7 +7,7 @@ import { toolsForPersona } from '@/lib/tools';
 const SITE = 'https://aama.io';
 
 export default function ManagerToolsPage() {
-  const title = 'Fund Tools for Fund Managers — Returns, Carry & Capital Calls | aama.io';
+  const title = 'Fund Tools for Fund Managers, Returns, Carry & Capital Calls | aama.io';
   const description = 'Free tools for active fund managers: IRR/TVPI/DPI/RVPI returns, distribution waterfalls, management fee and carried-interest modelling, capital-call schedules, co-investment and vintage benchmarking. No sign-up.';
   const url = `${SITE}/tools/manager`;
   const tools = toolsForPersona('manager');

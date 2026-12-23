@@ -3,7 +3,7 @@ import classes from './PricingFAQ.module.css';
 export const faqData = [
   {
     question: "How much does aama.io cost?",
-    answer: "Pricing depends on how you operate. SPVs and syndicates are priced per deal — a single-asset SPV is a flat USD 3,900 to form, with annual administration scoped to your fund, and syndicate SPVs are 2% of the amount raised (minimum USD 3,500, maximum USD 10,000). Government and registry fees are extra and passed through at cost. Fund managers running a fund pay a monthly subscription by fund type and AUM, from USD 625/month up to USD 5,000/month. Fund administrators who need only the fund accounting engine start at USD 1,500/month for up to five client funds. Every plan also lists a one-time setup fee."
+    answer: "Pricing depends on how you operate. SPVs and syndicates are priced per deal, a single-asset SPV is a flat USD 3,900 to form, with annual administration scoped to your fund, and syndicate SPVs are 2% of the amount raised (minimum USD 3,500, maximum USD 10,000). Government and registry fees are extra and passed through at cost. Fund managers running a fund pay a monthly subscription by fund type and AUM, from USD 625/month up to USD 5,000/month. Fund administrators who need only the fund accounting engine start at USD 1,500/month for up to five client funds. Every plan also lists a one-time setup fee."
   },
   {
     question: "How much does an SPV cost?",
@@ -11,7 +11,7 @@ export const faqData = [
   },
   {
     question: "Do you offer accounting-only pricing for fund administrators?",
-    answer: "Yes. Fund administration firms that need only the fund accounting engine — double-entry ledger, automated NAV, IFRS 9 / SFRS(I) 9 accounting, reconciliations and audit-ready reports — can choose a Fund Administrators plan from USD 1,500/month, priced by the number of client funds and white-labelled for your clients. The investor/LP portal is an optional add-on rather than bundled, which keeps the cost down."
+    answer: "Yes. Fund administration firms that need only the fund accounting engine, double-entry ledger, automated NAV, IFRS 9 / SFRS(I) 9 accounting, reconciliations and audit-ready reports, can choose a Fund Administrators plan from USD 1,500/month, priced by the number of client funds and white-labelled for your clients. The investor/LP portal is an optional add-on rather than bundled, which keeps the cost down."
   },
   {
     question: "How are the fees calculated?",
@@ -47,7 +47,7 @@ export const faqData = [
   },
   {
     question: "What do the top-tier plans include?",
-    answer: "The top tier of each track — Pro for fund managers, Firm for fund administrators and Platform for SPV leads — adds unlimited usage, a full white-label platform, a dedicated account manager, advanced integrations and priority support. Pricing is tailored to your specific requirements."
+    answer: "The top tier of each track, Pro for fund managers, Firm for fund administrators and Platform for SPV leads, adds unlimited usage, a full white-label platform, a dedicated account manager, advanced integrations and priority support. Pricing is tailored to your specific requirements."
   },
   {
     question: "What happens if my fund grows?",

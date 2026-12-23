@@ -98,7 +98,7 @@ export function VintageBenchmark() {
               </div>
 
               <div className={s.chartCard}>
-                <div className={s.chartTitle}>Quartile position — <span style={{ color: placement.c }}>{placement.t}</span></div>
+                <div className={s.chartTitle}>Quartile position, <span style={{ color: placement.c }}>{placement.t}</span></div>
                 <div style={{ position: 'relative', margin: '34px 4px 8px' }}>
                   <div style={{ display: 'flex', height: 12, borderRadius: 999, overflow: 'hidden' }}>
                     <div style={{ width: `${posOf(q.botQ)}%`, background: '#fca5a5' }} />
@@ -118,14 +118,14 @@ export function VintageBenchmark() {
                 </div>
                 <div style={{ height: 30 }} />
                 <Text size="sm" c="dimmed" mt="md">
-                  {placement.n === 1 ? 'Top-quartile performance — a strong fundraising signal for your next vehicle.'
-                    : placement.n === 2 ? 'Above median — competitive, within reach of the top-quartile line.'
-                    : placement.n === 3 ? 'Below median — narrowing the gap to median is the key IR narrative.'
-                    : 'Bottom quartile for this cohort — context on strategy timing and J-curve stage matters here.'}
+                  {placement.n === 1 ? 'Top-quartile performance, a strong fundraising signal for your next vehicle.'
+                    : placement.n === 2 ? 'Above median, competitive, within reach of the top-quartile line.'
+                    : placement.n === 3 ? 'Below median, narrowing the gap to median is the key IR narrative.'
+                    : 'Bottom quartile for this cohort, context on strategy timing and J-curve stage matters here.'}
                 </Text>
               </div>
 
-              <div className={s.sectionLabel}>{q.label} · {vintage} vintage — net IRR quartiles (sample)</div>
+              <div className={s.sectionLabel}>{q.label} · {vintage} vintage: net IRR quartiles (sample)</div>
               <div className={s.tableCard}>
                 <table className={s.table}>
                   <thead><tr><th>Breakpoint</th><th className={s.num}>Net IRR</th><th>You</th></tr></thead>
@@ -144,12 +144,12 @@ export function VintageBenchmark() {
               <div className={s.noteCard}>
                 <IconInfoCircle size={18} className={s.noteIcon} />
                 <div>
-                  <strong>Sample quartiles — not licensed benchmark data.</strong>
+                  <strong>Sample quartiles, not licensed benchmark data.</strong>
                   <span className={s.noteMuted}> The breakpoints are illustrative placeholders with a simple vintage adjustment. For board-grade benchmarking, plug in a licensed Cambridge Associates, Preqin or Burgiss dataset. Pooled vs median IRR, and TVPI quartiles, are reported separately.</span>
                 </div>
               </div>
 
-              <Text className={s.disclaimer}>Educational tool — not investment advice or a representation of actual benchmark returns. Built by aama.io.</Text>
+              <Text className={s.disclaimer}>Educational tool, not investment advice or a representation of actual benchmark returns. Built by aama.io.</Text>
             </div>
           </div>
         </Container>

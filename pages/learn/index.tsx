@@ -205,7 +205,7 @@ export default function LearnHub({ topics, terms, startHere }: Props) {
           <div className={h.cta}>
             <div>
               <h2 className={h.ctaTitle}>Put the definitions to work</h2>
-              <p className={h.ctaText}>Model waterfalls, VCC costs and returns with our free fund tools — no sign-up.</p>
+              <p className={h.ctaText}>Model waterfalls, VCC costs and returns with our free fund tools, no sign-up.</p>
             </div>
             <Button component={Link} href="/tools" size="md" rightSection={<IconArrowRight size={16} />}>
               Explore free tools

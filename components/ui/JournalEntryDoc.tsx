@@ -55,7 +55,7 @@ export function JournalEntryDoc({ innerRef, entity, subtitle, title, currency, e
         return (
           <div key={i} style={doc.entry}>
             <div style={doc.entryHead}>
-              <span style={doc.entryRef}>{e.ref ? `${e.ref} — ` : ''}{e.heading}</span>
+              <span style={doc.entryRef}>{e.ref ? `${e.ref}: ` : ''}{e.heading}</span>
               {e.date && <span style={doc.entryDate}>{fmtLongDate(e.date)}</span>}
             </div>
             <table style={doc.table}>

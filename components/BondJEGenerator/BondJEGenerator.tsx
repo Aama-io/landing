@@ -153,7 +153,7 @@ export default function BondJEGenerator() {
     const win = window.open('', '_blank', 'width=820,height=1040');
     if (!win) { setErrMsg('Please allow pop-ups to download the PDF.'); setStatus('error'); return; }
     win.document.write(
-      `<!doctype html><html><head><meta charset="utf-8"><title>Bond journal entries — ${name}</title>` +
+      `<!doctype html><html><head><meta charset="utf-8"><title>Bond journal entries, ${name}</title>` +
       `<style>@page{margin:16mm;} body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}</style></head>` +
       `<body>${node.outerHTML}</body></html>`
     );
@@ -177,7 +177,7 @@ export default function BondJEGenerator() {
       if (!res.ok) throw new Error();
       setStatus('done');
     } catch {
-      setStatus('error'); setErrMsg('Couldn’t reach the server — you can still download the PDF above.');
+      setStatus('error'); setErrMsg('Couldn’t reach the server, you can still download the PDF above.');
     }
   }
 
@@ -191,8 +191,8 @@ export default function BondJEGenerator() {
           <span className={s.pill}>Free tool · Fund accounting</span>
           <Title className={s.heroTitle}>Bond accounting <span className={s.accent}>JE generator</span></Title>
           <Text className={s.heroDesc}>
-            Generate IFRS 9 amortised-cost journal entries for a debt instrument — day-1 recognition, effective-interest
-            accruals and maturity — with the full amortisation schedule and effective interest rate solved for you.
+            Generate IFRS 9 amortised-cost journal entries for a debt instrument, day-1 recognition, effective-interest
+            accruals and maturity, with the full amortisation schedule and effective interest rate solved for you.
           </Text>
         </Container>
       </section>
@@ -219,7 +219,7 @@ export default function BondJEGenerator() {
                 <TextInput label="Maturity" type="date" value={maturity} onChange={(e) => setMaturity(e.currentTarget.value)} size="sm" />
               </div>
               <Select
-                label="Accrual entry — show period"
+                label="Accrual entry, show period"
                 data={model.schedule.map((r) => ({ value: String(r.k), label: `Period ${r.k} of ${model.n}` }))}
                 value={String(Math.min(Number(period) || 1, model.n))} onChange={setPeriod} size="sm" className={s.field} allowDeselect={false}
               />
@@ -252,7 +252,7 @@ export default function BondJEGenerator() {
                 <JournalEntryDoc
                   innerRef={docRef}
                   entity={entity} subtitle={name}
-                  title="Journal entries — debt instrument at amortised cost (IFRS 9)"
+                  title="Journal entries, debt instrument at amortised cost (IFRS 9)"
                   currency={currency} entries={entries}
                   footnote="Effective interest method per IFRS 9. Schedule assumes settlement on a coupon date."
                 />
@@ -293,7 +293,7 @@ export default function BondJEGenerator() {
                 <IconInfoCircle size={17} className={d.noteIcon} />
                 <span>
                   Over the bond’s life, total interest income of <strong>{fmtMoney(currency, model.totalIncome)}</strong> is
-                  recognised versus <strong>{fmtMoney(currency, model.totalCoupons)}</strong> of cash coupons — the difference
+                  recognised versus <strong>{fmtMoney(currency, model.totalCoupons)}</strong> of cash coupons, the difference
                   is the {model.isDiscount ? 'discount accreted' : 'premium amortised'} to par.
                 </span>
               </div>
@@ -326,7 +326,7 @@ export default function BondJEGenerator() {
               </div>
 
               <Text className={s.disclaimer}>
-                Illustrative entries for operational convenience only — not accounting or tax advice. Classification,
+                Illustrative entries for operational convenience only, not accounting or tax advice. Classification,
                 effective-interest mechanics and presentation depend on your accounting policies and IFRS 9 business-model
                 assessment; have your auditor review before posting. Built by aama.io.
               </Text>

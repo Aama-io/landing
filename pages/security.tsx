@@ -37,7 +37,7 @@ const CONTROLS = [
   {
     title: 'Application & operations security',
     items: [
-      'Independent vulnerability assessment and penetration testing (VAPT) — summary available under NDA',
+      'Independent vulnerability assessment and penetration testing (VAPT), summary available under NDA',
       'Dependency and infrastructure hardening practices',
       'Incident response process with customer notification as required by contract and law',
       'Availability and support commitments agreed in enterprise SLAs (not a blanket public percentage)',
@@ -79,7 +79,7 @@ export default function SecurityPage() {
                 This page is the public security overview for buyers running vendor due diligence.
                 It describes controls we operate today. Absolute claims (for example a published
                 uptime percentage or a named certification we have not linked) are intentionally
-                omitted here — enterprise commitments are written into the contract and the
+                omitted here, enterprise commitments are written into the contract and the
                 confidential pack.
               </Text>
 

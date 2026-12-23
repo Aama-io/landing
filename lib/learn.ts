@@ -59,17 +59,17 @@ export const LEARN_TOPICS: LearnTopic[] = [
   {
     slug: 'singapore-fund-structures',
     title: 'Singapore fund structures & regulation',
-    blurb: 'VCCs, MAS licensing and tax incentives — how funds are set up and regulated in Singapore.',
+    blurb: 'VCCs, MAS licensing and tax incentives, how funds are set up and regulated in Singapore.',
   },
   {
     slug: 'fund-economics',
     title: 'Fund economics',
-    blurb: 'Waterfalls, carried interest, fees and returns — how money moves between LPs and the GP.',
+    blurb: 'Waterfalls, carried interest, fees and returns, how money moves between LPs and the GP.',
   },
   {
     slug: 'fund-accounting',
     title: 'Fund accounting',
-    blurb: 'NAV, fair value and IFRS 9 / SFRS(I) 9 — how fund books are kept and valued.',
+    blurb: 'NAV, fair value and IFRS 9 / SFRS(I) 9, how fund books are kept and valued.',
   },
   {
     slug: 'lp-reporting',
@@ -112,7 +112,7 @@ export const LEARN_TERMS: LearnTerm[] = [
       },
       {
         heading: 'Appoint a permissible fund manager',
-        body: 'The VCC cannot manage itself. It needs a manager regulated by MAS — a licensed fund management company, a venture capital fund manager, or an eligible family-office arrangement.',
+        body: 'The VCC cannot manage itself. It needs a manager regulated by MAS, a licensed fund management company, a venture capital fund manager, or an eligible family-office arrangement.',
       },
       {
         heading: 'Fill the mandatory roles',
@@ -144,7 +144,7 @@ export const LEARN_TERMS: LearnTerm[] = [
         { label: 'Umbrella route total (ACRA)', value: 'S$8,800' },
       ],
       takeaway:
-        'The umbrella saves S$7,200 in registration fees on two strategies, and also shares one board, secretary, administrator and auditor across both — the larger recurring saving.',
+        'The umbrella saves S$7,200 in registration fees on two strategies, and also shares one board, secretary, administrator and auditor across both, the larger recurring saving.',
     },
     mistakes: [
       'Treating the VCC as a tax scheme. It is not; Section 13O or 13U is applied for separately.',
@@ -186,8 +186,8 @@ export const LEARN_TERMS: LearnTerm[] = [
     relatedSolution: 'vc-pe-firms',
     authorities: ['ACRA', 'MAS'],
     sources: [
-      { label: 'ACRA — Variable Capital Companies', url: 'https://www.acra.gov.sg' },
-      { label: 'MAS — Variable Capital Companies', url: 'https://www.mas.gov.sg' },
+      { label: 'ACRA: Variable Capital Companies', url: 'https://www.acra.gov.sg' },
+      { label: 'MAS: Variable Capital Companies', url: 'https://www.mas.gov.sg' },
     ],
     author: AUTHOR,
     publishedDate: '2026-10-02',
@@ -242,8 +242,8 @@ export const LEARN_TERMS: LearnTerm[] = [
         { label: 'Tier 2: preferred return to LPs', value: '$36M' },
         { label: 'Tier 3: GP catch-up (solves C = 20% × (36 + C), so C = 9)', value: '$9M' },
         { label: 'Distributed after tier 3', value: '$145M' },
-        { label: 'Tier 4: remaining $35M — 80% to LPs', value: '$28M' },
-        { label: 'Tier 4: remaining $35M — 20% to GP', value: '$7M' },
+        { label: 'Tier 4: remaining $35M: 80% to LPs', value: '$28M' },
+        { label: 'Tier 4: remaining $35M: 20% to GP', value: '$7M' },
         { label: 'Total to LPs ($100M + $36M + $28M)', value: '$164M' },
         { label: 'Total carry to GP ($9M + $7M)', value: '$16M' },
       ],
@@ -476,8 +476,8 @@ export const LEARN_TERMS: LearnTerm[] = [
     relatedSolution: 'family-offices',
     authorities: ['MAS', 'IRAS', 'a licensed tax adviser'],
     sources: [
-      { label: 'MAS — Tax incentive schemes for fund management', url: 'https://www.mas.gov.sg' },
-      { label: 'IRAS — Fund tax incentives', url: 'https://www.iras.gov.sg' },
+      { label: 'MAS: Tax incentive schemes for fund management', url: 'https://www.mas.gov.sg' },
+      { label: 'IRAS: Fund tax incentives', url: 'https://www.iras.gov.sg' },
     ],
     author: AUTHOR,
     publishedDate: '2026-10-02',
@@ -732,7 +732,7 @@ export const LEARN_TERMS: LearnTerm[] = [
     relatedSolution: 'vc-pe-firms',
     authorities: ['MAS', 'your fund documents'],
     sources: [
-      { label: 'MAS — Fund management', url: 'https://www.mas.gov.sg' },
+      { label: 'MAS: Fund management', url: 'https://www.mas.gov.sg' },
     ],
     author: AUTHOR,
     publishedDate: '2026-10-02',
@@ -1320,7 +1320,7 @@ export const LEARN_TERMS: LearnTerm[] = [
       },
       {
         q: 'Where does lead carry get calculated?',
-        a: 'At the vehicle level on proceeds, per the deal terms — the same class of calculation as a simple deal-by-deal waterfall.',
+        a: 'At the vehicle level on proceeds, per the deal terms, the same class of calculation as a simple deal-by-deal waterfall.',
       },
     ],
     relatedTerms: ['capital-call', 'carried-interest', 'fund-administrator'],
@@ -1337,7 +1337,7 @@ export const LEARN_TERMS: LearnTerm[] = [
     ],
     relatedSolution: 'spv-syndicates',
     authorities: ['your counsel', 'MAS (if Singapore-facing)'],
-    sources: [{ label: 'aama.io — SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' }],
+    sources: [{ label: 'aama.io: SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' }],
     author: AUTHOR,
     publishedDate: '2026-10-09',
     lastReviewed: '2026-10-09',
@@ -1349,9 +1349,9 @@ export const LEARN_TERMS: LearnTerm[] = [
     shortName: 'Continuation vehicle',
     title: 'What is a Continuation Vehicle? GP-Led Secondaries Explained for Operators',
     description:
-      'A continuation vehicle is a new fund or SPV that lets LPs roll or sell when a GP extends an asset. Elections, onboarding and admin — without assuming a full secondaries desk.',
+      'A continuation vehicle is a new fund or SPV that lets LPs roll or sell when a GP extends an asset. Elections, onboarding and admin, without assuming a full secondaries desk.',
     directAnswer:
-      'A continuation vehicle (CV) is a new private-market vehicle created so a GP can hold assets longer while offering existing LPs a choice to roll into the new vehicle or sell. Operationally it is a fresh vehicle with elections, KYC and capital ops — not merely a rename of the old fund.',
+      'A continuation vehicle (CV) is a new private-market vehicle created so a GP can hold assets longer while offering existing LPs a choice to roll into the new vehicle or sell. Operationally it is a fresh vehicle with elections, KYC and capital ops, not merely a rename of the old fund.',
     keyFacts: [
       { label: 'Triggered by', value: 'GP-led secondary / desire to hold winners past fund life' },
       { label: 'LP choice', value: 'Typically roll, sell, or a mix' },
@@ -1393,7 +1393,7 @@ export const LEARN_TERMS: LearnTerm[] = [
       'Building a full secondaries trading desk before the admin path for elections and onboarding works.',
     ],
     singaporeNote:
-      'CVs in Singapore may sit as a new company, LP or VCC sub-fund. Tax incentives (13O/13U) and MAS licensing follow the manager and structure — confirm with advisors; software does not grant the incentive.',
+      'CVs in Singapore may sit as a new company, LP or VCC sub-fund. Tax incentives (13O/13U) and MAS licensing follow the manager and structure, confirm with advisors; software does not grant the incentive.',
     faqs: [
       {
         q: 'Is a continuation vehicle a type of secondary?',
@@ -1405,7 +1405,7 @@ export const LEARN_TERMS: LearnTerm[] = [
       },
       {
         q: 'Do CVs need different accounting from SPVs?',
-        a: 'Once live, books, NAV and LP reporting are the same class of work as any other private vehicle — which is why reusing SPV/fund admin matters.',
+        a: 'Once live, books, NAV and LP reporting are the same class of work as any other private vehicle, which is why reusing SPV/fund admin matters.',
       },
     ],
     relatedTerms: ['capital-call', 'fund-administrator', 'syndicate'],
@@ -1423,8 +1423,8 @@ export const LEARN_TERMS: LearnTerm[] = [
     relatedSolution: 'spv-syndicates',
     authorities: ['your counsel', 'ILPA guidance on GP-led secondaries'],
     sources: [
-      { label: 'ILPA — GP-led secondaries', url: 'https://ilpa.org' },
-      { label: 'aama.io — SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' },
+      { label: 'ILPA: GP-led secondaries', url: 'https://ilpa.org' },
+      { label: 'aama.io: SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' },
     ],
     author: AUTHOR,
     publishedDate: '2026-10-09',
@@ -1516,8 +1516,8 @@ export const LEARN_TERMS: LearnTerm[] = [
     relatedSolution: 'spv-syndicates',
     authorities: ['Delaware Division of Corporations', 'IRS', 'your US counsel and tax adviser'],
     sources: [
-      { label: 'Delaware Division of Corporations — LLC and LP annual tax', url: 'https://corp.delaware.gov/paytaxes/' },
-      { label: 'aama.io — SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' },
+      { label: 'Delaware Division of Corporations: LLC and LP annual tax', url: 'https://corp.delaware.gov/paytaxes/' },
+      { label: 'aama.io: SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' },
     ],
     author: AUTHOR,
     publishedDate: '2026-10-19',
@@ -1609,8 +1609,8 @@ export const LEARN_TERMS: LearnTerm[] = [
     relatedSolution: 'spv-syndicates',
     authorities: ['ACRA', 'IRAS', 'your Singapore counsel and corporate secretary'],
     sources: [
-      { label: 'aama.io — government fees for a Singapore SPV (checked October 2026)', url: 'https://aama.io/tools/spv-cost-estimator' },
-      { label: 'aama.io — SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' },
+      { label: 'aama.io: government fees for a Singapore SPV (checked October 2026)', url: 'https://aama.io/tools/spv-cost-estimator' },
+      { label: 'aama.io: SPVs & Syndicates', url: 'https://aama.io/solutions/spv-syndicates' },
     ],
     author: AUTHOR,
     publishedDate: '2026-11-23',

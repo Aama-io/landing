@@ -97,8 +97,8 @@ export default function CashflowMetrics() {
           <span className={s.pill}>Free tool · Fund performance</span>
           <Title className={s.heroTitle}>IRR · TVPI · DPI · RVPI <span className={s.accent}>calculator</span></Title>
           <Text className={s.heroDesc}>
-            Enter your fund’s capital calls, distributions and current NAV to get the four numbers every LP asks for —
-            money-weighted IRR and the TVPI / DPI / RVPI multiples — with a cash-flow J-curve.
+            Enter your fund’s capital calls, distributions and current NAV to get the four numbers every LP asks for,
+            money-weighted IRR and the TVPI / DPI / RVPI multiples, with a cash-flow J-curve.
           </Text>
         </Container>
       </section>

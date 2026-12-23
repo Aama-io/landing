@@ -12,7 +12,7 @@ type Juris = 'sg' | 'us' | 'uk';
 function treatment(j: Juris, holdYears: number): { rate: number; basis: string; note: string } {
   if (j === 'sg') return {
     rate: 0,
-    basis: 'Capital in nature — no capital gains tax in Singapore',
+    basis: 'Capital in nature, no capital gains tax in Singapore',
     note: 'Assumes carry is capital gain under a qualifying fund / fund manager. If characterised as income for services, it can be taxable at income tax rates (individuals up to 24%, companies 17%).',
   };
   if (j === 'us') {
@@ -20,8 +20,8 @@ function treatment(j: Juris, holdYears: number): { rate: number; basis: string; 
     return { rate: 0.408, basis: 'Short-term / ordinary income (held < 3 years, §1061)', note: '37% top ordinary rate + 3.8% NIIT, federal only. State tax may apply.' };
   }
   // UK
-  if (holdYears < 3.33) return { rate: 0.47, basis: 'Income-based carried interest (avg hold < 40 months)', note: 'Taxed as income — up to 45% income tax + 2% NIC. Indicative.' };
-  return { rate: 0.32, basis: 'Carried interest CGT rate (indicative 2025/26)', note: 'UK carry taxation is being reformed into the income-tax framework from April 2026 (an effective rate via a 72.5% multiplier) — confirm the current rules.' };
+  if (holdYears < 3.33) return { rate: 0.47, basis: 'Income-based carried interest (avg hold < 40 months)', note: 'Taxed as income, up to 45% income tax + 2% NIC. Indicative.' };
+  return { rate: 0.32, basis: 'Carried interest CGT rate (indicative 2025/26)', note: 'UK carry taxation is being reformed into the income-tax framework from April 2026 (an effective rate via a 72.5% multiplier), confirm the current rules.' };
 }
 
 const NAMES: Record<Juris, string> = { sg: 'Singapore', us: 'United States', uk: 'United Kingdom' };
@@ -61,7 +61,7 @@ export function CarryTaxEstimator() {
           <span className={s.pill}>Free tool · GP tax</span>
           <Title className={s.heroTitle}>Carried interest <span className={s.accent}>tax estimator</span></Title>
           <Text className={s.heroDesc}>
-            Estimate the tax on carried interest across Singapore, the US and the UK — and see how holding period and
+            Estimate the tax on carried interest across Singapore, the US and the UK, and see how holding period and
             jurisdiction change what a GP keeps. Indicative rates, not tax advice.
           </Text>
         </Container>
@@ -101,7 +101,7 @@ export function CarryTaxEstimator() {
               </div>
 
               <div className={s.recCard} style={{ marginTop: 16 }}>
-                <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mantine-color-blue-6)' }}>{NAMES[juris]} — tax basis</div>
+                <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mantine-color-blue-6)' }}>{NAMES[juris]}, tax basis</div>
                 <div style={{ fontSize: 'clamp(1.15rem,2.2vw,1.4rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--text-strong)', margin: '4px 0 10px', lineHeight: 1.2 }}>{sel.basis}</div>
                 <Text size="sm" c="dimmed">{sel.note}</Text>
               </div>
@@ -130,7 +130,7 @@ export function CarryTaxEstimator() {
               <div className={s.noteCard}>
                 <IconInfoCircle size={18} className={s.noteIcon} />
                 <div>
-                  <strong>Indicative only — not tax advice.</strong>
+                  <strong>Indicative only, not tax advice.</strong>
                   <span className={s.noteMuted}> Carried-interest taxation is highly fact-specific and actively changing (US §1061, UK 2025–26 reforms, Singapore characterisation rules). Rates here are simplified federal/headline figures and ignore state/local tax, reliefs, treaty positions and personal circumstances. Always engage a qualified tax adviser.</span>
                 </div>
               </div>

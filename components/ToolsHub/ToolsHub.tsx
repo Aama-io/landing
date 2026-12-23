@@ -41,7 +41,7 @@ export function ToolsHub() {
           <span className={s.pill}>Free tools · {ALL_TOOLS.length} and counting</span>
           <Title className={s.heroTitle}>Fund tools, <span className={s.accent}>free to use</span></Title>
           <Text className={s.heroDesc}>
-            A growing toolkit for fund managers, GPs and LPs — from Singapore VCC structuring to waterfalls, returns and
+            A growing toolkit for fund managers, GPs and LPs, from Singapore VCC structuring to waterfalls, returns and
             LP-facing documents. No sign-up, every input shareable by link.
           </Text>
         </Container>

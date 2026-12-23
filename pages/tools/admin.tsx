@@ -7,7 +7,7 @@ import { toolsForPersona } from '@/lib/tools';
 const SITE = 'https://aama.io';
 
 export default function AdminToolsPage() {
-  const title = 'Fund Tools for Fund Administrators — Accruals, NAV & LP Docs | aama.io';
+  const title = 'Fund Tools for Fund Administrators, Accruals, NAV & LP Docs | aama.io';
   const description = 'Free tools for fund administrators: management fee accruals, expense-ratio benchmarking, IRR/TVPI/DPI for LP packs, capital-call schedules and drawdown-notice generation for month-end and reporting. No sign-up.';
   const url = `${SITE}/tools/admin`;
   const tools = toolsForPersona('admin');

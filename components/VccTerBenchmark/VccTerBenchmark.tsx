@@ -55,7 +55,7 @@ export function VccTerBenchmark() {
   const cheaperThan = Math.round(100 - pct);
 
   const verdict = pct <= 25 ? { t: 'Among the leanest', c: '#16a34a' }
-    : pct <= 50 ? { t: 'Below median — competitive', c: '#1f5aff' }
+    : pct <= 50 ? { t: 'Below median, competitive', c: '#1f5aff' }
     : pct <= 75 ? { t: 'Above median', c: '#d97706' }
     : { t: 'Expensive vs peers', c: '#e8553e' };
 
@@ -65,8 +65,8 @@ export function VccTerBenchmark() {
   const markerPos = posOf(ter);
 
   const sizeNote = aum > 0 && aum < 50
-    ? 'Funds under ~S$50M typically run a higher TER — fixed costs spread over a smaller base, so judge yourself kindly against the median.'
-    : aum >= 500 ? 'At your scale, fixed costs dilute heavily — leading funds of this size often sit below the 25th percentile.'
+    ? 'Funds under ~S$50M typically run a higher TER, fixed costs spread over a smaller base, so judge yourself kindly against the median.'
+    : aum >= 500 ? 'At your scale, fixed costs dilute heavily, leading funds of this size often sit below the 25th percentile.'
     : 'Mid-size funds cluster around the median; the marginal cost lever is usually fund administration and audit.';
 
   const kpis = [
@@ -103,7 +103,7 @@ export function VccTerBenchmark() {
 
               <div className={s.sliderTop} style={{ marginTop: 16 }}><span className={s.fieldLabel} style={{ margin: 0 }}>Other operating costs</span><span className={s.sliderVal}>{otherBps} bps</span></div>
               <Slider value={otherBps} onChange={setOtherBps} min={0} max={250} step={5} color="blue" size="sm" label={null} />
-              <div className={s.hint}>Admin, audit, custody, directors, tax & regulatory — as bps of NAV.</div>
+              <div className={s.hint}>Admin, audit, custody, directors, tax & regulatory, as bps of NAV.</div>
 
               <div className={s.divider} />
               <label className={s.fieldLabel}>Fund AUM (context)</label>
@@ -126,7 +126,7 @@ export function VccTerBenchmark() {
               </div>
 
               <div className={s.chartCard}>
-                <div className={s.chartTitle}>Where you sit — <span style={{ color: verdict.c }}>{verdict.t}</span></div>
+                <div className={s.chartTitle}>Where you sit, <span style={{ color: verdict.c }}>{verdict.t}</span></div>
                 {/* Quartile gauge */}
                 <div style={{ position: 'relative', margin: '34px 4px 8px' }}>
                   <div style={{ display: 'flex', height: 12, borderRadius: 999, overflow: 'hidden' }}>
@@ -152,7 +152,7 @@ export function VccTerBenchmark() {
                 <Text size="sm" c="dimmed" mt="md">{sizeNote}</Text>
               </div>
 
-              <div className={s.sectionLabel}>{d.label} — peer TER distribution (sample)</div>
+              <div className={s.sectionLabel}>{d.label}: peer TER distribution (sample)</div>
               <div className={s.tableCard}>
                 <table className={s.table}>
                   <thead><tr><th>Percentile</th><th className={s.num}>TER (bps)</th><th className={s.num}>TER (%)</th><th>Read</th></tr></thead>
@@ -172,12 +172,12 @@ export function VccTerBenchmark() {
               <div className={s.noteCard}>
                 <IconInfoCircle size={18} className={s.noteIcon} />
                 <div>
-                  <strong>Sample distribution — not real benchmark data.</strong>
+                  <strong>Sample distribution, not real benchmark data.</strong>
                   <span className={s.noteMuted}> The peer percentiles above are illustrative placeholders. For a defensible benchmark, plug in a licensed dataset (e.g. SGX-listed peers, Morningstar, or your fund administrator’s book). TER excludes performance fees, which are compared separately.</span>
                 </div>
               </div>
 
-              <Text className={s.disclaimer}>Educational tool — not investment advice or a representation of market rates. Built by aama.io.</Text>
+              <Text className={s.disclaimer}>Educational tool, not investment advice or a representation of market rates. Built by aama.io.</Text>
             </div>
           </div>
         </Container>

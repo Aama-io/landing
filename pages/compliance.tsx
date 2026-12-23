@@ -26,7 +26,7 @@ export default function CompliancePage() {
                 The platform comprises Fund Accounting, Fund Administration (with a white-labeled investor / LP portal)
                 and SPV Fund Management. It is designed to help licensed fund managers, fund administrators and SPV
                 leads meet their operational and reporting needs. Regulatory obligations remain with the licensed
-                manager or administrator; aama.io provides software controls, records and reports — it does not
+                manager or administrator; aama.io provides software controls, records and reports, it does not
                 guarantee regulatory compliance outcomes.
               </Text>
 

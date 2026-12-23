@@ -23,8 +23,8 @@ const CX: Record<string, number> = { simple: 1, moderate: 1.3, complex: 1.65 };
 
 const FM: Record<string, { label: string; setup: Range; annual: Range; note: string }> = {
   external: { label: 'External FM', setup: [8000, 18000], annual: [0, 0], note: 'Appointing an external MAS-licensed fund manager. Their investment management fee is charged separately, typically on AUM, and is not included below.' },
-  cms: { label: 'Own CMS licence', setup: [20000, 40000], annual: [30000, 60000], note: 'Running your own Capital Markets Services licence — the figures include licence compliance setup and ongoing maintenance.' },
-  rfmc: { label: 'RFMC', setup: [12000, 25000], annual: [18000, 35000], note: 'Registered Fund Management Company route — reflects registration and ongoing compliance obligations.' },
+  cms: { label: 'Own CMS licence', setup: [20000, 40000], annual: [30000, 60000], note: 'Running your own Capital Markets Services licence: the figures include licence compliance setup and ongoing maintenance.' },
+  rfmc: { label: 'RFMC', setup: [12000, 25000], annual: [18000, 35000], note: 'Registered Fund Management Company route: reflects registration and ongoing compliance obligations.' },
 };
 
 const TAX: Record<string, Range> = { none: [0, 0], '13O': [15000, 28000], '13U': [20000, 38000] };
@@ -58,7 +58,7 @@ export function VccCostEstimator() {
     const setupRows: { k: string; r: Range }[] = [
       { k: 'VCC incorporation & registration', r: [8000, 10000] },
       { k: 'Legal structuring & fund documents', r: scale([25000, 55000], cx) },
-      { k: `Fund manager setup — ${fm.label}`, r: fm.setup },
+      { k: `Fund manager setup: ${fm.label}`, r: fm.setup },
     ];
     if (taxScheme !== 'none') setupRows.push({ k: `Tax incentive application (${taxScheme})`, r: TAX[taxScheme] });
     if (subs > 0) setupRows.push({ k: `Sub-fund setup × ${subs}`, r: scale([9000, 18000], subs) });
@@ -71,7 +71,7 @@ export function VccCostEstimator() {
       { k: 'Tax compliance & filing', r: scale([5000, 12000], cx) },
       { k: 'Regulatory & MAS annual', r: [3000, 8000] },
     ];
-    if (fm.annual[1] > 0) annualRows.push({ k: `Manager compliance — ${fm.label}`, r: fm.annual });
+    if (fm.annual[1] > 0) annualRows.push({ k: `Manager compliance: ${fm.label}`, r: fm.annual });
     if (subs > 0) annualRows.push({ k: `Sub-fund admin & audit × ${subs}`, r: scale([15000, 30000], subs) });
 
     const setupTotal = sumRanges(setupRows.map((x) => x.r));
@@ -226,13 +226,13 @@ export function VccCostEstimator() {
                   <strong>{model.fmNote}</strong>
                   <span className={classes.noteMuted}>
                     {' '}Not included: AUM-based management fees, custody/bank charges, transaction and onboarding costs, and GST.
-                    The 13O / 13U schemes carry minimum fund-size and local business-spending conditions — confirm current MAS criteria before relying on eligibility.
+                    The 13O / 13U schemes carry minimum fund-size and local business-spending conditions, confirm current MAS criteria before relying on eligibility.
                   </span>
                 </div>
               </div>
 
               <Text className={classes.disclaimer}>
-                Indicative market ranges for planning only — not a quote, and not legal, tax or financial advice. Actual fees
+                Indicative market ranges for planning only, not a quote, and not legal, tax or financial advice. Actual fees
                 vary by service provider, strategy and negotiation. Validate every figure with your counsel, fund administrator
                 and tax adviser. Built by aama.io.
               </Text>

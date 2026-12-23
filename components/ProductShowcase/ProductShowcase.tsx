@@ -166,7 +166,7 @@ export function ProductShowcase() {
         <SectionHeading
           eyebrow="Product tour"
           title="Three products, one platform"
-          description="Fund administration software, sold as three products: Fund Accounting, Fund Administration and SPV Administration. Administrators, managers and syndicate leads license the one they need — or all three."
+          description="Fund administration software, sold as three products: Fund Accounting, Fund Administration and SPV Administration. Administrators, managers and syndicate leads license the one they need, or all three."
         />
 
         <div className={classes.switch} role="tablist" aria-label="Products">

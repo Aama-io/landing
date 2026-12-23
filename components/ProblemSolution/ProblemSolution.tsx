@@ -16,7 +16,7 @@ const workflows = [
   },
   {
     area: 'NAV & fund accounting',
-    before: 'Calculated in Excel — formula risk, no audit trail, no version control.',
+    before: 'Calculated in Excel, formula risk, no audit trail, no version control.',
     after: 'Calculated automatically, IFRS 9 / SFRS(I) 9 native, fully audit-trailed.',
   },
   {
@@ -37,7 +37,7 @@ const workflows = [
   {
     area: 'Vendor stack',
     before: 'Separate tools for accounting, the LP portal, e-signatures and reporting.',
-    after: 'Administration, accounting and the investor portal — one vendor, one data model.',
+    after: 'Administration, accounting and the investor portal, one vendor, one data model.',
   },
 ];
 
@@ -79,7 +79,7 @@ export function ProblemSolution() {
             <Text className={classes.lede}>
               Mid-market managers, fund administrators and SPV leads are stuck between Excel and
               enterprise systems priced for billion-dollar funds. aama.io consolidates fund
-              administration, fund accounting and the investor portal into one system — built for
+              administration, fund accounting and the investor portal into one system, built for
               Singapore and APAC.
             </Text>
           </div>

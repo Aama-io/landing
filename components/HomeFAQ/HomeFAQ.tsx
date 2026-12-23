@@ -44,15 +44,15 @@ export const HOME_FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'Is aama.io only for Singapore funds and VCCs?',
-    a: "No — aama.io is Singapore-first, with native MAS alignment and VCC sub-fund support, but it isn't Singapore-only. The same platform runs funds and single-deal SPVs structured in Cayman, BVI or Delaware, with IFRS 9 / SFRS(I) 9 accounting throughout.",
+    a: "No. Aama.io is Singapore-first, with native MAS alignment and VCC sub-fund support, but it isn't Singapore-only. The same platform runs funds and single-deal SPVs structured in Cayman, BVI or Delaware, with IFRS 9 / SFRS(I) 9 accounting throughout.",
   },
   {
     q: 'Can I use aama.io for a single SPV or syndicate, not a full fund?',
-    a: 'Yes. A single-deal or multi-asset SPV can be set up and administered on its own — cap table, KYC/AML, lead carry and IFRS-ready accounting — without standing up a full fund first.',
+    a: 'Yes. A single-deal or multi-asset SPV can be set up and administered on its own, cap table, KYC/AML, lead carry and IFRS-ready accounting, without standing up a full fund first.',
   },
   {
     q: 'How is this different from running a fund on spreadsheets or generic accounting software?',
-    a: "Spreadsheets and generic bookkeeping tools don't know what a capital call, a waterfall or a preferred return is — every fund-specific calculation gets rebuilt by hand, in a new file, every time. aama.io's general ledger, NAV engine and investor portal share one data model, so capital calls, distributions, fees and carry are calculated automatically and stay reconciled.",
+    a: "Spreadsheets and generic bookkeeping tools don't know what a capital call, a waterfall or a preferred return is, every fund-specific calculation gets rebuilt by hand, in a new file, every time. aama.io's general ledger, NAV engine and investor portal share one data model, so capital calls, distributions, fees and carry are calculated automatically and stay reconciled.",
   },
   {
     q: 'Who is aama.io built for?',

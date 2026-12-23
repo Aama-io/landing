@@ -8,7 +8,7 @@ const SITE = 'https://aama.io';
 
 export default function ToolsIndexPage() {
   const title = 'Free Fund Tools for GPs, LPs & Fund Managers | aama.io';
-  const description = 'A free toolkit for fund managers — Singapore VCC structuring, MAS licensing, waterfalls, carried interest, IRR/TVPI/DPI, capital calls, co-investment and fund benchmarking. No sign-up.';
+  const description = 'A free toolkit for fund managers, Singapore VCC structuring, MAS licensing, waterfalls, carried interest, IRR/TVPI/DPI, capital calls, co-investment and fund benchmarking. No sign-up.';
   const url = `${SITE}/tools`;
 
   const itemList = {

@@ -22,7 +22,7 @@ const stats = [
   {
     icon: IconUsersGroup,
     value: '5×',
-    label: 'Growth in daily transactions and clients — same operations headcount',
+    label: 'Growth in daily transactions and clients: same operations headcount',
   },
   {
     icon: IconChartLine,

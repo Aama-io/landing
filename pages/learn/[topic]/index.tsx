@@ -49,7 +49,7 @@ export default function LearnTopicPage({ topic, terms }: Props) {
   return (
     <InnerLayout>
       <SEO
-        title={`${topic.title} — Definitions and Guides`}
+        title={`${topic.title}, Definitions and Guides`}
         description={`${topic.blurb} Plain-English definitions with worked examples and the Singapore angle.`}
         ogUrl={url}
       />

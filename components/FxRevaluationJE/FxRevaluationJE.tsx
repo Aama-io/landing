@@ -61,7 +61,7 @@ export default function FxRevaluationJE() {
     }
     return [{
       ref: 'JE-1', date: periodEnd,
-      heading: `FX revaluation — ${m.gain >= 0 ? 'gain' : 'loss'}`,
+      heading: `FX revaluation: ${m.gain >= 0 ? 'gain' : 'loss'}`,
       narrative: `retranslation of the ${foreignCcy} monetary item to the closing rate of ${closeRate} (IAS 21), recognised in profit or loss.`,
       lines,
     }];
@@ -73,7 +73,7 @@ export default function FxRevaluationJE() {
     const win = window.open('', '_blank', 'width=820,height=1040');
     if (!win) { setErrMsg('Please allow pop-ups to download the PDF.'); setStatus('error'); return; }
     win.document.write(
-      `<!doctype html><html><head><meta charset="utf-8"><title>FX revaluation journal entry — ${entity}</title>` +
+      `<!doctype html><html><head><meta charset="utf-8"><title>FX revaluation journal entry, ${entity}</title>` +
       `<style>@page{margin:16mm;} body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}</style></head>` +
       `<body>${node.outerHTML}</body></html>`
     );
@@ -97,7 +97,7 @@ export default function FxRevaluationJE() {
       if (!res.ok) throw new Error();
       setStatus('done');
     } catch {
-      setStatus('error'); setErrMsg('Couldn’t reach the server — you can still download the PDF above.');
+      setStatus('error'); setErrMsg('Couldn’t reach the server, you can still download the PDF above.');
     }
   }
 
@@ -110,7 +110,7 @@ export default function FxRevaluationJE() {
           <Title className={s.heroTitle}>FX revaluation <span className={s.accent}>JE generator</span></Title>
           <Text className={s.heroDesc}>
             Retranslate a foreign-currency monetary item to the closing rate under IAS 21, compute the period-end gain or
-            loss, and produce the revaluation journal entry — ready to post and download.
+            loss, and produce the revaluation journal entry, ready to post and download.
           </Text>
         </Container>
       </section>
@@ -166,7 +166,7 @@ export default function FxRevaluationJE() {
                 <JournalEntryDoc
                   innerRef={docRef}
                   entity={entity} subtitle={`${desc} · ${foreignCcy} ${m.amt.toLocaleString('en-US')}`}
-                  title="Journal entry — foreign exchange revaluation (IAS 21)"
+                  title="Journal entry, foreign exchange revaluation (IAS 21)"
                   currency={funcCcy} entries={entries}
                   footnote="Monetary items only. Non-monetary items carried at historical cost are not retranslated."
                 />
@@ -209,7 +209,7 @@ export default function FxRevaluationJE() {
               </div>
 
               <Text className={s.disclaimer}>
-                Illustrative entry for operational convenience only — not accounting or tax advice. Treatment of monetary vs
+                Illustrative entry for operational convenience only, not accounting or tax advice. Treatment of monetary vs
                 non-monetary items, and whether differences go to P&L or OCI, depends on your accounting policies under IAS 21;
                 have your auditor review before posting. Built by aama.io.
               </Text>

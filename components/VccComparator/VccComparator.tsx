@@ -21,17 +21,17 @@ const dimensions: {
   {
     label: 'Asset & liability ring-fencing',
     umbrella: 'Statutory segregation between sub-funds',
-    standalone: 'Full separation — its own legal entity',
+    standalone: 'Full separation, its own legal entity',
   },
   {
     label: 'Incremental cost per fund',
-    umbrella: 'Lower — shared umbrella structure',
-    standalone: 'Higher — a new entity each time',
+    umbrella: 'Lower, shared umbrella structure',
+    standalone: 'Higher, a new entity each time',
   },
   {
     label: 'Time to launch a new fund',
-    umbrella: 'Faster — add a sub-fund',
-    standalone: 'Slower — incorporate a new VCC',
+    umbrella: 'Faster, add a sub-fund',
+    standalone: 'Slower, incorporate a new VCC',
   },
   {
     label: 'Service providers',
@@ -45,8 +45,8 @@ const dimensions: {
   },
   {
     label: 'Spin-off or sale of a fund',
-    umbrella: 'More involved — sits within the umbrella',
-    standalone: 'Cleaner — transfer the whole entity',
+    umbrella: 'More involved, sits within the umbrella',
+    standalone: 'Cleaner, transfer the whole entity',
   },
   {
     label: 'Tax incentives (13O / 13U)',
@@ -84,10 +84,10 @@ export function VccComparator() {
 
     if (numFunds >= 2) {
       score += (numFunds - 1) * 1.5;
-      pros.push({ dir: 'umbrella', text: `You're planning ${numFunds} strategies — an umbrella holds them as ring-fenced sub-funds under one structure.` });
+      pros.push({ dir: 'umbrella', text: `You're planning ${numFunds} strategies, an umbrella holds them as ring-fenced sub-funds under one structure.` });
     } else {
       score -= 3;
-      pros.push({ dir: 'standalone', text: 'A single fund rarely justifies an umbrella — a standalone VCC keeps it simple.' });
+      pros.push({ dir: 'standalone', text: 'A single fund rarely justifies an umbrella, a standalone VCC keeps it simple.' });
     }
     if (planMore) {
       score += 2.5;
@@ -125,8 +125,8 @@ export function VccComparator() {
   const recLabel = rec === 'umbrella' ? 'Umbrella VCC' : 'Standalone VCC';
   const recSub =
     rec === 'umbrella'
-      ? 'One VCC with multiple ring-fenced sub-funds — efficient for a range of strategies.'
-      : 'A single, self-contained VCC — simplest and cleanest for one strategy.';
+      ? 'One VCC with multiple ring-fenced sub-funds, efficient for a range of strategies.'
+      : 'A single, self-contained VCC, simplest and cleanest for one strategy.';
 
   return (
     <>
@@ -138,8 +138,8 @@ export function VccComparator() {
             Umbrella vs standalone <span className={classes.accent}>VCC structure</span>
           </Title>
           <Text className={classes.heroDesc}>
-            Answer a few questions about your fund plans and see which Variable Capital Company structure fits —
-            an umbrella with sub-funds, or a standalone VCC — with a full side-by-side comparison.
+            Answer a few questions about your fund plans and see which Variable Capital Company structure fits,
+            an umbrella with sub-funds, or a standalone VCC, with a full side-by-side comparison.
           </Text>
         </Container>
       </section>
@@ -264,7 +264,7 @@ export function VccComparator() {
           </div>
 
           <Text className={classes.disclaimer}>
-            Educational guidance, not legal or tax advice — confirm structuring with your fund counsel and administrator.
+            Educational guidance, not legal or tax advice, confirm structuring with your fund counsel and administrator.
             Both umbrella and standalone VCCs are eligible for the 13O / 13U tax incentive schemes. Built by aama.io.
           </Text>
         </Container>

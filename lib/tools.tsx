@@ -93,7 +93,7 @@ export const PERSONAS: PersonaMeta[] = [
     href: '/tools/founder',
     label: 'Fund Founder / GP',
     tagline: 'Pre-launch & structuring',
-    blurb: 'Structure, license and cost out your fund — and model GP economics before you finalise the LPA.',
+    blurb: 'Structure, license and cost out your fund, and model GP economics before you finalise the LPA.',
     icon: IconRocket,
   },
   {
@@ -101,7 +101,7 @@ export const PERSONAS: PersonaMeta[] = [
     href: '/tools/manager',
     label: 'Fund Manager',
     tagline: 'Performance & compliance',
-    blurb: 'Run the fund — returns, capital calls, carried interest and the numbers your LPs expect.',
+    blurb: 'Run the fund, returns, capital calls, carried interest and the numbers your LPs expect.',
     icon: IconChartLine,
   },
   {

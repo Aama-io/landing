@@ -102,7 +102,7 @@ export function ProductDetail({
         </Container>
       </section>
 
-      {/* Benefits — a single ruled strip, not a card grid */}
+      {/* Benefits, a single ruled strip, not a card grid */}
       {data.benefits.length > 0 && (
         <section className={`${s.section} ${s.sectionMuted}`}>
           <Container size="xl">
@@ -128,7 +128,7 @@ export function ProductDetail({
         </section>
       )}
 
-      {/* Capabilities — tab rail and a detail panel */}
+      {/* Capabilities, tab rail and a detail panel */}
       <section className={s.section}>
         <Container size="xl">
           <div className={s.leftHead}>
@@ -199,7 +199,7 @@ export function ProductDetail({
         </Container>
       </section>
 
-      {/* AI-assisted accounting — only on pages that supply it */}
+      {/* AI-assisted accounting, only on pages that supply it */}
       {data.aiSection && (
         <section className={`${s.section} ${s.sectionMuted}`} id="ai">
           <Container size="xl">
@@ -290,7 +290,7 @@ export function ProductDetail({
         </section>
       )}
 
-      {/* Use cases — numbered rows with metrics aligned right */}
+      {/* Use cases, numbered rows with metrics aligned right */}
       {data.useCases && data.useCases.length > 0 && (
         <section className={`${s.section} ${s.sectionMuted}`}>
           <Container size="xl">
@@ -325,7 +325,7 @@ export function ProductDetail({
         </section>
       )}
 
-      {/* Key features — rounded ink band */}
+      {/* Key features, rounded ink band */}
       {data.keyFeatures && data.keyFeatures.length > 0 && (
         <section className={s.bandSection}>
           <Container size="xl">
@@ -351,7 +351,7 @@ export function ProductDetail({
         </section>
       )}
 
-      {/* FAQ — sticky intro beside the accordion */}
+      {/* FAQ, sticky intro beside the accordion */}
       <section className={`${s.section} ${s.sectionMuted}`}>
         <Container size="xl">
           <div className={s.split}>

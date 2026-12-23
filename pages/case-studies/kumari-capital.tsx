@@ -49,7 +49,7 @@ export default function KumariCapitalCaseStudy() {
     <>
       <SEO
         title="Kumari Capital Case Study | aama.io Fund Accounting"
-        description="How Kumari Capital replaced a legacy mutual-fund system and grew transaction volume five-fold on the same operations team — with daily NAV across 15+ funds."
+        description="How Kumari Capital replaced a legacy mutual-fund system and grew transaction volume five-fold on the same operations team, with daily NAV across 15+ funds."
         keywords="Kumari Capital case study, fund accounting case study, mutual fund NAV software, fund operations automation"
       />
       <PageSchema

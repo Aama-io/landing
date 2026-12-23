@@ -48,7 +48,7 @@ export default function BlogPage({ posts }: { posts: BlogPost[] }) {
 
   // Define SEO metadata
   const seoTitle = "Fund Administration Insights & News";
-  const seoDescription = "Practical guides on Singapore fund administration — VCC structuring, family office compliance, SPVs and syndicates, distribution waterfalls and IFRS 9 / SFRS(I) 9 fund accounting.";
+  const seoDescription = "Practical guides on Singapore fund administration, VCC structuring, family office compliance, SPVs and syndicates, distribution waterfalls and IFRS 9 / SFRS(I) 9 fund accounting.";
   const seoKeywords = "fund administration Singapore, VCC structuring, family office compliance, SPV administration, distribution waterfall, IFRS 9 fund accounting, MAS licensing";
   const seoUrl = "https://aama.io/blog";
   const seoImage = posts.length > 0 ? posts[0].coverImage : '/fund-types/mutual-fund.jpg';
@@ -104,7 +104,7 @@ export default function BlogPage({ posts }: { posts: BlogPost[] }) {
             <span className={s.pill}>aama.io blog</span>
             <Title className={classes.title}>Fund administration <span className={s.accent}>insights</span></Title>
             <Text className={classes.subtitle}>
-              Practical guides on distribution waterfalls, VCC and family office structuring, SPVs and syndicates, and Singapore fund operations — plus deep dives behind our free tools.
+              Practical guides on distribution waterfalls, VCC and family office structuring, SPVs and syndicates, and Singapore fund operations, plus deep dives behind our free tools.
             </Text>
           </Stack>
 
@@ -148,7 +148,7 @@ export default function BlogPage({ posts }: { posts: BlogPost[] }) {
 
           {filtered.length > 0 ? (
             <>
-              {/* Featured Post — only for the unfiltered, latest-first view */}
+              {/* Featured Post, only for the unfiltered, latest-first view */}
               {featured && (
                 <Card className={classes.featuredPost} mb={50}>
                   <Grid gutter={30}>
@@ -305,7 +305,7 @@ export default function BlogPage({ posts }: { posts: BlogPost[] }) {
                 <div className={classes.toolsCtaGlow} />
                 <h2 className={classes.toolsCtaTitle}>Put the ideas to work</h2>
                 <p className={classes.toolsCtaText}>
-                  Every guide pairs with a free, no-signup tool — distribution waterfalls, IRR / TVPI, VCC structuring,
+                  Every guide pairs with a free, no-signup tool, distribution waterfalls, IRR / TVPI, VCC structuring,
                   capital calls and more.
                 </p>
                 <Button component={Link} href="/tools" size="md" radius="md" rightSection={<IconArrowRight size={18} />}>
@@ -334,8 +334,8 @@ export default function BlogPage({ posts }: { posts: BlogPost[] }) {
             <Stack align="center" justify="center" gap="xl" className={classes.content} py={50}>
               <Title className={classes.noPostsTitle}>No Blog Posts Found</Title>
               <Text className={classes.description}>
-                We're working on bringing you valuable insights about fund administration, blockchain technology,
-                and investment strategies. Stay tuned!
+                We're working on bringing you valuable insights about fund administration, fund accounting
+                and SPV operations. Check back soon.
               </Text>
               <Group justify="center">
                 <Button

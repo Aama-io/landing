@@ -51,7 +51,7 @@ function buildObligations(entity: Entity, nonUs: boolean, extension: boolean): O
     sort: 0,
     label: 'Maintain a Delaware registered agent and registered office',
     kind: 'statutory',
-    note: 'Required at all times. If the agent resigns or your fee lapses, the entity can fall out of good standing — diarise the annual renewal.',
+    note: 'Required at all times. If the agent resigns or your fee lapses, the entity can fall out of good standing, diarise the annual renewal.',
   });
 
   if (entity === 'corp') {
@@ -69,7 +69,7 @@ function buildObligations(entity: Entity, nonUs: boolean, extension: boolean): O
       id: 'de-tax',
       when: 'Jun 1',
       sort: 601,
-      label: 'Delaware annual tax — flat $300',
+      label: 'Delaware annual tax: flat $300',
       form: 'Annual tax (no return)',
       kind: 'statutory',
       note: 'Paid online to the Division of Corporations. Late payment adds a penalty and monthly interest, and prolonged non-payment can cost the entity its good standing. Delaware has no annual report for LLCs and LPs.',
@@ -92,7 +92,7 @@ function buildObligations(entity: Entity, nonUs: boolean, extension: boolean): O
       label: 'Partnership return and one Schedule K-1 per investor',
       form: 'Form 1065 + K-1',
       kind: 'statutory',
-      note: 'The IRS late-filing penalty accrues per partner, per month — so it scales with investor count. LPs need the K-1 to file their own returns, so late K-1s are the most visible compliance failure.',
+      note: 'The IRS late-filing penalty accrues per partner, per month, so it scales with investor count. LPs need the K-1 to file their own returns, so late K-1s are the most visible compliance failure.',
     });
     if (extension) {
       out.push({
@@ -134,7 +134,7 @@ function buildObligations(entity: Entity, nonUs: boolean, extension: boolean): O
         id: 'smllc-us',
         when: 'With the owner’s return',
         sort: 1,
-        label: 'No separate federal return — the LLC’s activity is reported on the US owner’s own return',
+        label: 'No separate federal return: the LLC’s activity is reported on the US owner’s own return',
         kind: 'practice',
         note: 'If a second member is admitted, the LLC is by default taxed as a partnership and the Form 1065 / K-1 obligations apply from that point.',
       });
@@ -200,7 +200,7 @@ function buildObligations(entity: Entity, nonUs: boolean, extension: boolean): O
         label: 'Annual return and per-partner statements for tax withheld on effectively connected income',
         form: 'Form 8804 + 8805',
         kind: 'statutory',
-        note: 'Only if the vehicle has income effectively connected with a US trade or business allocable to foreign partners. A vehicle that only holds shares in a C-corporation usually does not — confirm with your tax adviser.',
+        note: 'Only if the vehicle has income effectively connected with a US trade or business allocable to foreign partners. A vehicle that only holds shares in a C-corporation usually does not, confirm with your tax adviser.',
       });
       out.push({
         id: '1446',
@@ -375,7 +375,7 @@ export function DelawareSpvCalendar() {
                 ))}
               </div>
 
-              <div className={classes.sectionLabel}>{ENTITY_LABEL[entity]} — dated obligations (calendar year)</div>
+              <div className={classes.sectionLabel}>{ENTITY_LABEL[entity]}: dated obligations (calendar year)</div>
               <div className={classes.stepList}>{dated.map(renderItem)}</div>
 
               <div className={classes.sectionLabel} style={{ marginTop: 24 }}>Ongoing and recurring</div>
@@ -393,7 +393,7 @@ export function DelawareSpvCalendar() {
               </div>
 
               <Text className={classes.disclaimer}>
-                General information for planning only — not legal or tax advice. Filing requirements depend on how the
+                General information for planning only, not legal or tax advice. Filing requirements depend on how the
                 SPV is structured, what it holds and who invests, and the rules and fees change. Confirm each item with
                 your US tax adviser and registered agent. Built by aama.io.
               </Text>
