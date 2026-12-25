@@ -193,104 +193,141 @@ export const blogPosts: BlogPost[] = [
     id: '11',
     title: 'Fund Management vs Fund Administration: What’s the Difference and Why It Matters',
     slug: 'fund-management-vs-fund-administration',
-    excerpt: 'Understand the key differences between fund management and fund administration, two pillars of any investment vehicle, and how software like aama.io handles both.',
+    excerpt: 'Fund managers make the investment decisions. Fund administrators keep the books, NAV and investor records. See who does what, where the work overlaps and what to settle before first close.',
     content: `
-      <p>In the world of investment funds, the terms <strong>fund management</strong> and <strong>fund administration</strong> are often used interchangeably. But these two functions serve very different, yet equally critical, roles in the lifecycle of a fund.</p>
-      
-      <p>As modern funds become more global, digital, and complex, it’s essential for fund managers, GPs, LPs, and even investors to understand the distinction. At <strong>aama.io</strong>, we built the platform to serve both sides of the fund equation.</p>
-  
-      <h3>What is Fund Management?</h3>
-      
-      <p><strong>Fund management</strong> refers to the strategic oversight of an investment fund. Fund managers are responsible for:</p>
-      
+      <p><strong>Fund management</strong> is deciding what a fund invests in and being accountable for the result. <strong>Fund administration</strong> is keeping the fund's official records: the ledger, the net asset value (NAV), the investor register, capital calls, distributions and reports. The manager decides, the administrator records.</p>
+
+      <p>The two get mixed up because they work on the same transactions, often in the same week. This guide sets out who does what, where the work overlaps, and what to settle before your first close.</p>
+
+      <h2>What a fund manager does</h2>
+
+      <p>The fund manager runs the investment side and answers to investors for it. Typical responsibilities are:</p>
+
       <ul>
-        <li>Defining the fund’s investment thesis and asset allocation strategy</li>
-        <li>Making buy, sell, or hold decisions</li>
-        <li>Monitoring portfolio performance and adjusting strategy as needed</li>
-        <li>Engaging with investors and raising capital</li>
+        <li>Setting the investment strategy and staying within the limits in the fund documents</li>
+        <li>Sourcing, approving and exiting investments</li>
+        <li>Raising capital and managing investor relationships</li>
+        <li>Deciding when to call capital and when to distribute proceeds</li>
+        <li>Setting the valuation policy and supporting the value of each holding</li>
       </ul>
-      
-      <p>In short, fund management is about <strong>growing investor capital</strong> through smart, risk-adjusted decisions.</p>
-  
-      <h3>What is Fund Administration?</h3>
-      
-      <p><strong>Fund administration</strong> focuses on the operational, accounting, and compliance functions that keep a fund running smoothly. Fund administrators handle:</p>
-      
+
+      <p>In Singapore, fund management is an activity regulated by the Monetary Authority of Singapore (MAS). If you are working out which licence applies, start with our guide to <a href="/blog/singapore-fund-administration-licence">fund management licensing in Singapore</a>.</p>
+
+      <h2>What a fund administrator does</h2>
+
+      <p>A <a href="/learn/fund-operations/fund-administrator">fund administrator</a> is a third-party firm or an in-house team that keeps the fund's books and investor records. Typical responsibilities are:</p>
+
       <ul>
-        <li>Capital call processing and investor allocation tracking</li>
-        <li>Fund accounting, NAV (Net Asset Value) calculation, and reporting</li>
-        <li>Maintaining books and records</li>
-        <li>Investor onboarding with KYC/AML checks</li>
-        <li>Regulatory filings and compliance documentation</li>
+        <li>Maintaining the general ledger and reconciling it to bank and custodian records</li>
+        <li>Calculating <a href="/learn/fund-accounting/nav">NAV</a> and each investor's capital account</li>
+        <li>Running investor onboarding, including KYC and AML checks</li>
+        <li>Issuing capital call and distribution notices, then matching the cash received or paid</li>
+        <li>Preparing financial statements for audit and periodic investor reports</li>
       </ul>
-  
-      <p>While they don’t make investment decisions, administrators ensure <strong>accuracy, transparency, and compliance</strong>, building trust among LPs and regulators.</p>
-  
-      <h3>Why the Distinction Matters</h3>
-      
-      <p>As funds grow more sophisticated, spanning PE, VC, REITs and SPVs, the need for clear separation of duties becomes more important. Operational errors or regulatory missteps in administration can undermine even the best investment strategies.</p>
-  
-      <p>That’s why at <strong>aama.io</strong>, we’ve built a unified software where fund managers can focus on performance, while our built-in fund administration modules handle compliance, accounting, and reporting at scale.</p>
-  
-      <h3>Comparison Snapshot</h3>
-  
+
+      <p>An administrator does not choose investments. It gives investors a set of records kept separately from the people making the investment decisions.</p>
+
+      <h2>Fund management vs fund administration, side by side</h2>
+
       <table>
         <thead>
           <tr>
-            <th>Aspect</th>
-            <th>Fund Management</th>
-            <th>Fund Administration</th>
+            <th>Question</th>
+            <th>Fund manager</th>
+            <th>Fund administrator</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Primary Role</td>
-            <td>Investment strategy and portfolio growth</td>
-            <td>Operational execution and compliance</td>
+            <td>Main job</td>
+            <td>Investment decisions</td>
+            <td>Books, records and investor servicing</td>
           </tr>
           <tr>
-            <td>Responsibilities</td>
-            <td>Asset allocation, trading, investor relations</td>
-            <td>NAV, accounting, reporting, KYC/AML</td>
+            <td>Capital calls</td>
+            <td>Decides the amount and timing</td>
+            <td>Calculates each share, sends notices, matches receipts</td>
           </tr>
           <tr>
-            <td>Key Stakeholders</td>
-            <td>Fund managers, CIOs, GPs</td>
-            <td>Administrators, accountants, auditors</td>
+            <td>Valuation</td>
+            <td>Sets the policy and supports each value</td>
+            <td>Applies the approved values and calculates NAV</td>
           </tr>
           <tr>
-            <td>Tools</td>
-            <td>Portfolio administration systems (PMS)</td>
-            <td>Fund admin software, compliance engines</td>
+            <td>Distributions</td>
+            <td>Approves the payment</td>
+            <td>Runs the waterfall and prepares notices</td>
+          </tr>
+          <tr>
+            <td>Investor contact</td>
+            <td>Fundraising, strategy and performance</td>
+            <td>Onboarding, statements and record queries</td>
+          </tr>
+          <tr>
+            <td>Audit</td>
+            <td>Explains judgements and valuations</td>
+            <td>Supplies the ledger and supporting documents</td>
           </tr>
         </tbody>
       </table>
-  
-      <h3>Bringing It All Together with aama.io</h3>
-      
-      <p>Whether you're launching a venture fund, managing a mutual fund, or running a family office vehicle, both fund management and fund administration must work in harmony.</p>
-  
-      <p><strong>aama.io</strong> offers one platform where:</p>
-  
+
+      <p>Your administration agreement and fund documents decide the exact split. Use the table as a checklist when you read them.</p>
+
+      <h2>Where the two roles overlap</h2>
+
+      <h3>Valuation</h3>
+
+      <p>For private holdings there is often no market price to look up. The manager, or a valuation agent, supplies a value and the evidence behind it. The administrator usually applies that value in the books. It does not normally confirm that the value is right. Write down who prepares, who reviews and who approves each valuation, and keep the evidence with the entry.</p>
+
+      <h3>Capital calls</h3>
+
+      <p>The manager knows when a deal needs cash. The administrator knows what each investor has committed and already paid. A <a href="/learn/fund-operations/capital-call">capital call</a> goes wrong when those two facts sit in different files. Agree one commitment register that both sides use, then plan the timing with the <a href="/tools/capital-call-schedule">capital call schedule builder</a>.</p>
+
+      <h3>Fees and carry</h3>
+
+      <p>Management fees and carried interest pay the manager, but the calculation usually sits with the administrator. Have someone who did not prepare the calculation check it against the fund agreement and any side letters. You can test the terms first with the <a href="/tools/fee-carry-modeler">management fee and carry modeler</a>.</p>
+
+      <h2>Should you administer the fund in-house?</h2>
+
+      <p>There are three common set-ups:</p>
+
       <ul>
-        <li>Fund managers can plan investments, issue capital calls, and visualize portfolio performance</li>
-        <li>Fund administrators can manage ledgers, automate NAV, run compliance checks, and distribute reports</li>
-        <li>Fund managers and administrators can work together to manage the fund lifecycle</li>
+        <li><strong>Third-party administrator:</strong> an outside firm keeps the records. Investors get separation from the manager, and you pay a service fee.</li>
+        <li><strong>In-house administration:</strong> your own team keeps the records, normally with dedicated software. You keep control, and you also carry the staffing and review burden.</li>
+        <li><strong>Shared model:</strong> an outside firm produces the official books while your team works from the same data for calls, reporting and investor questions.</li>
       </ul>
-  
-      <p>All in one place. All in real time.</p>
-  
-      <p>Understanding the difference between these functions is the first step. Running both on one platform like aama.io is the next.</p>
-  
-      <p><strong>See how aama.io runs the fund lifecycle.</strong></p>
+
+      <p>Before choosing, check what your fund documents, investors and any tax incentive conditions require. Some of them call for a particular type of administrator, which settles the question for you.</p>
+
+      <h2>What to do next</h2>
+
+      <ul>
+        <li><strong>If you are raising your first fund:</strong> list every task in the table above and put one name beside each before first close. Our guide on <a href="/blog/how-to-start-a-fund-singapore">how to start a fund in Singapore</a> shows where this fits in the wider plan.</li>
+        <li><strong>If you administer in-house:</strong> separate the person who prepares NAV, fees and calls from the person who approves them.</li>
+        <li><strong>If you use an outside administrator:</strong> ask how often you can see the ledger and investor register, and how you would get your data out if you moved.</li>
+      </ul>
+
+      <h2>Where aama.io fits</h2>
+
+      <p>aama.io is software. It is not a licensed administrator and it does not make investment decisions. <a href="/products/fund-administration">Fund Administration</a> covers onboarding, capital calls, distributions and the investor portal. <a href="/products/fund-accounting">Fund Accounting</a> covers the ledger, NAV and financial statements. They share one data model, so <a href="/solutions/vc-pe-firms">fund managers</a> and <a href="/solutions/fund-administrators">fund administrators</a> can work from the same records.</p>
+
+      <p><a href="/contact">Book a demo</a> and bring your task list. We will show you which steps the software covers and which stay with your team or administrator.</p>
+
+      <p><em>This article is general information, not legal, regulatory, accounting or tax advice. Check your own obligations with MAS and your advisers.</em></p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
     authorImage: '/team/prashant-chaulagain.jpg',
     publishedDate: '2025-04-06',
-    readTime: '6 min',
+    readTime: '5 min',
     coverImage: '/fund-types/mutual-fund.jpg',
-    categories: ['Fund Management', 'Fund Administration', 'Investment Infrastructure']
+    categories: ['Fund Management', 'Fund Administration', 'Investment Infrastructure'],
+    faqs: [
+      { q: 'What is the difference between fund management and fund administration?', a: 'Fund management is making and overseeing the fund\'s investment decisions. Fund administration is keeping the fund\'s books, NAV, investor records, capital calls, distributions and reports.' },
+      { q: 'Can a fund manager also do its own fund administration?', a: 'Some managers do, using an in-house team and software. Check the fund documents, investor requirements and any tax incentive conditions first, because some require a particular type of administrator. Keep preparation and approval with different people.' },
+      { q: 'Does a fund administrator check the value of investments?', a: 'Usually not in the sense of confirming the value. The manager or a valuation agent supplies it, and the administrator applies it in the books and calculates NAV. The administration agreement sets out the exact scope.' },
+      { q: 'Is aama.io a fund administrator?', a: 'No. aama.io is software used by fund managers and fund administrators. It is not a licensed administrator and does not provide legal or tax advice.' },
+    ],
   },
   {
     id: '12',
@@ -778,7 +815,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>5. Appoint service providers and open accounts</h3>
 
-      <p>You will need a fund administrator, a Singapore-based auditor, a company secretary, and bank and custody accounts. Bank account opening is frequently the critical path, start it early. Investor onboarding then runs KYC/AML before first close.</p>
+      <p>You will need a fund administrator (a different role from the manager: see <a href="/blog/fund-management-vs-fund-administration">fund management vs fund administration</a>), a Singapore-based auditor, a company secretary, and bank and custody accounts. Bank account opening is frequently the critical path, start it early. Investor onboarding then runs KYC/AML before first close.</p>
 
       <h3>The realistic timeline</h3>
 
