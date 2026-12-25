@@ -79,6 +79,7 @@
 - [The Side Letter Was Signed Months Ago. Why Is Month-End Still Wrong?](https://aama.io/blog/side-letters-fund-operations-pain-points): Why side-letter terms fail after closing, where fee/MFN/waterfall mistakes come from, and how Aama.io keeps per-investor economics in the books.
 - [Delaware SPV Formation and Administration: A Practical Guide for Deal Leads](https://aama.io/blog/delaware-spv-formation-and-administration): LLC vs LP, the formation sequence, annual tax, K-1s, non-US investor withholding and wind-down.
 - [Private Debt Notes: Running a Real Estate Note Raise From Fundraise to Accounting](https://aama.io/blog/private-debt-note-real-estate-fundraise-to-accounting): What a private debt note is, how the lifecycle runs on one platform for an Australian real estate project, and the accounting points to check, with an FAQ.
+- [How to Build a Capital Call Schedule: A Worked Example](https://aama.io/blog/how-to-build-a-capital-call-schedule): A USD 50 million example with quarterly calls, front-loaded, even and back-loaded pacing compared, one investor's share, and what a simple model leaves out, with an FAQ.
 - [FAQ](https://aama.io/faq): Answers on pricing, SPV costs, VCC and 13O/13U, IFRS 9 / SFRS(I) 9 accounting, waterfalls, AI in the ledger, security and onboarding, each linked to the product page or free tool behind it.
 
 ## About

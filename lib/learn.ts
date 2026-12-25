@@ -374,7 +374,9 @@ export const LEARN_TERMS: LearnTerm[] = [
     ],
     relatedTerms: ['distribution-waterfall', 'fund-administrator', 'vcc'],
     relatedTools: ['/tools/capital-call-schedule', '/tools/drawdown-notice'],
-    relatedPosts: [],
+    relatedPosts: [
+      { slug: 'how-to-build-a-capital-call-schedule', title: 'How to Build a Capital Call Schedule: A Worked Example' },
+    ],
     relatedSolution: 'vc-pe-firms',
     authorities: ['your fund documents (LPA)', 'legal counsel'],
     sources: [

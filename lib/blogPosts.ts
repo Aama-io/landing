@@ -2225,6 +2225,7 @@ Cr Bank $438.00
 </tr>
 </tbody>
 </table>
+<p>To plan the calls that follow, see <a href="/blog/how-to-build-a-capital-call-schedule">how to build a capital call schedule</a>.</p>
 <p>Although the calculation is straightforward, several operational activities must take place before the transaction is complete.</p>
 <p>The administrator must issue the capital call notice, track the payment, reconcile the receipt against bank records, update the investor's commitment balance and record the transaction in the fund's accounting ledger.</p>
 <p>The workflow also needs to accommodate late payments, partial contributions and other exceptions.</p>
@@ -2326,6 +2327,111 @@ Cr Bank $438.00
     readTime: '7 min',
     categories: ['Fund Administration', 'Fund Setup', 'Operations'],
   },
+  {
+    id: '40',
+    title: 'How to Build a Capital Call Schedule: A Worked Example',
+    slug: 'how-to-build-a-capital-call-schedule',
+    excerpt: 'Build a capital call schedule step by step for a USD 50 million fund, compare front-loaded, even and back-loaded pacing, and see what to check before you send a notice.',
+    content: `
+<p>A <strong>capital call schedule</strong> is a forecast of when a fund will ask its investors for money and how much it will ask for each time. It turns total commitments into dated drawdowns, and shows the cumulative amount called and the commitment still uncalled after each one.</p>
+<p>It is a plan, not a notice. Investors use it to manage their cash, and the fund team uses it to check that money will arrive before deals, fees and expenses fall due. If you need the basics first, read <a href="/learn/fund-operations/capital-call">what a capital call is</a>.</p>
+<p>This guide builds a schedule for a USD 50 million fund using the free <a href="/tools/capital-call-schedule">capital call schedule builder</a>. You can enter the same inputs and follow along.</p>
+<h2 id="what-you-need">What you need before you start</h2>
+<p>Five inputs are enough for a first version:</p>
+<table>
+<thead>
+<tr><th>Input</th><th>Where to find it</th><th>Our example</th></tr>
+</thead>
+<tbody>
+<tr><td>Total committed capital</td><td>Signed subscription agreements</td><td>USD 50,000,000</td></tr>
+<tr><td>Investment period</td><td>Fund agreement</td><td>4 years</td></tr>
+<tr><td>Call frequency</td><td>Your operating plan</td><td>Quarterly, so 16 calls</td></tr>
+<tr><td>Initial drawdown at first close</td><td>First deal, set-up costs and early fees</td><td>10%</td></tr>
+<tr><td>Pacing</td><td>Your deal pipeline</td><td>Even, then front and back</td></tr>
+</tbody>
+</table>
+<p>Use signed commitments, not the target fund size. A schedule built on money nobody has committed will overstate every call.</p>
+<h2 id="worked-example">Worked example: a USD 50 million fund</h2>
+<h3>Step 1: take out the initial drawdown</h3>
+<p>Ten percent of USD 50,000,000 is USD 5,000,000, called at first close. That leaves USD 45,000,000 to spread across the schedule.</p>
+<h3>Step 2: spread the rest across the calls</h3>
+<p>With even pacing, USD 45,000,000 divided by 16 quarters is USD 2,812,500 a quarter.</p>
+<p>The tool adds the initial drawdown to the first quarter's call. So the first call is USD 7,812,500, and each of the other 15 is USD 2,812,500.</p>
+<h3>Step 3: track what is left</h3>
+<table>
+<thead>
+<tr><th>End of</th><th style="text-align: right;">Cumulative called</th><th style="text-align: right;">% drawn</th><th style="text-align: right;">Uncalled</th></tr>
+</thead>
+<tbody>
+<tr><td>Year 1</td><td style="text-align: right;">USD 16,250,000</td><td style="text-align: right;">32.5%</td><td style="text-align: right;">USD 33,750,000</td></tr>
+<tr><td>Year 2</td><td style="text-align: right;">USD 27,500,000</td><td style="text-align: right;">55.0%</td><td style="text-align: right;">USD 22,500,000</td></tr>
+<tr><td>Year 3</td><td style="text-align: right;">USD 38,750,000</td><td style="text-align: right;">77.5%</td><td style="text-align: right;">USD 11,250,000</td></tr>
+<tr><td>Year 4</td><td style="text-align: right;">USD 50,000,000</td><td style="text-align: right;">100%</td><td style="text-align: right;">USD 0</td></tr>
+</tbody>
+</table>
+<h3>Step 4: work out one investor's share</h3>
+<p>Calls are normally split in proportion to commitments, unless the fund agreement says otherwise. An investor who committed USD 2,000,000 holds 4% of this fund. Their share of the first call is USD 312,500, and their share of each later call is USD 112,500. By the end of year 1 they will have paid USD 650,000.</p>
+<p>Send investors their own figures, not only the fund total. Theirs is the number they need to plan for.</p>
+<h2 id="pacing">How pacing changes the schedule</h2>
+<p>Total commitments stay the same under every pacing option. What moves is the date investors need the cash.</p>
+<table>
+<thead>
+<tr><th>Measure</th><th style="text-align: right;">Front-loaded</th><th style="text-align: right;">Even</th><th style="text-align: right;">Back-loaded</th></tr>
+</thead>
+<tbody>
+<tr><td>First call</td><td style="text-align: right;">USD 10.29M</td><td style="text-align: right;">USD 7.81M</td><td style="text-align: right;">USD 5.33M</td></tr>
+<tr><td>Final call</td><td style="text-align: right;">USD 0.33M</td><td style="text-align: right;">USD 2.81M</td><td style="text-align: right;">USD 5.29M</td></tr>
+<tr><td>Drawn by end of year 1</td><td style="text-align: right;">48.4%</td><td style="text-align: right;">32.5%</td><td style="text-align: right;">16.6%</td></tr>
+<tr><td>Drawn by end of year 2</td><td style="text-align: right;">76.2%</td><td style="text-align: right;">55.0%</td><td style="text-align: right;">33.8%</td></tr>
+<tr><td>Drawn by end of year 3</td><td style="text-align: right;">93.4%</td><td style="text-align: right;">77.5%</td><td style="text-align: right;">61.6%</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Front-loaded</strong> suits a fund with deals ready to close. Investors need to be told early, because nearly half the commitment is called in year 1.</li>
+<li><strong>Even</strong> is a sensible starting point when you do not yet know your deal timing.</li>
+<li><strong>Back-loaded</strong> suits a slower start, or a plan that holds money for follow-on rounds.</li>
+</ul>
+<p>Run all three. If your operating costs or first deal would not be covered under the slowest version, raise the initial drawdown or bring a call forward.</p>
+<h2 id="what-the-model-leaves-out">What a simple schedule leaves out</h2>
+<p>The builder is a planning model. Adjust its output for these points before you share it:</p>
+<ul>
+<li><strong>Management fees and expenses.</strong> The tool does not show them separately. Check whether your fund agreement counts fees inside the commitment, and whether each call covers the fee due that period.</li>
+<li><strong>Later closes.</strong> New investors change everyone's percentage. Rebuild the schedule after each close, including any equalisation your fund agreement requires.</li>
+<li><strong>Recallable distributions.</strong> If returned money can be called again, uncalled commitment can go back up.</li>
+<li><strong>Money kept in reserve.</strong> Many funds do not call every dollar by the end of the investment period. Hold back what you need for follow-ons and costs.</li>
+<li><strong>Notice periods.</strong> Count back from the date cash is needed by the notice period in your fund agreement, then add time for late payments.</li>
+</ul>
+<h2 id="from-schedule-to-notice">From schedule to actual call</h2>
+<p>When a planned call becomes real, work through these steps:</p>
+<ol>
+<li>Confirm the amount and purpose, and get the approval your fund agreement requires.</li>
+<li>Calculate each investor's share from the current commitment register, not from the old forecast.</li>
+<li>Prepare the notice. The <a href="/tools/drawdown-notice">drawdown notice generator</a> gives you a starting draft for your counsel or administrator to check.</li>
+<li>Match each receipt to its notice and follow up any shortfall.</li>
+<li>Update the called and uncalled balances, then revise the rest of the schedule.</li>
+</ol>
+<p>Review the schedule every quarter, and again whenever a deal moves or a new investor joins. Our guide on <a href="/blog/your-fund-is-registered-what-happens-next">what happens after your fund is registered</a> covers the records to have in place before the first call.</p>
+<h2 id="spreadsheet-or-software">When a spreadsheet stops being enough</h2>
+<p>A spreadsheet can hold the forecast. Trouble starts when the notices, receipts and ledger entries live somewhere else, and the uncalled balance in one file no longer matches the other.</p>
+<p><a href="/products/fund-administration">Fund Administration</a> from aama.io keeps commitments, call notices, payment tracking and the investor portal together, and shares one data model with Fund Accounting. If you run a PE or VC fund, see <a href="/solutions/vc-pe-firms">how it works for fund managers</a>.</p>
+<p>Start with your own numbers: open the <a href="/tools/capital-call-schedule">capital call schedule builder</a>, enter your signed commitments and compare the three pacing options.</p>
+<p><em>The figures here are a worked example, not a benchmark or a forecast. This article is general information, not legal, accounting, tax or investment advice. Your fund documents decide how and when capital can be called.</em></p>
+    `,
+    author: 'aama.io',
+    authorRole: 'Editorial Team',
+    authorImage: '',
+    coverImage: '/images/capital-call.png',
+    publishedDate: '2026-12-25',
+    readTime: '6 min',
+    categories: ['Capital Calls', 'Fund Administration', 'Private Equity', 'Operations'],
+    faqs: [
+      { q: 'What is a capital call schedule?', a: 'A capital call schedule is a forecast of when a fund will draw down committed capital and how much it will call each time. It also tracks the cumulative amount called and the commitment still uncalled.' },
+      { q: 'Is a capital call schedule the same as a drawdown notice?', a: 'No. The schedule is a forecast used for planning. A drawdown notice is the formal request to an investor to pay a stated amount by a stated date.' },
+      { q: 'How do you calculate an investor\'s share of a capital call?', a: 'Divide the investor\'s commitment by total commitments, then multiply by the call amount. An investor with USD 2 million in a USD 50 million fund holds 4%, so a USD 2,812,500 call means USD 112,500. The fund agreement can set different rules.' },
+      { q: 'How often should a fund call capital?', a: 'The fund agreement and the fund\'s cash needs decide this. Some funds call on a regular cycle and others call deal by deal. The free builder models quarterly, semi-annual and annual calls.' },
+      { q: 'How often should the schedule be updated?', a: 'Review it every quarter, and after any new close, change in deal timing, recallable distribution or late payment.' },
+    ],
+  },
 ];
 
 // Listing payload — omits the heavy `content` field to keep responses small.
@@ -2360,6 +2466,7 @@ const CATEGORY_SOLUTION: Record<string, string> = {
 };
 
 const CATEGORY_TOOLS: Record<string, string[]> = {
+  'Capital Calls': ['/tools/capital-call-schedule', '/tools/drawdown-notice'],
   SPVs: ['/tools/delaware-spv-compliance-calendar', '/tools/capital-call-schedule', '/tools/fee-carry-modeler', '/tools/co-investment-modeler'],
   'Venture Capital': ['/tools/co-investment-modeler', '/tools/irr-tvpi-dpi-calculator'],
   'Private Equity': ['/tools/waterfall', '/tools/irr-tvpi-dpi-calculator'],
