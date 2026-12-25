@@ -410,7 +410,7 @@ export const LEARN_TERMS: LearnTerm[] = [
       },
       {
         heading: 'Set up the vehicle and substance',
-        body: 'The fund administration company must operate from physical commercial premises in Singapore. Virtual offices are not accepted. 13O also requires a Singapore-based administrator.',
+        body: 'The fund management company must operate from physical commercial premises in Singapore. Virtual offices are not accepted. 13O also requires a Singapore-based administrator.',
       },
       {
         heading: 'Hire the investment professionals',
