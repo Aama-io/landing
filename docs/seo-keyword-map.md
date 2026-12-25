@@ -129,3 +129,5 @@ Update 2026-11-04: the `/software/*` category pages were removed to avoid overla
 Update 2026-11-04: `/alternatives/{sydecar,auptimate,angellist}` removed and folded into the SPV guide. Alternatives pages now describe Aama.io's own offer, plus a "How a move works" section, and make no claims about the named vendor.
 
 Update 2026-11-05: `/alternatives/{carta,juniper-square,allvue}` merged into one hub at `/alternatives`. Guides: `/alternatives/best-fund-administration-software` and `/alternatives/best-spv-administration-software`.
+
+Update 2026-12-25: `/blog/how-to-build-a-capital-call-schedule` shipped to support `/tools/capital-call-schedule` (`capital call schedule`, `capital call software`). It links to the tool, the drawdown notice generator and the capital call glossary term.
