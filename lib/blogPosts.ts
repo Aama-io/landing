@@ -433,7 +433,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Take a fund with four equal $25M deals exiting at 3.0x, 1.8x, 0.6x and 2.2x, an 8% preferred return over a 5-year hold and 20% carry. Run those same deals through both structures and the GP earns roughly <strong>$20M of carry under the American waterfall but only $18M under the European</strong>, a ~$2M gap that comes straight out of LP pockets, created entirely by the loss-making deal not being netted against the winners before carry was paid.</p>
 
-      <p>You can reproduce this exact comparison, and test your own deals, hurdle and carry, with our free <a href="/tools/waterfall-comparator">American vs European Waterfall Comparator</a>. To model a single fund's full four-tier waterfall with catch-up and clawback, use the <a href="/tools/waterfall">Distribution Waterfall Calculator</a>, and to see how fees and carry combine over a fund's life, the <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a>.</p>
+      <p>You can reproduce this exact comparison, and test your own deals, hurdle and carry, with our free <a href="/tools/waterfall-comparator">American vs European Waterfall Comparator</a>. To model a single fund's full four-tier waterfall with catch-up and clawback, use the <a href="/tools/waterfall">Distribution Waterfall Calculator</a>, and to see how fees and carry combine over a fund's life, the <a href="/tools/fee-carry-modeler">Management Fee &amp; Carry Modeler</a>.</p>
 
       <h3>Which should you negotiate for?</h3>
 
@@ -485,7 +485,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>Calculate and benchmark your own</h3>
 
-      <p>You can compute all four metrics from your fund's cash flows, with a full XIRR and a J-curve, using our free <a href="/tools/irr-tvpi-dpi-calculator">IRR, TVPI, DPI &amp; RVPI Calculator</a>. To see which quartile your net IRR lands in versus vintage peers, use the <a href="/tools/vintage-benchmarker">Fund Vintage Benchmarker</a>, and to understand how fees and carry erode the gross-to-net gap, the <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a>.</p>
+      <p>You can compute all four metrics from your fund's cash flows, with a full XIRR and a J-curve, using our free <a href="/tools/irr-tvpi-dpi-calculator">IRR, TVPI, DPI &amp; RVPI Calculator</a>. To see which quartile your net IRR lands in versus vintage peers, use the <a href="/tools/vintage-benchmarker">Fund Vintage Benchmarker</a>, and to understand how fees and carry erode the gross-to-net gap, the <a href="/tools/fee-carry-modeler">Management Fee &amp; Carry Modeler</a>.</p>
 
       <p>Get comfortable with these four numbers and you can read any fund's performance in seconds, and spot the difference between a fund that has truly delivered and one that is still hoping its NAV holds up.</p>
 
@@ -530,7 +530,7 @@ export const blogPosts: BlogPost[] = [
       <p>A VCC cannot operate alone. Before and after incorporation you will need:</p>
 
       <ol>
-        <li><strong>A permissible fund manager</strong>: an MAS-regulated manager (a CMS licence holder, a registered fund administration company, or a family-office arrangement). Use our <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> to see which regime fits your AUM and investor base.</li>
+        <li><strong>A permissible fund manager</strong>: an MAS-regulated manager (a CMS licence holder, a registered fund management company, or a family-office arrangement). Use our <a href="/tools/mas-licensing-estimator">MAS Fund Management Licence Estimator</a> to see which regime fits your AUM and investor base.</li>
         <li><strong>At least one Singapore-resident director</strong>: who must also be a director or qualified representative of the fund manager.</li>
         <li><strong>A company secretary</strong> based in Singapore.</li>
         <li><strong>A fund administrator</strong> for NAV, capital accounts, investor servicing and books and records.</li>
@@ -641,7 +641,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>Substance: the physical office rule</h3>
 
-      <p>MAS requires the fund administration company to operate from <strong>physical commercial premises in Singapore</strong>. Virtual offices are not accepted and will result in rejection. This is part of a wider substance expectation, real people, real office, real local spend.</p>
+      <p>MAS requires the fund management company to operate from <strong>physical commercial premises in Singapore</strong>. Virtual offices are not accepted and will result in rejection. This is part of a wider substance expectation, real people, real office, real local spend.</p>
 
       <h3>Which one fits?</h3>
 
@@ -650,7 +650,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>13U</strong> suits larger or multi-fund structures: S$50M+, three professionals, and the flexibility to use offshore vehicles or an umbrella VCC with several sub-funds.</li>
       </ul>
 
-      <p>The scheme choice interacts with your structure decision. If you are still choosing a vehicle, read <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a>, and use the <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> to confirm which licensing regime your manager needs and the <a href="/tools/vcc-cost-estimator">VCC Setup Cost Estimator</a> to budget the structure.</p>
+      <p>The scheme choice interacts with your structure decision. If you are still choosing a vehicle, read <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a>, and use the <a href="/tools/mas-licensing-estimator">MAS Fund Management Licence Estimator</a> to confirm which licensing regime your manager needs and the <a href="/tools/vcc-cost-estimator">VCC Setup Cost Estimator</a> to budget the structure.</p>
 
       <p><em>This guide is general information, not tax or legal advice. Thresholds reflect MAS and IRAS requirements as understood in 2026 and are revised periodically, confirm the current conditions with MAS/IRAS and a licensed tax adviser before applying.</em></p>
 
@@ -666,15 +666,15 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: '18',
-    title: 'Fund Administration Licensing in Singapore (2026): VCFM, A/I LFMC and Retail LFMC',
+    title: 'Fund Management Licensing in Singapore (2026): VCFM, A/I LFMC and Retail LFMC',
     slug: 'singapore-fund-administration-licence',
-    excerpt: 'The RFMC regime closed to new applicants in 2024. Here is the 2026 map of Singapore fund administration licences, the VCFM route, the Accredited/Institutional LFMC and the Retail LFMC, with the capital, headcount and substance each requires.',
+    excerpt: 'The RFMC regime closed to new applicants in 2024. Here is the 2026 map of Singapore fund management licences, the VCFM route, the Accredited/Institutional LFMC and the Retail LFMC, with the capital, headcount and substance each requires.',
     content: `
       <p>Anyone managing a fund out of Singapore must be licensed or registered by the Monetary Authority of Singapore (MAS). The regime changed in 2024, so a lot of older guidance is now wrong. This is the current 2026 picture for a boutique or mid-market manager.</p>
 
       <h3>The 2024 change: RFMC is gone</h3>
 
-      <p>The lighter-touch <strong>Registered Fund Administration Company (RFMC)</strong> regime <strong>closed to new applicants on 1 August 2024</strong>, and existing RFMCs transitioned to licensed status during the 2024 window. As of 2026, a new manager applies under the <strong>Licensed Fund Administration Company (LFMC)</strong> framework, or, if it only manages venture capital, under the simplified <strong>VCFM</strong> route. If a guide still tells you to "register as an RFMC", it is out of date.</p>
+      <p>The lighter-touch <strong>Registered Fund Management Company (RFMC)</strong> regime <strong>closed to new applicants on 1 August 2024</strong>, and existing RFMCs transitioned to licensed status during the 2024 window. As of 2026, a new manager applies under the <strong>Licensed Fund Management Company (LFMC)</strong> framework, or, if it only manages venture capital, under the simplified <strong>VCFM</strong> route. If a guide still tells you to "register as an RFMC", it is out of date.</p>
 
       <h3>VCFM, the venture capital route</h3>
 
@@ -690,7 +690,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>Accredited/Institutional LFMC, the boutique default</h3>
 
-      <p>The <strong>A/I LFMC</strong> is the licence most boutique and mid-market PE/VC managers hold. It permits fund administration for <strong>accredited and institutional investors only</strong> and carries a <strong>S$250,000 base capital</strong> requirement with risk-based capital of at least 120%. Outsourcing of functions is permitted, subject to the MAS outsourcing notice (SFA 04-N09).</p>
+      <p>The <strong>A/I LFMC</strong> is the licence most boutique and mid-market PE/VC managers hold. It permits fund management for <strong>accredited and institutional investors only</strong> and carries a <strong>S$250,000 base capital</strong> requirement with risk-based capital of at least 120%. Outsourcing of functions is permitted, subject to the MAS outsourcing notice (SFA 04-N09).</p>
 
       <h3>Retail LFMC, if you serve retail money</h3>
 
@@ -711,7 +711,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>Which one fits?</h3>
 
-      <p>If you only run VC, the VCFM route is the lightest path. If you run PE, multi-strategy or want broader flexibility for accredited and institutional capital, the A/I LFMC is the standard choice. Only take on a Retail LFMC if your distribution genuinely includes retail investors, the capital and compliance step-up is significant. Our <a href="/tools/mas-licensing-estimator">MAS Fund Administration Licence Estimator</a> maps your AUM and investor base to the likely regime.</p>
+      <p>If you only run VC, the VCFM route is the lightest path. If you run PE, multi-strategy or want broader flexibility for accredited and institutional capital, the A/I LFMC is the standard choice. Only take on a Retail LFMC if your distribution genuinely includes retail investors, the capital and compliance step-up is significant. Our <a href="/tools/mas-licensing-estimator">MAS Fund Management Licence Estimator</a> maps your AUM and investor base to the likely regime.</p>
 
       <p>Licensing is one of three decisions that move together, structure, licence and tax incentive. See <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a> and <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>, or the full <a href="/blog/how-to-start-a-fund-singapore">roadmap to starting a fund in Singapore</a>.</p>
 
@@ -798,7 +798,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>1. Define the thesis and economics</h3>
 
-      <p>Before any structure, fix the strategy: sector, stage, cheque size, target fund size and the team's edge. Then model the economics LPs will ask about, administration fee, carry, hurdle and the gross-to-net gap. Our <a href="/tools/fee-carry-modeler">Administration Fee &amp; Carry Modeler</a> and <a href="/tools/waterfall">Distribution Waterfall Calculator</a> let you pressure-test the terms before they go in a deck.</p>
+      <p>Before any structure, fix the strategy: sector, stage, cheque size, target fund size and the team's edge. Then model the economics LPs will ask about, management fee, carry, hurdle and the gross-to-net gap. Our <a href="/tools/fee-carry-modeler">Management Fee &amp; Carry Modeler</a> and <a href="/tools/waterfall">Distribution Waterfall Calculator</a> let you pressure-test the terms before they go in a deck.</p>
 
       <h3>2. Choose the structure: usually a VCC</h3>
 
@@ -806,7 +806,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>3. Get the manager licensed</h3>
 
-      <p>The fund manager must be authorised by MAS. Pure-play VC managers can use the lighter <strong>VCFM</strong> route; most others hold an <strong>Accredited/Institutional LFMC</strong>. The RFMC regime closed to new applicants in 2024, so plan around LFMC. Full detail in <a href="/blog/singapore-fund-administration-licence">Fund Administration Licensing in Singapore (2026)</a>, and map your regime with the <a href="/tools/mas-licensing-estimator">Licence Estimator</a>.</p>
+      <p>The fund manager must be authorised by MAS. Pure-play VC managers can use the lighter <strong>VCFM</strong> route; most others hold an <strong>Accredited/Institutional LFMC</strong>. The RFMC regime closed to new applicants in 2024, so plan around LFMC. Full detail in <a href="/blog/singapore-fund-administration-licence">Fund Management Licensing in Singapore (2026)</a>, and map your regime with the <a href="/tools/mas-licensing-estimator">Licence Estimator</a>.</p>
       <p>Not licensed yet? Many first-time managers launch under a <strong>licensed third-party (host) manager</strong> instead: the host holds the licence and acts as the fund’s manager, and you lead the strategy under an agreement with them. It can cut weeks or months off the timeline while you decide whether to apply for your own licence. Aama.io’s <a href="/emerging-managers">emerging manager launch</a> pairs formation with a licensed host manager from our partner network, KYC and an LP portal.</p>
 
       <h3>4. Apply for a tax incentive</h3>
