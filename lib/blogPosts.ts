@@ -176,7 +176,7 @@ export const blogPosts: BlogPost[] = [
       <p>A portal does not replace calls with your largest investors or the explanation behind a result. Use it for the routine, and spend your own time on the rest.</p>
 
       <h3>Practical points</h3>
-      <p>Keep security basics in view: individual logins, access limited to each investor's own data, and a clear process for new documents. Our <a href="/security">security page</a> lists the controls we describe publicly. For emerging managers, we can set up the LP portal and investor KYC for you; see <a href="/emerging-managers">launching a first fund</a>.</p>
+      <p>Keep security basics in view: individual logins, access limited to each investor's own data, and a clear process for new documents. Our <a href="/security">security page</a> lists the controls we describe publicly. For a buyer's checklist and ten vendor questions, read <a href="/blog/lp-portal-software-for-fund-managers">LP portal software for fund managers</a>. For emerging managers, we can set up the LP portal and investor KYC for you; see <a href="/emerging-managers">launching a first fund</a>.</p>
     `,
     author: 'Prashant Chaulagain',
     authorRole: 'Chief Technology Officer',
@@ -2467,6 +2467,93 @@ Cr Bank $438.00
       { q: 'How do you calculate an investor\'s share of a capital call?', a: 'Divide the investor\'s commitment by total commitments, then multiply by the call amount. An investor with USD 2 million in a USD 50 million fund holds 4%, so a USD 2,812,500 call means USD 112,500. The fund agreement can set different rules.' },
       { q: 'How often should a fund call capital?', a: 'The fund agreement and the fund\'s cash needs decide this. Some funds call on a regular cycle and others call deal by deal. The free builder models quarterly, semi-annual and annual calls.' },
       { q: 'How often should the schedule be updated?', a: 'Review it every quarter, and after any new close, change in deal timing, recallable distribution or late payment.' },
+    ],
+  },
+  {
+    id: '41',
+    title: 'LP Portal Software for Fund Managers: What to Look For',
+    slug: 'lp-portal-software-for-fund-managers',
+    excerpt: 'An LP portal is the secure site where investors see their commitments, statements, notices and documents. Here is a checklist for choosing one, and the questions to ask before you sign.',
+    content: `
+<p><strong>LP portal software</strong> gives a fund's limited partners (LPs) a secure login to see their own commitment, capital account, notices, statements and documents. The fund manager or administrator publishes once, and each investor sees only their own figures.</p>
+<p>A portal is only as good as the data behind it. If the portal sits apart from the investor register and the ledger, someone has to copy numbers across every quarter, and the investor is the first to notice when they differ.</p>
+<p>This guide covers what an LP portal should do, how to test one before you buy, and the points that matter for a Singapore or APAC manager.</p>
+<h2 id="what-lps-use-it-for">What LPs actually use a portal for</h2>
+<p>Most investor requests fall into a short list. A portal should answer each one without an email:</p>
+<ul>
+<li><strong>Onboarding.</strong> Subscription documents, e-signature, KYC/AML and accreditation checks, and a status they can follow.</li>
+<li><strong>Notices.</strong> <a href="/learn/fund-operations/capital-call">Capital call</a> and distribution notices with the amount, due date and payment details.</li>
+<li><strong>Position.</strong> Commitment, called capital, unfunded commitment and current value.</li>
+<li><strong>Statements.</strong> Capital account statements and performance metrics such as <a href="/learn/lp-reporting/tvpi-dpi-rvpi">TVPI, DPI and RVPI</a>.</li>
+<li><strong>Documents.</strong> Fund agreement, side letter, quarterly reports and tax documents.</li>
+</ul>
+<p>List the last 20 emails your investor relations contact received. Sort them into these five groups. Whatever share lands in the first four is the work a portal should take off your team.</p>
+<h2 id="checklist">A buyer's checklist</h2>
+<table>
+<thead>
+<tr><th>Area</th><th>What to check</th><th>Why it matters</th></tr>
+</thead>
+<tbody>
+<tr><td>Data source</td><td>Does the portal read from the investor register and ledger, or from uploaded files?</td><td>Uploaded files go stale and need a person to refresh them.</td></tr>
+<tr><td>Access control</td><td>Individual logins, access limited to each investor's own data, and a log of who opened what.</td><td>One investor must never see another's commitment or side letter.</td></tr>
+<tr><td>Branding</td><td>Your name, logo and domain, not the vendor's.</td><td>Investors deal with you, not your software supplier.</td></tr>
+<tr><td>Multi-fund view</td><td>One login across every fund and vehicle an investor holds.</td><td>Investors in a main fund and its SPVs should not keep several passwords.</td></tr>
+<tr><td>Onboarding</td><td>KYC/AML, e-signature and status tracking inside the same flow.</td><td>Paper and email onboarding is where first closes slip.</td></tr>
+<tr><td>Notices and payments</td><td>Notices generated from the register, with receipts matched back to each one.</td><td>Late or misdirected payments are easier to catch when the match is automatic.</td></tr>
+<tr><td>Mobile</td><td>A responsive layout that works on a phone.</td><td>Many investors check from a phone before they pay.</td></tr>
+<tr><td>Exit</td><td>Can you export investor records, documents and the audit log?</td><td>You should be able to leave with your data.</td></tr>
+</tbody>
+</table>
+<h2 id="same-data">Why the portal should share data with administration and accounting</h2>
+<p>Take a capital call. The register holds each investor's commitment, the notice is generated from it, the payment is matched in administration, and the receipt posts to the ledger. If the portal reads from the same records, the investor sees the call, the due date and the "paid" status without anyone re-keying a thing.</p>
+<p>If it does not, you maintain two versions of the truth. The quarter-end question "why does the portal show a different unfunded amount from the capital account statement?" is then a manual hunt.</p>
+<p>At aama.io the investor portal is part of <a href="/products/fund-administration">Fund Administration</a>, and it shares one data model with <a href="/products/fund-accounting">Fund Accounting</a>. You can license either on its own.</p>
+<h2 id="questions-to-ask">Ten questions to ask any vendor</h2>
+<ol>
+<li>Where does the data on the portal come from, and how often does it refresh?</li>
+<li>Can one investor see several funds under one login?</li>
+<li>How is access limited, and can we see the access log?</li>
+<li>Can the portal be white-labelled on our own domain?</li>
+<li>Who does the KYC/AML review, and what is stored in the portal?</li>
+<li>How are side-letter terms reflected in an investor's notices and statements?</li>
+<li>What happens to the portal if we move administrator or end the contract?</li>
+<li>Where is the data hosted, and which subprocessors touch it?</li>
+<li>What does onboarding our existing investors involve, and how long does it take?</li>
+<li>Is the portal priced per investor, per fund or as part of a platform plan?</li>
+</ol>
+<p>Ask to see the answers in writing. For security, our <a href="/security">security page</a> sets out what we describe publicly, and a vendor you take seriously should be willing to share equivalent detail under NDA.</p>
+<h2 id="singapore-points">Points for Singapore and APAC managers</h2>
+<ul>
+<li><strong>Several jurisdictions.</strong> Investors may sit in Singapore, Hong Kong, Australia and the US. Check the portal handles different tax documents and currencies on one investor record.</li>
+<li><strong>Personal data.</strong> Investor KYC files are personal data. Singapore's Personal Data Protection Act 2012 applies to how they are collected, used and stored, so ask where files are hosted and who can open them. Take legal advice on your own obligations.</li>
+<li><strong>Umbrella structures.</strong> If you run a <a href="/learn/singapore-fund-structures/vcc">VCC</a> with sub-funds, an investor in one sub-fund should see that sub-fund's figures only. Test this with a dummy investor before you go live.</li>
+<li><strong>Launching a first fund.</strong> aama.io's <a href="/emerging-managers">emerging manager launch offer</a> covers investor KYC/AML and LP portal set-up. Fund formation and a licensed host manager are separate costs, quoted before signing.</li>
+</ul>
+<h2 id="trial">How to test a portal in one afternoon</h2>
+<ol>
+<li>Create two dummy investors in different funds, one with a side letter.</li>
+<li>Issue a capital call and a distribution notice to both.</li>
+<li>Log in as each investor and confirm they see only their own numbers.</li>
+<li>Record a part payment and check the status and unfunded amount update.</li>
+<li>Download the capital account statement and compare it by hand with the register.</li>
+</ol>
+<p>If any step needs a spreadsheet or a support ticket, note it. That is the work you would carry every quarter.</p>
+<p>To plan the notices a portal will carry, build your numbers with the <a href="/tools/capital-call-schedule">capital call schedule builder</a> first. If you are a manager looking at your options, see <a href="/solutions/vc-pe-firms">how aama.io works for PE and VC firms</a>.</p>
+<p><em>This article is general information, not legal, tax or investment advice. aama.io is software, not a licensed fund administrator.</em></p>
+    `,
+    author: 'aama.io',
+    authorRole: 'Editorial Team',
+    authorImage: '',
+    coverImage: '/images/fund-investors.png',
+    publishedDate: '2026-12-28',
+    readTime: '6 min',
+    categories: ['LP Reporting', 'Investor Relations', 'Fund Administration', 'Operations'],
+    faqs: [
+      { q: 'What is LP portal software?', a: 'LP portal software is a secure site where a fund\'s limited partners log in to see their own commitment, capital account, notices, statements and documents. The manager or administrator publishes once and each investor sees only their own figures.' },
+      { q: 'What should an LP portal include?', a: 'At minimum: online onboarding with KYC/AML, capital call and distribution notices, a live view of commitment and unfunded capital, capital account statements, a document vault and an access log. Branding on your own domain and a multi-fund view are also worth checking.' },
+      { q: 'Should the LP portal be separate from fund administration software?', a: 'It is easier to keep accurate when the portal reads from the same investor register and ledger as the administration work. A separate portal usually relies on uploaded files, which a person has to refresh after every call, distribution or valuation.' },
+      { q: 'Can investors in different funds use one login?', a: 'It depends on the product. Ask whether one login covers every fund and vehicle an investor holds, and test that each fund shows only that investor\'s own data. In aama.io, an investor sees every fund and vehicle they hold under a single login.' },
+      { q: 'Does aama.io include an LP portal?', a: 'Yes. The white-labelled investor portal is part of Fund Administration and shares one data model with Fund Accounting. Pricing for fund managers runs from USD 625 to 5,000 per month depending on fund type and AUM, and fund administrators pay from USD 1,500 per month.' },
     ],
   },
 ];

@@ -67,7 +67,7 @@ Leverage points we already own: **13 free calculators**, a now server-rendered *
 | Keyword | Target URL | Status |
 |---|---|---|
 | fund accounting software IFRS 9 Singapore | `/products/fund-accounting` (re-optimise) | exists |
-| LP portal software for fund managers | `/products/lp-portal` | ⬜ new |
+| LP portal software for fund managers | `/blog/lp-portal-software-for-fund-managers` (blog shipped 2026-12-28; `/products/lp-portal` page still open) | ✅ **blog shipped** |
 | deal flow CRM for fund managers | `/products/deal-flow-crm` | ⬜ new |
 | virtual data room PE VC Singapore | `/products/data-room` | ⬜ new |
 | SPV administration software Singapore | `/products/spv-administration` | ⬜ new |
