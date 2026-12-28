@@ -1712,6 +1712,7 @@ export const BLOG_LEARN_TERMS: Record<string, string[]> = {
   'delaware-spv-formation-and-administration': ['delaware-spv', 'syndicate', 'capital-call', 'fund-administrator'],
   'singapore-spv-formation-and-administration': ['singapore-spv', 'vcc', 'syndicate', 'fund-administrator'],
   'free-low-cost-spv-administration': ['syndicate', 'fund-administrator', 'capital-call'],
+  'lp-portal-software-for-fund-managers': ['capital-call', 'tvpi-dpi-rvpi', 'fund-administrator'],
 };
 
 export function getLearnTermsForPost(postSlug: string): LearnTerm[] {

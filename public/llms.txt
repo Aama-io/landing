@@ -81,6 +81,7 @@
 - [Delaware SPV Formation and Administration: A Practical Guide for Deal Leads](https://aama.io/blog/delaware-spv-formation-and-administration): LLC vs LP, the formation sequence, annual tax, K-1s, non-US investor withholding and wind-down.
 - [Private Debt Notes: Running a Real Estate Note Raise From Fundraise to Accounting](https://aama.io/blog/private-debt-note-real-estate-fundraise-to-accounting): What a private debt note is, how the lifecycle runs on one platform for an Australian real estate project, and the accounting points to check, with an FAQ.
 - [How to Build a Capital Call Schedule: A Worked Example](https://aama.io/blog/how-to-build-a-capital-call-schedule): A USD 50 million example with quarterly calls, front-loaded, even and back-loaded pacing compared, one investor's share, and what a simple model leaves out, with an FAQ.
+- [LP Portal Software for Fund Managers: What to Look For](https://aama.io/blog/lp-portal-software-for-fund-managers): What LPs use a portal for, a buyer's checklist, ten vendor questions, Singapore and APAC points and a one-afternoon test, with an FAQ.
 - [FAQ](https://aama.io/faq): Answers on pricing, SPV costs, VCC and 13O/13U, IFRS 9 / SFRS(I) 9 accounting, waterfalls, AI in the ledger, security and onboarding, each linked to the product page or free tool behind it.
 
 ## About
