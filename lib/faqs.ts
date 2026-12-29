@@ -376,6 +376,24 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
         links: [{ label: 'Private credit solution', href: '/solutions/private-credit' }],
       },
       {
+        id: 'capital-account-statement',
+        q: 'What is on an LP capital account statement?',
+        a: 'One investor\'s balance for the period: opening capital, contributions, distributions, their share of gains, income, fees and expenses, and closing capital, plus commitment and unfunded commitment. The closing balances of all partners should add up to fund NAV, and that reconciliation is the check before statements go out.',
+        links: [
+          { label: 'What is a capital account statement?', href: '/learn/lp-reporting/capital-account-statement' },
+          { label: 'What is NAV?', href: '/learn/fund-accounting/nav' },
+        ],
+      },
+      {
+        id: 'nav-vs-capital-account',
+        q: 'Why does an LP\'s capital account differ from the fund\'s NAV?',
+        a: 'NAV is the fund\'s total net assets. A capital account is one partner\'s share of that total after their own contributions, distributions and allocations. Side letters can change the fees or expenses allocated to one investor, so balances do not always move in step with commitments. Added together, the capital accounts equal NAV.',
+        links: [
+          { label: 'What is NAV?', href: '/learn/fund-accounting/nav' },
+          { label: 'What is a side letter?', href: '/learn/fund-operations/side-letter' },
+        ],
+      },
+      {
         id: 'lp-portal',
         q: 'What do my investors see in the LP portal?',
         a: 'Positions, capital calls, statements, NAV and a document vault, in a branded portal. Investors use it whether the vehicle is a fund or an SPV. Fund administrators can white-label it for their clients.',
