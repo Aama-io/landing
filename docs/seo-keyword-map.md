@@ -131,3 +131,5 @@ Update 2026-11-04: `/alternatives/{sydecar,auptimate,angellist}` removed and fol
 Update 2026-11-05: `/alternatives/{carta,juniper-square,allvue}` merged into one hub at `/alternatives`. Guides: `/alternatives/best-fund-administration-software` and `/alternatives/best-spv-administration-software`.
 
 Update 2026-12-25: `/blog/how-to-build-a-capital-call-schedule` shipped to support `/tools/capital-call-schedule` (`capital call schedule`, `capital call software`). It links to the tool, the drawdown notice generator and the capital call glossary term.
+
+Update 2026-12-29: glossary term `/learn/lp-reporting/capital-account-statement` shipped (`capital account statement`, `LP capital account`), with two FAQ items (`capital-account-statement`, `nav-vs-capital-account`). Linked from the NAV term and the LP portal blog post.

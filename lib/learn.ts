@@ -818,7 +818,7 @@ export const LEARN_TERMS: LearnTerm[] = [
         a: 'At fair value, using techniques such as recent transaction prices, comparable company multiples or discounted cash flows, and classified within the fair value hierarchy.',
       },
     ],
-    relatedTerms: ['fair-value-hierarchy', 'fund-administrator', 'tvpi-dpi-rvpi'],
+    relatedTerms: ['fair-value-hierarchy', 'fund-administrator', 'tvpi-dpi-rvpi', 'capital-account-statement'],
     relatedTools: ['/tools/subscription-redemption-je', '/tools/fx-revaluation-je'],
     relatedPosts: [
       { slug: 'ifrs-9-sfrs-i-9-fund-accounting', title: 'IFRS 9 / SFRS(I) 9 for Funds' },
@@ -1618,6 +1618,101 @@ export const LEARN_TERMS: LearnTerm[] = [
     publishedDate: '2026-11-23',
     lastReviewed: '2026-11-23',
   },
+  {
+    slug: 'capital-account-statement',
+    topic: 'lp-reporting',
+    term: 'Capital Account Statement',
+    shortName: 'Capital account statement',
+    title: 'What is a Capital Account Statement? What LPs Should See Each Quarter',
+    description:
+      'A capital account statement shows one LP\'s balance in a fund: contributions, distributions, allocated income and fees, and the closing value. Worked example included.',
+    directAnswer:
+      'A capital account statement is the report a fund sends each limited partner showing that investor\'s own balance for the period: opening capital, contributions, distributions, their share of gains, income and expenses, and closing capital. It is the investor-level view of NAV and the document an LP uses to reconcile their own books.',
+    keyFacts: [
+      { label: 'Issued to', value: 'Each LP, separately' },
+      { label: 'Prepared by', value: 'The fund administrator, or the manager if the fund is self-administered' },
+      { label: 'Core structure', value: 'Opening balance + contributions, less distributions, plus or minus allocated income and gains, less allocated fees and expenses = closing balance' },
+      { label: 'Also shows', value: 'Commitment, cumulative contributions, cumulative distributions and unfunded commitment' },
+      { label: 'Frequency', value: 'Usually quarterly for private equity and venture funds, set by the fund documents' },
+      { label: 'Ties to', value: 'Fund NAV: the capital accounts of all LPs and the GP add up to the fund\'s net assets' },
+    ],
+    howItWorks: [
+      {
+        heading: 'Start from the fund\'s ledger',
+        body: 'The statement is only as good as the books behind it. Contributions, distributions, fees and valuations must already be posted for the period before any investor statement is cut.',
+      },
+      {
+        heading: 'Allocate to each investor',
+        body: 'Income, gains, fees and expenses are allocated using the rules in the fund documents, usually in proportion to commitments or capital contributed. Side letters can change the fee or expense allocation for one investor.',
+      },
+      {
+        heading: 'Roll the balance forward',
+        body: 'For each LP, take the prior closing balance, add contributions, deduct distributions and apply the allocated income, gains, fees and expenses. The result is the new closing balance.',
+      },
+      {
+        heading: 'Reconcile to NAV',
+        body: 'The closing balances of all partners should sum to the fund\'s NAV for the period. A difference means an allocation or a posting is wrong, and the statements should not go out until it is found.',
+      },
+    ],
+    workedExample: {
+      title: 'One LP, one quarter',
+      setup:
+        'An LP has a USD 5,000,000 commitment. Before this quarter it had contributed USD 2,000,000, and its opening capital balance was USD 2,400,000. During the quarter the fund called USD 500,000 and distributed USD 200,000 to this LP.',
+      rows: [
+        { label: 'Opening capital balance', value: 'USD 2,400,000' },
+        { label: 'Contributions (capital call)', value: 'plus USD 500,000' },
+        { label: 'Distributions', value: 'less USD 200,000' },
+        { label: 'Share of net realised and unrealised gain', value: 'plus USD 310,000' },
+        { label: 'Share of management fee and fund expenses', value: 'less USD 60,000' },
+        { label: 'Closing capital balance', value: 'USD 2,950,000' },
+        { label: 'Cumulative contributions (2,000,000 + 500,000)', value: 'USD 2,500,000' },
+        { label: 'Unfunded commitment (5,000,000 minus 2,500,000)', value: 'USD 2,500,000' },
+      ],
+      takeaway:
+        'The LP can tie each line to a capital call notice, a distribution notice and the fund\'s quarterly report. If the closing balance is not the sum of those lines, the statement is wrong. For simplicity the example ignores fee recycling and any amounts that increase the unfunded commitment again.',
+    },
+    mistakes: [
+      'Sending statements before the quarter\'s contributions, distributions and valuations are fully posted.',
+      'Allocating fees pro rata to commitments for an investor whose side letter gives a discount.',
+      'Letting the sum of LP balances drift from fund NAV without a reconciliation.',
+      'Showing a balance but not the unfunded commitment, which is the number an LP needs for liquidity planning.',
+      'Restating a prior period quietly instead of showing the adjustment as its own line.',
+    ],
+    singaporeNote:
+      'In an umbrella VCC each sub-fund keeps its own books, so an LP invested in two sub-funds should receive a statement for each, not one blended figure. Statement format and timing are set by your fund documents and your auditor, not by a single Singapore rule, so confirm what your LPs expect before the first close.',
+    faqs: [
+      {
+        q: 'What is the difference between a capital account statement and a NAV statement?',
+        a: 'A NAV statement gives the fund\'s total net asset value. A capital account statement splits that value by investor, showing one LP\'s contributions, distributions, allocated income and fees, and closing balance.',
+      },
+      {
+        q: 'How often should LPs receive a capital account statement?',
+        a: 'Quarterly is the usual practice for private equity and venture funds, but the fund documents decide. Many LPs also expect an annual statement that ties to the audited financial statements.',
+      },
+      {
+        q: 'Why does my capital account balance differ from the cost of my investment?',
+        a: 'Cost reflects the cash you contributed. The capital account also reflects your share of unrealised gains and losses, income, fees, expenses and distributions, so it moves with valuations.',
+      },
+      {
+        q: 'Who prepares the statements?',
+        a: 'Usually the fund administrator, from the fund\'s ledger and the allocation rules in the fund documents. A self-administered manager prepares them in-house, which makes the reconciliation to NAV the main control.',
+      },
+    ],
+    relatedTerms: ['nav', 'capital-call', 'tvpi-dpi-rvpi', 'side-letter'],
+    relatedTools: ['/tools/capital-call-schedule', '/tools/irr-tvpi-dpi-calculator'],
+    relatedPosts: [
+      { slug: 'lp-portal-software-for-fund-managers', title: 'LP Portal Software for Fund Managers: What to Look For' },
+      { slug: 'how-to-build-a-capital-call-schedule', title: 'How to Build a Capital Call Schedule: A Worked Example' },
+    ],
+    relatedSolution: 'vc-pe-firms',
+    authorities: ['your fund documents (LPA)', 'your auditor', 'legal counsel'],
+    sources: [
+      { label: 'ILPA Principles 3.0', url: 'https://ilpa.org/ilpa-principles/' },
+    ],
+    author: AUTHOR,
+    publishedDate: '2026-12-29',
+    lastReviewed: '2026-12-29',
+  },
 ];
 
 // Extra words people search for that are not in the term name or answer.
@@ -1638,6 +1733,7 @@ const LEARN_ALIASES: Record<string, string[]> = {
   syndicate: ['spv', 'deal lead', 'soft circle', 'angel group'],
   'continuation-vehicle': ['cv', 'gp-led secondary', 'secondaries', 'roll or sell'],
   'delaware-spv': ['delaware llc', 'delaware lp', 'us spv', 'k-1'],
+  'capital-account-statement': ['lp statement', 'capital account', 'partner capital account', 'investor statement', 'quarterly statement'],
   'singapore-spv': ['singapore pte ltd', 'acra spv', 'singapore special purpose vehicle', 'pte ltd spv'],
 };
 
@@ -1712,7 +1808,7 @@ export const BLOG_LEARN_TERMS: Record<string, string[]> = {
   'delaware-spv-formation-and-administration': ['delaware-spv', 'syndicate', 'capital-call', 'fund-administrator'],
   'singapore-spv-formation-and-administration': ['singapore-spv', 'vcc', 'syndicate', 'fund-administrator'],
   'free-low-cost-spv-administration': ['syndicate', 'fund-administrator', 'capital-call'],
-  'lp-portal-software-for-fund-managers': ['capital-call', 'tvpi-dpi-rvpi', 'fund-administrator'],
+  'lp-portal-software-for-fund-managers': ['capital-call', 'tvpi-dpi-rvpi', 'capital-account-statement', 'fund-administrator'],
 };
 
 export function getLearnTermsForPost(postSlug: string): LearnTerm[] {

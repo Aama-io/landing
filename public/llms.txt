@@ -59,6 +59,7 @@
 - [What is a Syndicate?](https://aama.io/learn/fund-operations/syndicate): A lead, a roster and allocations pooled into one deal, usually through an SPV, and how it differs from fund LP onboarding.
 - [What is a Continuation Vehicle?](https://aama.io/learn/fund-operations/continuation-vehicle): GP-led continuation vehicles, roll vs sell elections and the admin needed to onboard rolling LPs.
 - [What is a Delaware SPV?](https://aama.io/learn/fund-operations/delaware-spv): LLC vs LP, default tax treatment, annual Delaware and IRS compliance and who administers it.
+- [What is a Capital Account Statement?](https://aama.io/learn/lp-reporting/capital-account-statement): The investor-level report of contributions, distributions, allocated income and fees and closing capital, reconciled to NAV, with a one-quarter worked example.
 
 ## Content
 
