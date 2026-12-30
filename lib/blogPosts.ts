@@ -713,6 +713,8 @@ export const blogPosts: BlogPost[] = [
 
       <p>If you only run VC, the VCFM route is the lightest path. If you run PE, multi-strategy or want broader flexibility for accredited and institutional capital, the A/I LFMC is the standard choice. Only take on a Retail LFMC if your distribution genuinely includes retail investors, the capital and compliance step-up is significant. Our <a href="/tools/mas-licensing-estimator">MAS Fund Management Licence Estimator</a> maps your AUM and investor base to the likely regime.</p>
 
+      <p>Searching for RFMC? See <a href="/blog/rfmc-closed-vcfm-lfmc-what-to-do">RFMC closed in 2024: what to do now</a>.</p>
+
       <p>Licensing is one of three decisions that move together, structure, licence and tax incentive. See <a href="/blog/how-to-set-up-a-vcc-singapore">How to Set Up a VCC in Singapore (2026)</a> and <a href="/blog/section-13o-vs-13u-singapore">Section 13O vs 13U (2026)</a>, or the full <a href="/blog/how-to-start-a-fund-singapore">roadmap to starting a fund in Singapore</a>.</p>
 
       <p><em>This guide is general information, not legal or regulatory advice. Requirements reflect MAS rules as understood in 2026 and change over time, confirm the current position with MAS and a licensed compliance adviser before applying.</em></p>
@@ -2554,6 +2556,59 @@ Cr Bank $438.00
       { q: 'Should the LP portal be separate from fund administration software?', a: 'It is easier to keep accurate when the portal reads from the same investor register and ledger as the administration work. A separate portal usually relies on uploaded files, which a person has to refresh after every call, distribution or valuation.' },
       { q: 'Can investors in different funds use one login?', a: 'It depends on the product. Ask whether one login covers every fund and vehicle an investor holds, and test that each fund shows only that investor\'s own data. In aama.io, an investor sees every fund and vehicle they hold under a single login.' },
       { q: 'Does aama.io include an LP portal?', a: 'Yes. The white-labelled investor portal is part of Fund Administration and shares one data model with Fund Accounting. Pricing for fund managers runs from USD 625 to 5,000 per month depending on fund type and AUM, and fund administrators pay from USD 1,500 per month.' },
+    ],
+  },
+  {
+    id: '42',
+    title: 'RFMC Closed in 2024: What Singapore Fund Managers Do Now (VCFM or LFMC)',
+    slug: 'rfmc-closed-vcfm-lfmc-what-to-do',
+    excerpt: 'The Registered Fund Management Company (RFMC) regime in Singapore closed to new applicants on 1 August 2024. Here is what replaced it, how to choose between VCFM and LFMC, and what a manager should have ready before applying.',
+    content: `
+<p>The <strong>Registered Fund Management Company (RFMC)</strong> regime in Singapore closed to new applicants on 1 August 2024. A new manager now applies for a Capital Markets Services licence as a licensed fund management company (LFMC), or, if it only manages venture capital funds, as a venture capital fund manager (VCFM).</p>
+<p>If you found this page by searching "RFMC", you are probably reading older guidance or planning a launch from a template that predates the change. This page tells you what to do instead.</p>
+<h2 id="what-changed">What changed</h2>
+<p>The Monetary Authority of Singapore (MAS) announced in 2024 that it would repeal the RFMC regime on 1 August 2024. Existing RFMCs that wanted to keep managing third-party money had to apply to become an Accredited/Institutional LFMC. Law firm summaries of the MAS announcement describe an application window of 1 April to 30 June 2024, using Form 1AR, with no MAS application fee for the transition.</p>
+<p>For a manager starting today, there is no transition route to use. You apply under the licensed framework from the start.</p>
+<h2 id="which-route">Which route fits you</h2>
+<table>
+<thead>
+<tr><th>Route</th><th>Who it suits</th><th>Check first</th></tr>
+</thead>
+<tbody>
+<tr><td>VCFM</td><td>Managers that only run venture capital funds for accredited and institutional investors</td><td>Whether the fund meets the qualifying investment test for unlisted, early-stage companies</td></tr>
+<tr><td>A/I LFMC</td><td>Most PE, multi-strategy and boutique managers raising from accredited and institutional investors</td><td>Base capital, risk-based capital and headcount</td></tr>
+<tr><td>Retail LFMC</td><td>Managers that will take money from retail investors</td><td>Higher capital and heavier compliance</td></tr>
+</tbody>
+</table>
+<p>The capital, headcount and substance figures for each are set out in our <a href="/blog/singapore-fund-administration-licence">Fund Management Licensing in Singapore guide</a>. To see which route your AUM and investor base point to, run the <a href="/tools/mas-licensing-estimator">MAS licensing estimator</a>.</p>
+<h2 id="if-you-cannot-license-yet">If you do not want to hold a licence yet</h2>
+<p>Many first-time managers do not apply for their own licence at launch. They appoint an already-licensed manager to act as host for the fund. The terms vary, so ask for the fee, the scope of the host's responsibilities and what happens at exit in writing. aama.io does not provide host manager services, and its <a href="/emerging-managers">emerging manager launch offer</a> covers investor KYC/AML and LP portal set-up only. Formation and the licensed host manager are separate costs, quoted before signing.</p>
+<h2 id="checklist">What to have ready before you apply</h2>
+<ol>
+<li>A one-page description of the strategy, target investors and expected fund size.</li>
+<li>Names, roles and Singapore residency status of your directors and investment professionals.</li>
+<li>A plan for the fund structure. If you are using a <a href="/learn/singapore-fund-structures/vcc">VCC</a>, read <a href="/blog/how-to-set-up-a-vcc-singapore">how to set one up</a> first.</li>
+<li>Your service provider list: administrator, auditor, company secretary and compliance support.</li>
+<li>A view on the books. Auditors and MAS will expect a clean record from day one, so decide where <a href="/products/fund-accounting">Fund Accounting</a> or your existing ledger will sit before the first close.</li>
+</ol>
+<p>Do this exercise first, then talk to a licensed compliance adviser with your answers. It shortens the conversation.</p>
+<h2 id="old-templates">Spotting out-of-date RFMC material</h2>
+<p>Three signs a document predates the change: it tells you to "register" rather than apply for a licence, it describes the RFMC as a lighter option with no capital requirement, or it lists RFMC as an option for a new manager. Replace any such language in your pitch material, PPM drafts and website before investors read it.</p>
+<p>For the full launch sequence, see <a href="/blog/how-to-start-a-fund-singapore">how to start a fund in Singapore</a>.</p>
+<p><em>This article is general information, not legal or regulatory advice. Check current requirements with MAS and a licensed adviser before you apply. aama.io is software, not a licensed fund manager or administrator.</em></p>
+    `,
+    author: 'aama.io',
+    authorRole: 'Editorial Team',
+    authorImage: '',
+    coverImage: '/fund-types/vc.jpg',
+    publishedDate: '2026-12-30',
+    readTime: '5 min',
+    categories: ['Licensing', 'Singapore', 'Compliance'],
+    faqs: [
+      { q: 'Can I still register as an RFMC in Singapore?', a: 'No. The Registered Fund Management Company regime closed to new applicants on 1 August 2024. New managers apply for a Capital Markets Services licence as a licensed fund management company, or as a venture capital fund manager if they only manage venture capital funds.' },
+      { q: 'What replaced the RFMC regime?', a: 'Managers now use the licensed framework: the VCFM route for pure venture capital managers, the Accredited/Institutional LFMC for managers serving accredited and institutional investors, and the Retail LFMC for managers that serve retail investors.' },
+      { q: 'What happened to existing RFMCs?', a: 'Existing RFMCs that wanted to keep managing third-party funds had to apply to become an Accredited/Institutional LFMC during a 2024 transition window. Check the MAS website for the current position on any specific firm.' },
+      { q: 'Do I need my own licence to launch a fund in Singapore?', a: 'Not always. Some first-time managers appoint an already-licensed manager as host. Terms differ, so get the fees, responsibilities and exit terms in writing and take advice from a licensed compliance adviser.' },
     ],
   },
 ];
