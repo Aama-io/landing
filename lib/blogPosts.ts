@@ -305,6 +305,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>If you are raising your first fund:</strong> list every task in the table above and put one name beside each before first close. Our guide on <a href="/blog/how-to-start-a-fund-singapore">how to start a fund in Singapore</a> shows where this fits in the wider plan.</li>
         <li><strong>If you administer in-house:</strong> separate the person who prepares NAV, fees and calls from the person who approves them.</li>
         <li><strong>If you use an outside administrator:</strong> ask how often you can see the ledger and investor register, and how you would get your data out if you moved.</li>
+        <li><strong>If you are choosing software:</strong> use the checklist in <a href="/blog/transforming-fund-operations-of-private-equity">private equity fund administration software: what to look for</a> and test each tool on your own fund terms.</li>
       </ul>
 
       <h2>Where aama.io fits</h2>
@@ -366,23 +367,34 @@ export const blogPosts: BlogPost[] = [
     slug: 'transforming-fund-operations-of-private-equity',
     excerpt: 'A checklist for choosing PE fund administration software: capital calls, waterfalls, accounting, LP reporting and how well they connect.',
     content: `
-      <p>Private equity funds have specific work that general accounting tools do not cover: commitments, capital calls, preferred returns and carry. When comparing software, test it against how your fund actually operates.</p>
+      <p><strong>Private equity fund administration software</strong> is the system that holds a fund's commitments, capital calls, waterfall, ledger, NAV and LP reporting in one place. The test of a good one is simple: can it run your fund's actual terms without a side spreadsheet for the awkward parts?</p>
+      <p>General accounting tools handle invoices and a trial balance well. They do not know what a commitment is, or how a preferred return compounds between two distributions. Use the checklist below to compare tools, then run your own fund terms through the one you shortlist.</p>
 
       <h3>The checklist</h3>
       <ul>
-        <li><strong>Capital calls and distributions:</strong> pro rata allocation, notices and payment tracking per investor.</li>
-        <li><strong>Waterfalls:</strong> American and European structures, preferred return, catch-up and clawback. Try our <a href="/tools/waterfall">waterfall calculator</a> with your own terms.</li>
-        <li><strong>Fund accounting:</strong> a ledger and NAV under IFRS, not a separate spreadsheet.</li>
-        <li><strong>LP reporting:</strong> a portal and statements that draw from the same records.</li>
+        <li><strong>Capital calls and distributions:</strong> pro rata allocation, notices and payment tracking per investor. Plan the timing first with the <a href="/tools/capital-call-schedule">capital call schedule builder</a>, and read <a href="/blog/how-to-build-a-capital-call-schedule">how to build a capital call schedule</a> for a worked example.</li>
+        <li><strong>Waterfalls:</strong> American and European structures, preferred return, catch-up and clawback. Try our <a href="/tools/waterfall">waterfall calculator</a> with your own terms, and see <a href="/blog/american-vs-european-waterfall">American vs European waterfalls</a> for how timing changes what each side keeps.</li>
+        <li><strong>Fund accounting:</strong> a ledger and NAV under IFRS, not a separate spreadsheet. If you hold loans or debt instruments, ask how the tool handles <a href="/blog/ifrs-9-sfrs-i-9-fund-accounting">IFRS 9 / SFRS(I) 9</a> classification.</li>
+        <li><strong>LP reporting:</strong> a portal and statements that draw from the same records. Each investor should see a <a href="/learn/lp-reporting/capital-account-statement">capital account statement</a> that ties back to the ledger. The buyer's checklist in <a href="/blog/lp-portal-software-for-fund-managers">LP portal software for fund managers</a> covers the portal side.</li>
         <li><strong>Multiple vehicles:</strong> feeders, SPVs and sub-funds without separate tools for each.</li>
         <li><strong>Support for your region:</strong> in Singapore, that includes VCC structures and MAS-aligned reporting.</li>
       </ul>
 
       <h3>Questions to ask any vendor</h3>
-      <p>Which parts are native and which are add-ons? How are side-letter terms handled at month-end? What does implementation look like, and who does the work? How is pricing set as the fund count grows?</p>
+      <p>Ask these in the demo, with your own fund documents open:</p>
+      <ul>
+        <li>Which parts are native and which are add-ons?</li>
+        <li>How are side-letter terms applied at month-end? See <a href="/blog/side-letters-fund-operations-pain-points">why month-end goes wrong after a side letter</a>.</li>
+        <li>What does implementation involve, and who does the work on your side and theirs?</li>
+        <li>How does pricing change as your fund count grows?</li>
+        <li>If the tool offers automation, what does a person still check before anything posts to the ledger?</li>
+      </ul>
+
+      <h3>Fund managers and fund administrators buy differently</h3>
+      <p>A fund manager runs the fund and wants one set of records for the team and the investors. A <a href="/learn/fund-operations/fund-administrator">fund administrator</a> services funds for other managers and needs the same tool to work across many clients. Say which one you are when you talk to a vendor, because the answers on multi-entity set-up and pricing differ.</p>
 
       <h3>Where aama.io fits</h3>
-      <p>aama.io is aimed at mid-market managers and the administrators who serve them, without enterprise complexity or pricing. See the <a href="/solutions/vc-pe-firms">VC / PE firms page</a>, our <a href="/alternatives/best-fund-administration-software">comparison of fund administration software</a>, or <a href="/pricing">pricing</a>.</p>
+      <p>aama.io is software for mid-market managers and the administrators who serve them, without enterprise complexity or pricing. It is software, not a licensed administrator, and it does not give legal or tax advice. See <a href="/products/fund-accounting">Fund Accounting</a>, <a href="/products/fund-administration">Fund Administration</a>, the <a href="/solutions/vc-pe-firms">VC / PE firms page</a>, our <a href="/alternatives/best-fund-administration-software">comparison of fund administration software</a>, or <a href="/pricing">pricing</a>.</p>
     `,
     author: 'Pragati Adhikari',
     authorRole: 'Chief Marketing Officer',
@@ -393,7 +405,10 @@ export const blogPosts: BlogPost[] = [
     categories: ['Fund Administration', 'Private Equity', 'Family Offices'],
     faqs: [
       { q: 'What is the main difference between PE fund administration software and general accounting software?', a: 'PE software understands commitments, capital calls, waterfalls and LP reporting. General accounting tools need those calculations rebuilt by hand.' },
-      { q: 'How much does PE fund administration software cost?', a: 'Fund manager subscriptions at aama.io run from USD 625 to 5,000 per month by fund type and AUM. See the pricing page for details.' },
+      { q: 'How much does PE fund administration software cost?', a: 'Fund manager subscriptions at aama.io run from USD 625 to 5,000 per month by fund type and AUM. Fund administrators start from USD 1,500 per month. See the pricing page for details.' },
+      { q: 'How should I test PE fund administration software before buying?', a: 'Take your own fund documents into the demo. Ask the vendor to run a capital call, a distribution through your waterfall and a side-letter fee on live data, then compare the results with your current spreadsheet.' },
+      { q: 'Do fund managers and fund administrators need the same software?', a: 'They need the same core records, but a fund administrator also needs to run many client funds with separate investors, ledgers and reporting. Tell the vendor which one you are so the demo covers the right set-up.' },
+      { q: 'Can I use a calculator instead of software?', a: 'For planning, yes. The waterfall calculator and capital call schedule builder on aama.io let you model your terms. Running a fund through the year needs a ledger, investor records and statements that stay in step, which is what the software is for.' },
     ]
   },
   {
