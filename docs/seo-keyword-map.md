@@ -135,3 +135,5 @@ Update 2026-12-25: `/blog/how-to-build-a-capital-call-schedule` shipped to suppo
 Update 2026-12-29: glossary term `/learn/lp-reporting/capital-account-statement` shipped (`capital account statement`, `LP capital account`), with two FAQ items (`capital-account-statement`, `nav-vs-capital-account`). Linked from the NAV term and the LP portal blog post.
 
 Update 2026-12-30: `/blog/rfmc-closed-vcfm-lfmc-what-to-do` shipped (RFMC to LFMC/VCFM transition page for residual RFMC searches). Linked from the licensing post.
+
+Update 2026-12-31: refreshed `/blog/transforming-fund-operations-of-private-equity` (`private equity fund administration software`): direct-answer lead, links to the capital call, waterfall, IFRS 9, LP portal and side-letter posts, and an FAQ extended to 5 questions. Linked from the fund management vs administration post.
