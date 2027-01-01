@@ -788,7 +788,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li><strong>Amortised-cost debt</strong>: effective-interest amortisation of premium or discount. Generate the entries with our <a href="/tools/bond-je-generator">Bond Accounting JE Generator (IFRS 9)</a>.</li>
         <li><strong>FX revaluation</strong>: closing-rate restatement of monetary items under IAS 21, via the <a href="/tools/fx-revaluation-je">FX Revaluation JE Generator</a>.</li>
-        <li><strong>Subscriptions and redemptions</strong>: unit pricing and the NAV impact of investor flows, via the <a href="/tools/subscription-redemption-je">Subscription / Redemption JE Generator</a>.</li>
+        <li><strong>Subscriptions and redemptions</strong>: unit pricing and the NAV impact of investor flows, via the <a href="/tools/subscription-redemption-je">Subscription / Redemption JE Generator</a>, with a worked example in <a href="/blog/subscription-redemption-journal-entries-open-ended-fund">subscription and redemption journal entries</a>.</li>
       </ul>
 
       <p>Getting classification right at the start, and keeping the entries consistent every close, is what makes a fund audit-ready rather than audit-anxious.</p>
@@ -2624,6 +2624,99 @@ Cr Bank $438.00
       { q: 'What replaced the RFMC regime?', a: 'Managers now use the licensed framework: the VCFM route for pure venture capital managers, the Accredited/Institutional LFMC for managers serving accredited and institutional investors, and the Retail LFMC for managers that serve retail investors.' },
       { q: 'What happened to existing RFMCs?', a: 'Existing RFMCs that wanted to keep managing third-party funds had to apply to become an Accredited/Institutional LFMC during a 2024 transition window. Check the MAS website for the current position on any specific firm.' },
       { q: 'Do I need my own licence to launch a fund in Singapore?', a: 'Not always. Some first-time managers appoint an already-licensed manager as host. Terms differ, so get the fees, responsibilities and exit terms in writing and take advice from a licensed compliance adviser.' },
+    ],
+  },
+  {
+    id: '43',
+    title: 'Subscription and Redemption Journal Entries for an Open-Ended Fund: A Worked Example',
+    slug: 'subscription-redemption-journal-entries-open-ended-fund',
+    excerpt: 'How to price units at the dealing NAV, book a subscription or redemption with an entry or exit fee, and check the journal entry, with a USD 500,000 subscription and a 4,000-unit redemption worked through.',
+    content: `
+<p>A <strong>subscription journal entry</strong> records cash coming into an open-ended fund and new units being issued to the investor at the dealing NAV per unit. A <strong>redemption journal entry</strong> does the reverse: units are cancelled and cash (or a redemptions payable) is booked for the amount owed to the investor.</p>
+<p>Both entries move the same balance, net assets attributable to unitholders, so they have to agree with the unit register and the NAV you publish. This guide works through one of each using the <a href="/tools/subscription-redemption-je">Subscription / Redemption JE Generator</a>, so you can enter the same figures and compare.</p>
+<p>It applies to funds that deal in units at a NAV per unit, such as an open-ended or evergreen fund. A closed-end private equity fund calls capital against commitments instead, covered in <a href="/blog/how-to-build-a-capital-call-schedule">how to build a capital call schedule</a>.</p>
+<h2 id="inputs">What you need before you book anything</h2>
+<table>
+<thead>
+<tr><th>Input</th><th>Where it comes from</th></tr>
+</thead>
+<tbody>
+<tr><td>Dealing NAV per unit</td><td>The NAV struck for the dealing day, from the administrator's valuation</td></tr>
+<tr><td>Subscription amount or units redeemed</td><td>The investor's signed dealing form</td></tr>
+<tr><td>Entry or exit fee</td><td>The offering document or fund agreement</td></tr>
+<tr><td>Dealing date and cut-off</td><td>The offering document</td></tr>
+<tr><td>Currency</td><td>The fund's base currency, and the investor's if different</td></tr>
+</tbody>
+</table>
+<p>The most common error is using the wrong NAV. The price is the NAV for the dealing day named in your documents, not the latest figure on someone's desk. If you are unsure how that figure is built, read <a href="/learn/fund-accounting/nav">what NAV is and how it is calculated</a>.</p>
+<h2 id="subscription">Worked example 1: a subscription</h2>
+<p>An investor subscribes USD 500,000 on a dealing day when NAV per unit is USD 102.45. The fund charges a 2% entry fee.</p>
+<h3>Step 1: take out the entry fee</h3>
+<p>2% of USD 500,000 is USD 10,000. That leaves USD 490,000 applied to NAV.</p>
+<h3>Step 2: price the units</h3>
+<p>USD 490,000 divided by USD 102.45 is 4,782.8209 units. Round to the number of decimal places your offering document allows, and say in your procedures how the rounding difference is treated.</p>
+<h3>Step 3: book the entry</h3>
+<table>
+<thead>
+<tr><th>Account</th><th style="text-align: right;">Debit (USD)</th><th style="text-align: right;">Credit (USD)</th></tr>
+</thead>
+<tbody>
+<tr><td>Cash at bank</td><td style="text-align: right;">500,000</td><td></td></tr>
+<tr><td>Net assets attributable to unitholders</td><td></td><td style="text-align: right;">490,000</td></tr>
+<tr><td>Subscription / entry fee income</td><td></td><td style="text-align: right;">10,000</td></tr>
+</tbody>
+</table>
+<p>Debits equal credits at USD 500,000. The unit register goes up by 4,782.8209 units, and net assets attributable to unitholders goes up by USD 490,000.</p>
+<p>Check the fee treatment against your documents. The generator books the fee as income of the fund. In some funds the entry fee is paid to the manager or a distributor, and then it belongs in a payable to that party instead.</p>
+<h2 id="redemption">Worked example 2: a redemption</h2>
+<p>An investor redeems 4,000 units at the same NAV per unit of USD 102.45, with a 2% exit fee.</p>
+<h3>Step 1: value the units</h3>
+<p>4,000 units multiplied by USD 102.45 is USD 409,800. This is the amount taken out of net assets attributable to unitholders.</p>
+<h3>Step 2: take out the exit fee</h3>
+<p>2% of USD 409,800 is USD 8,196. The investor is owed USD 409,800 less USD 8,196, which is USD 401,604.</p>
+<h3>Step 3: book the entry</h3>
+<table>
+<thead>
+<tr><th>Account</th><th style="text-align: right;">Debit (USD)</th><th style="text-align: right;">Credit (USD)</th></tr>
+</thead>
+<tbody>
+<tr><td>Net assets attributable to unitholders</td><td style="text-align: right;">409,800</td><td></td></tr>
+<tr><td>Cash at bank / redemptions payable</td><td></td><td style="text-align: right;">401,604</td></tr>
+<tr><td>Redemption / exit fee income</td><td></td><td style="text-align: right;">8,196</td></tr>
+</tbody>
+</table>
+<p>If the redemption is settled after the dealing day, credit redemptions payable first and clear it when the cash leaves the bank. Under most offering documents the redemption takes effect on the dealing day, so the payable usually belongs in that period rather than the payment day. Check yours.</p>
+<h2 id="why-unitholders-balance">Why the balance is a liability in some funds</h2>
+<p>Where units are puttable, meaning the holder can hand them back for cash, IAS 32 generally treats the unitholders' interest as a financial liability. The exception is a narrow one for puttable instruments that meet specific conditions, which lets some funds classify them as equity. The IASB sets the criteria in IAS 32, and in Singapore the same requirements apply under SFRS(I) 1-32.</p>
+<p>Which one applies to your fund is an accounting policy decision for you and your auditor. The entries above look the same either way. Only the label and the statement where the balance appears change. Our guide to <a href="/blog/ifrs-9-sfrs-i-9-fund-accounting">IFRS 9 and SFRS(I) 9 for funds</a> covers the wider classification questions.</p>
+<h2 id="checks">Five checks before you post</h2>
+<ol>
+<li>The NAV per unit matches the NAV signed off for that dealing day.</li>
+<li>Units issued or cancelled agree to the change in the unit register.</li>
+<li>Cash received or paid agrees to the bank statement, including any bank charges.</li>
+<li>Fee income agrees to the percentage in the offering document, and sits in the right account.</li>
+<li>Any equalisation or performance fee adjustment your fund uses has been applied separately.</li>
+</ol>
+<h2 id="what-the-tool-leaves-out">What the generator does not do</h2>
+<p>It is a calculation aid. It does not model equalisation, series or share-class rolls, performance fee crystallisation on redemption, swing pricing, transfers between investors or foreign-currency dealing. Add those by hand or follow your fund's accounting policy. Have your auditor review any entry before it is posted.</p>
+<h2 id="software">When a spreadsheet stops being enough</h2>
+<p>Dealing entries are simple one at a time. The trouble starts at month-end, when fifty of them have to agree with the unit register, the bank and the NAV. <a href="/products/fund-accounting">Fund Accounting</a> from aama.io keeps the ledger, investor register and NAV in one place, and a person posts each journal voucher. If you run a family office or multi-entity structure, see <a href="/solutions/family-offices">how it works for family offices</a>.</p>
+<p>To test your own case, open the <a href="/tools/subscription-redemption-je">generator</a>, enter your dealing NAV and fee, and compare the output with your last month-end entry.</p>
+<p><em>The figures here are a worked example, not a benchmark. This article is general information, not accounting, audit, tax or legal advice. Your offering document and your auditor decide how dealing, fees and classification are treated.</em></p>
+    `,
+    author: 'aama.io',
+    authorRole: 'Editorial Team',
+    authorImage: '',
+    coverImage: '/images/fund-detail.png',
+    publishedDate: '2027-01-01',
+    readTime: '6 min',
+    categories: ['Fund Accounting', 'Fund Administration', 'Operations'],
+    faqs: [
+      { q: 'What is the journal entry for a fund subscription?', a: 'Debit cash for the gross amount received. Credit net assets attributable to unitholders for the amount applied to NAV (units issued multiplied by NAV per unit), and credit subscription or entry fee income for any fee the fund keeps.' },
+      { q: 'What is the journal entry for a fund redemption?', a: 'Debit net assets attributable to unitholders for the units cancelled multiplied by the dealing NAV per unit. Credit cash or redemptions payable for the net amount owed to the investor, and credit redemption or exit fee income for any exit fee.' },
+      { q: 'How many units does an investor receive on subscription?', a: 'Units issued equal the amount invested after any entry fee, divided by the dealing NAV per unit. For example, USD 490,000 at a NAV of USD 102.45 gives 4,782.8209 units. Rounding rules come from the offering document.' },
+      { q: 'Are unitholders\' interests a liability or equity?', a: 'Where units are puttable, IAS 32 generally treats the holders\' interest as a financial liability unless the fund meets the limited exception for puttable instruments. Your accounting policy and your auditor decide which applies.' },
+      { q: 'Does this apply to a closed-end private equity fund?', a: 'Usually not. A closed-end fund calls capital against commitments rather than issuing units at a dealing NAV, although some closed-end funds do issue units on later closes. Check your fund agreement.' },
     ],
   },
 ];

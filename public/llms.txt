@@ -85,6 +85,7 @@
 - [LP Portal Software for Fund Managers: What to Look For](https://aama.io/blog/lp-portal-software-for-fund-managers): What LPs use a portal for, a buyer's checklist, ten vendor questions, Singapore and APAC points and a one-afternoon test, with an FAQ.
 - [Private Equity Fund Administration Software: What to Look For in 2026](https://aama.io/blog/transforming-fund-operations-of-private-equity): A buyer's checklist covering capital calls, waterfalls, IFRS ledger, LP reporting and multiple vehicles, vendor demo questions, and how managers and administrators buy differently, with an FAQ.
 - [RFMC Closed in 2024: What Singapore Fund Managers Do Now](https://aama.io/blog/rfmc-closed-vcfm-lfmc-what-to-do): What replaced the RFMC regime, VCFM vs A/I LFMC vs Retail LFMC, a pre-application checklist and how to spot out-of-date RFMC guidance, with an FAQ.
+- [Subscription and Redemption Journal Entries for an Open-Ended Fund](https://aama.io/blog/subscription-redemption-journal-entries-open-ended-fund): A worked example of pricing units at the dealing NAV, an entry fee on a USD 500,000 subscription and an exit fee on a 4,000-unit redemption, the two journal entries, the IAS 32 puttable-units point and five checks before posting, with an FAQ.
 - [FAQ](https://aama.io/faq): Answers on pricing, SPV costs, VCC and 13O/13U, IFRS 9 / SFRS(I) 9 accounting, waterfalls, AI in the ledger, security and onboarding, each linked to the product page or free tool behind it.
 
 ## About
