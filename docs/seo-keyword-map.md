@@ -137,3 +137,5 @@ Update 2026-12-29: glossary term `/learn/lp-reporting/capital-account-statement`
 Update 2026-12-30: `/blog/rfmc-closed-vcfm-lfmc-what-to-do` shipped (RFMC to LFMC/VCFM transition page for residual RFMC searches). Linked from the licensing post.
 
 Update 2026-12-31: refreshed `/blog/transforming-fund-operations-of-private-equity` (`private equity fund administration software`): direct-answer lead, links to the capital call, waterfall, IFRS 9, LP portal and side-letter posts, and an FAQ extended to 5 questions. Linked from the fund management vs administration post.
+
+Update 2027-01-01: `/blog/subscription-redemption-journal-entries-open-ended-fund` shipped to support `/tools/subscription-redemption-je` (`subscription journal entry`, `redemption journal entry`, `unit pricing dealing NAV`). Linked from the IFRS 9 / SFRS(I) 9 post; it links to the tool, the NAV glossary term, Fund Accounting and the family offices page.
